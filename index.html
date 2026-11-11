@@ -5498,6 +5498,73 @@ async function makeFirebase() {
         async removeAdmin(email) {
             await F.deleteDoc(F.doc(db, 'admins', String(email).toLowerCase()));
         },
+        /* ID akun pendek (alias dari UID Firebase). Dokumen uids/<ID> menyimpan uid asli pemiliknya. */
+        async ensureShortId(u, gen, prep) {
+            const refMe = F.doc(db, 'users', u.uid);
+            const s0 = await F.getDoc(refMe);
+            const cur = s0.exists() ? String(s0.data().shortId || '') : '';
+            if (cur) return cur;
+            if (prep) { try { await prep(); } catch (e) { console.warn('idcfg', e); } }
+            for (let i = 0; i < 14; i++) {
+                const id = gen(i);
+                try {
+                    await F.setDoc(F.doc(db, 'uids', id), { uid: u.uid, createdAt: F.serverTimestamp() });
+                    await F.setDoc(refMe, { shortId: id }, { merge: true });
+                    return id;
+                } catch (e) { if (!e || e.code !== 'permission-denied') throw e; }
+            }
+            return '';
+        },
+        async resolveShortId(id) {
+            const d = await F.getDoc(F.doc(db, 'uids', id));
+            return d.exists() ? String(d.data().uid || '') : '';
+        },
+        async addAdminUid(uid, shortId, by) {
+            await F.setDoc(F.doc(db, 'admin_uids', uid), { shortId: String(shortId || ''), addedBy: String(by || ''), addedAt: F.serverTimestamp() });
+        },
+        async removeAdminUid(uid) {
+            await F.deleteDoc(F.doc(db, 'admin_uids', uid));
+        },
+        async listAdminUids() {
+            const s1 = await F.getDocs(F.collection(db, 'admin_uids'));
+            return s1.docs.map(d => ({ id: d.id, ...d.data() }));
+        },
+        /* pengaturan ID akun (diatur dari halaman Admin, tanpa mengubah kode) */
+        async loadIdConfig(email) {
+            const out = { domains: [], custom: '' };
+            try { const sd = await F.getDocs(F.collection(db, 'id_domains')); out.domains = sd.docs.map(d => ({ domain: d.id, ...d.data() })); } catch (e) { }
+            try { if (email) { const c = await F.getDoc(F.doc(db, 'id_custom', String(email).toLowerCase())); if (c.exists()) out.custom = String(c.data().code || ''); } } catch (e) { }
+            return out;
+        },
+        async listIdDomains() {
+            const sd = await F.getDocs(F.collection(db, 'id_domains'));
+            return sd.docs.map(d => ({ id: d.id, ...d.data() }));
+        },
+        async saveIdDomain(domain, suffix, pretty) {
+            await F.setDoc(F.doc(db, 'id_domains', domain), { suffix: String(suffix), pretty: !!pretty });
+        },
+        async removeIdDomain(domain) {
+            await F.deleteDoc(F.doc(db, 'id_domains', domain));
+        },
+        async listIdCustom() {
+            const sc = await F.getDocs(F.collection(db, 'id_custom'));
+            return sc.docs.map(d => ({ id: d.id, ...d.data() }));
+        },
+        async saveIdCustom(email, code) {
+            await F.setDoc(F.doc(db, 'id_custom', String(email).toLowerCase()), { code: String(code) });
+        },
+        async removeIdCustom(email) {
+            await F.deleteDoc(F.doc(db, 'id_custom', String(email).toLowerCase()));
+        },
+        async setUserShortId(uid, newId, oldId) {
+            await F.setDoc(F.doc(db, 'uids', newId), { uid: uid, createdAt: F.serverTimestamp() });
+            await F.setDoc(F.doc(db, 'users', uid), { shortId: newId }, { merge: true });
+            if (oldId && oldId !== newId) { try { await F.deleteDoc(F.doc(db, 'uids', oldId)); } catch (e) { } }
+        },
+        async listFeedback() {
+            const sf = await F.getDocs(F.query(F.collection(db, 'feedback'), F.orderBy('createdAt', 'desc'), F.limit(100)));
+            return sf.docs.map(d => { const x = d.data(); return { id: d.id, ...x, createdAt: x.createdAt?.toMillis?.() || 0 }; });
+        },
         onAuth(cb) {
             return Au.onAuthStateChanged(auth, u => cb(toUser(u)));
         },
@@ -11984,13 +12051,18 @@ body #app-root .h-2.rounded-full.overflow-hidden,
     function decorate(i) {
         var q = quizRun && quizRun.questions && quizRun.questions[i];
 
-        if (!q || q.answered === null || !q.image || !q.explanation)
+        if (!q || q.answered === null)
             return;
 
-        var c = document.getElementById('qq-' + i);
+        var c = document.getElementById('qq-' + i), fbx = c && c.querySelector('.animate-fade-in');
 
-        if (c)
-            attach(c.querySelector('.animate-fade-in'), q.image, q.explanation);
+        if (fbx) {
+            if (q.image && q.explanation)
+                attach(fbx, q.image, q.explanation);
+
+            if (window.gzExplainVisual)
+                window.gzExplainVisual(fbx, q.question, q.explanation);
+        }
     }
 
     var _aq = window.answerQuizQ;
@@ -12070,6 +12142,9 @@ body #app-root .h-2.rounded-full.overflow-hidden,
             if (texToText(x.question) === txt && all.indexOf(texToText(x.userAnswer)) > -1 && all.indexOf(texToText(x.correctAnswer)) > -1) {
                 if (x.image)
                     attach(box, x.image, x.explanation);
+
+                if (window.gzExplainVisual)
+                    window.gzExplainVisual(box, x.question, x.explanation);
 
                 if (window.gzRichInto)
                     window.gzRichInto(box, x.explanation);
@@ -14558,6 +14633,19 @@ window.CUSTOM_QUESTIONS = [
         return (/^https:\/\/[^\s"'<>]+$/.test(u) || /^\/(?!\/)[^\s"'<>:]*$/.test(u) || /^data:image\/(png|jpeg|webp|gif);base64,[A-Za-z0-9+\/=]+$/.test(u) || /^data:image\/svg\+xml;utf8,[^\s"'<>]+$/.test(u)) && u.length < 600000 ? u : '';
     };
     var CUSTOM = [], ids = {};
+    window.GZ_EXV = {};
+    function exNorm(t) { t = typeof texToText === 'function' ? texToText(String(t || '')) : String(t || ''); return t.replace(/\s+/g, ' ').trim(); }
+    /* gambar/SVG pembahasan dari admin: SVG beranimasi sendiri tampil apa adanya, SVG biasa diputar bertahap per baris pembahasan */
+    window.gzExplainVisual = function (parent, question, expl) {
+        var u = window.GZ_EXV && window.GZ_EXV[exNorm(question)];
+        if (!u || !parent || parent.querySelector('.gz-exv')) return;
+        var w = document.createElement('div'); w.className = 'gz-exv mt-3'; parent.appendChild(w);
+        var isSvg = /^data:image\/svg\+xml/.test(u), own = false;
+        if (isSvg) { try { own = /<animate|<set[\s>]|@keyframes|animation\s*:/i.test(decodeURIComponent(u.slice(u.indexOf(',') + 1))); } catch (e) { } }
+        var steps = String(expl || '').split('\n').filter(function (l) { return l.trim(); }).length;
+        if (isSvg && !own && steps >= 2 && window.gzAttach) { window.gzAttach(w, u, expl); if (w.querySelector('.gz-anim')) return; }
+        w.innerHTML = '<p class="text-xs font-semibold text-slate-600 mb-1">Gambar pembahasan</p><img src="' + u + '" alt="Gambar pembahasan" class="max-w-full rounded-lg border border-slate-200 bg-white">';
+    };
     function norm(c, label, id) {
         var o = (c.options || []).map(function (x) { return String(x).trim(); }).filter(Boolean), a = String(c.correct == null ? '' : c.correct).trim();
         var idx = a.length === 1 ? 'ABCDE'.indexOf(a.toUpperCase()) : -1;
@@ -14571,7 +14659,8 @@ window.CUSTOM_QUESTIONS = [
     /* soal dari server (dibuat admin): menggantikan daftar lama */
     window.gzSetRemote = function (list) {
         CUSTOM = CUSTOM.filter(function (q) { return q.id.charAt(0) !== 'r'; });
-        (list || []).forEach(function (c) { var q = norm(c, c.id, 'r' + String(c.id).replace(/[^A-Za-z0-9_-]/g, '')); if (q) CUSTOM.push(q); });
+        window.GZ_EXV = {};
+        (list || []).forEach(function (c) { var q = norm(c, c.id, 'r' + String(c.id).replace(/[^A-Za-z0-9_-]/g, '')); if (q) { CUSTOM.push(q); if (safeUrl(c.explainImage)) window.GZ_EXV[exNorm(c.question)] = safeUrl(c.explainImage); } });
         if (typeof _bank !== 'undefined' && _bank) { _bank = _bank.filter(function (q) { return String(q.id).charAt(0) !== 'r'; }); ids = {}; }
     };
     var _gb = window.getBank;
@@ -14707,8 +14796,8 @@ input:checked+.gz4-sw{background:#118EEA}input:checked+.gz4-sw:after{transform:t
                 '<p class="text-xs text-slate-500 mt-1">Username bersifat unik, tidak ada dua pengguna dengan username yang sama. Satu akun hanya punya satu username, dan username itu sama di semua perangkat. Gunakan 3-24 karakter: huruf, angka, titik, garis bawah, atau strip.</p>' +
                 '<label class="text-xs font-semibold text-slate-600 mt-3 block" for="st-sub">Mata pelajaran utama</label><select id="st-sub" class="' + inp + ' mt-1"><option>Matematika</option></select>' +
                 '<p class="text-xs text-slate-500 mt-3">Akun Google: <b class="break-all">' + esc(authUser.email || '(email tidak terbaca)') + ' · nama: ' + esc(authUser.name) + '</b></p>' +
-                '<p class="text-xs text-slate-500 mt-1">Mode data: <b>' + esc(window.GZ_MODE === 'firebase' ? 'Firebase (online)' : window.GZ_MODE === 'local' ? 'Demo (hanya di perangkat ini)' : 'memuat...') + '</b>' + (window.GZ_FB_ERR ? ' · penyebab: ' + esc(window.GZ_FB_ERR) : '') + ' · login via: ' + esc(authUser.providers || '-') + (authUser.anon ? ' (anonim)' : '') + ' · terverifikasi: ' + (authUser.verified ? 'ya' : 'tidak') + ' · versi 2026-11-11e</p>' +
-                '<p class="text-xs text-slate-500 mt-1">ID akun (UID): <b class="break-all select-all">' + esc(authUser.uid || '-') + '</b> <button type="button" class="underline text-blue-600" onclick="navigator.clipboard&&navigator.clipboard.writeText(\'' + esc(authUser.uid || '') + '\');toast(\'UID disalin\',\'success\')">salin</button></p>' +
+                '<p class="text-xs text-slate-500 mt-1">Mode data: <b>' + esc(window.GZ_MODE === 'firebase' ? 'Firebase (online)' : window.GZ_MODE === 'local' ? 'Demo (hanya di perangkat ini)' : 'memuat...') + '</b>' + (window.GZ_FB_ERR ? ' · penyebab: ' + esc(window.GZ_FB_ERR) : '') + ' · login via: ' + esc(authUser.providers || '-') + (authUser.anon ? ' (anonim)' : '') + ' · terverifikasi: ' + (authUser.verified ? 'ya' : 'tidak') + ' · versi 2026-11-11h</p>' +
+                (function () { var sid = authUser.shortId || (window.GZ_SHORTID && window.GZ_SHORTID.uid === authUser.uid ? window.GZ_SHORTID.id : ''); return '<p class="text-xs text-slate-500 mt-1">ID akun: <b class="break-all select-all">' + esc(sid || '(sedang dibuat...)') + '</b>' + (sid ? ' <button type="button" class="underline text-blue-600" onclick="navigator.clipboard&&navigator.clipboard.writeText(\'' + esc(sid) + '\');toast(\'ID disalin\',\'success\')">salin</button>' : '') + '</p><p class="text-[11px] text-slate-400 mt-0.5 break-all">ID teknis: ' + esc(authUser.uid || '-') + '</p>'; })() +
                 '<p class="text-xs text-slate-500 mt-1">Status admin: ' + (isAdm ? 'ya' : 'bukan admin. Email pemilik: ' + esc((window.ADMIN_ALLOW || []).join(', ')) + (window.GZ_PROBE_CODE ? ' · jawaban server: ' + esc(window.GZ_PROBE_CODE) : '')) + '</p>' +
                 '<div class="mt-3"><button id="st-save" class="px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-lg">Simpan profil</button></div>';
         } else {
@@ -14945,6 +15034,45 @@ window.ADMIN_ALLOW = [
 window.ADMIN_UIDS = [
     /* 'TEMPEL_UID_DI_SINI' */
 ];
+/* ===== ID AKUN PENDEK =====
+   Setiap akun otomatis mendapat ID pendek (alias dari UID Firebase) saat pertama login.
+   - Email berakhiran domain di GZ_ID_RULES  -> ID "cantik": {angka cantik}{huruf cantik}{suffix}, mis. 777JAYA@3003uid
+   - Email lain                              -> ID acak: {3 angka}{4 huruf}@2903uid, mis. 482KQTR@2903uid
+   Untuk menambah domain khusus: tambah satu baris di GZ_ID_RULES DAN di fungsi idOk() pada firestore.rules.
+   Untuk memberi ID tertentu ke satu email: isi GZ_CUSTOM_IDS (hanya 3 angka + 4 huruf, tanpa akhiran). */
+window.GZ_ID_RULES = [
+    { domain: '@smp.belajar.id', suffix: '@3003uid', pretty: true }
+];
+window.GZ_ID_DEFAULT = { suffix: '@2903uid', pretty: false };
+window.GZ_CUSTOM_IDS = {
+    /* 'budi@smp.belajar.id': '777JAYA' */
+};
+window.GZ_PRETTY_DIGITS = ['777', '888', '999', '111', '222', '333', '555', '666', '123', '321', '456', '789', '100', '200', '300', '500', '369', '168', '808', '212', '313', '707', '101', '202'];
+window.GZ_PRETTY_LETTERS = ['JAYA', 'BEST', 'STAR', 'GOLD', 'TOPS', 'WINS', 'ACES', 'HERO', 'KING', 'PROS', 'ABCD', 'AAAA', 'ZZZZ', 'MAJU', 'SIAP', 'BAIK', 'KUAT'];
+window.gzMakeId = function (email, attempt) {
+    var e = String(email || '').trim().toLowerCase(), rule = null, i;
+    (window.GZ_ID_RULES || []).forEach(function (r) { if (e && e.slice(-String(r.domain).length) === String(r.domain).toLowerCase()) rule = r; });
+    rule = rule || window.GZ_ID_DEFAULT;
+    var rnd = function (n) { var a = new Uint32Array(1); crypto.getRandomValues(a); return a[0] % n; };
+    var custom = (window.GZ_CUSTOM_IDS || {})[e];
+    if (custom && attempt === 0 && /^[0-9]{3}[A-Za-z]{4}$/.test(custom)) return String(custom).toUpperCase() + rule.suffix;
+    var digits = '', letters = '';
+    if (rule.pretty && attempt < 10) { digits = window.GZ_PRETTY_DIGITS[rnd(window.GZ_PRETTY_DIGITS.length)]; letters = window.GZ_PRETTY_LETTERS[rnd(window.GZ_PRETTY_LETTERS.length)]; }
+    else { for (i = 0; i < 3; i++) digits += rnd(10); for (i = 0; i < 4; i++) letters += String.fromCharCode(65 + rnd(26)); }
+    return digits + letters + rule.suffix;
+};
+window.GZ_ID_RULES_BASE = window.GZ_ID_RULES.slice();
+/* menggabungkan pengaturan dari server (halaman Admin > ID) dengan bawaan */
+window.gzApplyIdConfig = function (c, email) {
+    var map = {};
+    (window.GZ_ID_RULES_BASE || []).forEach(function (r) { map[String(r.domain).toLowerCase()] = r; });
+    ((c && c.domains) || []).forEach(function (d) {
+        var k = '@' + String(d.domain).toLowerCase();
+        map[k] = { domain: k, suffix: '@' + String(d.suffix) + 'uid', pretty: !!d.pretty };
+    });
+    window.GZ_ID_RULES = Object.keys(map).map(function (k) { return map[k]; });
+    if (c && c.custom && email) window.GZ_CUSTOM_IDS[String(email).toLowerCase()] = String(c.custom);
+};
 </script>
 <script id="gealdo-admin-js">
 (function () {
@@ -15024,11 +15152,11 @@ window.ADMIN_UIDS = [
 
     /* cek apakah email yang login terdaftar sebagai admin tambahan (koleksi admins) */
     function checkMyAdmin(be, u) {
-        window.GZ_ADMINS = []; window.GZ_PROBE = null; window.GZ_PROBE_CODE = '';
+        window.GZ_ADMINS = []; window.GZ_PROBE = null; window.GZ_PROBE_CODE = ''; window.GZ_ADMINDOC = '';
         if (!u) return Promise.resolve();
         var jobs = [];
         if (be.probeAdmin) jobs.push(be.probeAdmin().then(function (r) { window.GZ_PROBE = r.ok ? true : null; window.GZ_PROBE_CODE = r.code || ''; }).catch(function () { }));
-        if (be.isAdminDoc && u.email) jobs.push(be.isAdminDoc(u.email).then(function (ok) { if (ok) window.GZ_ADMINS = [String(u.email).trim().toLowerCase()]; }).catch(function () { }));
+        if (be.isAdminDoc && u.email) jobs.push(be.isAdminDoc(u.email).then(function (ok) { window.GZ_ADMINDOC = ok ? 'ada' : 'tidak ada'; if (ok) window.GZ_ADMINS = [String(u.email).trim().toLowerCase()]; }).catch(function (e) { window.GZ_ADMINDOC = 'gagal dibaca: ' + ((e && (e.code || e.message)) || e); }));
         return Promise.all(jobs);
     }
 
@@ -15036,56 +15164,75 @@ window.ADMIN_UIDS = [
     Backend.get().then(function (be) {
         if (be.onAuth) be.onAuth(function (u) {
             if (u && be.upsertUser) be.upsertUser(Object.assign({}, u, { nickname: (appState.user && appState.user.nickname) || '', subject: (appState.user && appState.user.subject) || '' })).catch(function (e) { console.warn('upsertUser', e); });
+            if (u && be.ensureShortId) be.ensureShortId(u, function (i) { return gzMakeId(u.email, i); }, function () { return be.loadIdConfig ? be.loadIdConfig(u.email).then(function (c) { gzApplyIdConfig(c, u.email); }) : null; }).then(function (id) {
+                if (!id) return;
+                window.GZ_SHORTID = { uid: u.uid, id: id };
+                if (authUser && authUser.uid === u.uid) authUser.shortId = id;
+                if (router.current === 'settings') renderView();
+            }).catch(function (e) { console.warn('shortId', e); });
             checkMyAdmin(be, u).then(function () { window.GZ_ADMIN_READY = true; setTimeout(function () { navSync(); if (router.current === 'admin') renderView(); }, 50); });
         });
         setInterval(navSync, 1000); setTimeout(function () { window.GZ_ADMIN_READY = true; navSync(); }, 5000);
         if (be.listQuestions && window.gzSetRemote) be.listQuestions().then(window.gzSetRemote).catch(function () { });
     });
 
-    var tab = 'users', D = { users: [], scores: {}, qs: [], admins: [] }, editId = null, loading = false, err = '', q = '';
+    var tab = 'users', D = { users: [], scores: {}, qs: [], admins: [], fb: [], fbLoaded: false, fbErr: '', idDomains: [], idCustom: [], idLoaded: false, idErr: '' }, exv = '', editId = null, loading = false, err = '', q = '';
     var fmt = function (ms) { return ms ? new Date(ms).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' }) : '-'; };
 
     function load(root) {
-        loading = true; err = '';
+        loading = true; err = ''; D.fbLoaded = false; D.idLoaded = false;
         Backend.get().then(function (be) {
             if (!be.listUsers) throw new Error('Mode demo: Firebase belum aktif.');
-            return Promise.all([be.listUsers(), be.listScores(), be.listQuestions(), be.listAdmins ? be.listAdmins().catch(function () { return null; }) : null]);
+            return Promise.all([be.listUsers(), be.listScores(), be.listQuestions(), be.listAdmins ? be.listAdmins().catch(function () { return null; }) : null, be.listAdminUids ? be.listAdminUids().catch(function () { return null; }) : null]);
         }).then(function (r) {
-            D.users = r[0]; D.scores = {}; r[1].forEach(function (x) { D.scores[x.id] = x.score || 0; }); D.qs = r[2]; D.admins = r[3] || []; D.adminsErr = r[3] === null;
+            D.users = r[0]; D.scores = {}; r[1].forEach(function (x) { D.scores[x.id] = x.score || 0; }); D.qs = r[2]; D.admins = r[3] || []; D.adminUids = r[4] || []; D.adminsErr = r[3] === null || r[4] === null;
             if (window.gzSetRemote) gzSetRemote(D.qs);
         }).catch(function (e) { err = e.code === 'permission-denied' ? 'Server menolak akses. Email yang dibaca server: ' + ((authUser && authUser.email) || '-') + '. Buka Firebase Console > Firestore > Rules, tempel isi firestore.rules terbaru (email pemilik harus programmerterkeren@gmail.com), klik Publish, lalu muat ulang halaman.' : (e.message || 'Gagal memuat data.'); })
-            .then(function () { loading = false; if (router.current === 'admin') paint(root); });
+            .then(function () { loading = false; if (router.current === 'admin') { paint(root); lazyLoad(root); } });
+    }
+
+    /* data tab Saran dan ID dimuat saat dibuka saja, supaya hemat kuota baca Firebase */
+    function lazyLoad(root) {
+        var done = function () { if (router.current === 'admin') paint(root); };
+        if (tab === 'fb' && !D.fbLoaded) {
+            D.fbErr = '';
+            Backend.get().then(function (be) { return be.listFeedback(); }).then(function (r) { D.fb = r; D.fbLoaded = true; }).catch(function (e) { D.fbErr = e.code || e.message || 'gagal'; }).then(done);
+        }
+        if (tab === 'ids' && !D.idLoaded) {
+            D.idErr = '';
+            Backend.get().then(function (be) { return Promise.all([be.listIdDomains(), be.listIdCustom()]); }).then(function (r) { D.idDomains = r[0]; D.idCustom = r[1]; D.idLoaded = true; }).catch(function (e) { D.idErr = e.code || e.message || 'gagal'; }).then(done);
+        }
     }
 
     function paint(root) {
         var tot = Object.keys(D.scores).reduce(function (a, k) { return a + D.scores[k]; }, 0);
         var card = function (l, v) { return '<div class="bg-white rounded-2xl border border-slate-200 p-3 sm:p-4 min-w-0"><p class="text-xs text-slate-500 truncate">' + l + '</p><p class="text-xl sm:text-2xl font-bold text-slate-900 mt-1">' + v + '</p></div>'; };
         var tb = function (id, l) { return '<button data-act="tab" data-id="' + id + '" class="px-4 py-2 text-sm font-semibold rounded-lg border ' + (tab === id ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-slate-700 border-slate-300') + '">' + l + '</button>'; };
-        var body = err ? '<p class="p-4 rounded-xl bg-red-50 text-red-700 text-sm border border-red-200">' + esc(err) + '</p>' : loading ? '<p class="text-sm text-slate-500">Memuat data...</p>' : tab === 'users' ? usersHtml() : tab === 'admins' ? adminsHtml() : questionsHtml();
-        root.innerHTML = '<div class="flex-1 bg-slate-50 py-6 sm:py-8 px-3 sm:px-4 animate-fade-in" data-nolang><div class="max-w-5xl 2xl:max-w-7xl mx-auto space-y-5"><div class="flex flex-wrap items-center justify-between gap-3"><h1 class="text-2xl font-bold text-slate-900">Admin</h1><div class="flex flex-wrap gap-2">' + tb('users', 'Pengguna') + tb('qs', 'Soal') + tb('admins', 'Admin') + '<button data-act="reload" class="px-4 py-2 text-sm font-semibold rounded-lg bg-slate-100 text-slate-700">Muat ulang</button></div></div>' +
+        var body = err ? '<p class="p-4 rounded-xl bg-red-50 text-red-700 text-sm border border-red-200">' + esc(err) + '</p>' : loading ? '<p class="text-sm text-slate-500">Memuat data...</p>' : tab === 'users' ? usersHtml() : tab === 'admins' ? adminsHtml() : tab === 'ids' ? idsHtml() : tab === 'fb' ? fbHtml() : questionsHtml();
+        root.innerHTML = '<div class="flex-1 bg-slate-50 py-6 sm:py-8 px-3 sm:px-4 animate-fade-in" data-nolang><div class="max-w-5xl 2xl:max-w-7xl mx-auto space-y-5"><div class="flex flex-wrap items-center justify-between gap-3"><h1 class="text-2xl font-bold text-slate-900">Admin</h1><div class="flex flex-wrap gap-2">' + tb('users', 'Pengguna') + tb('qs', 'Soal') + tb('admins', 'Admin') + tb('ids', 'ID') + tb('fb', 'Saran') + '<button data-act="reload" class="px-4 py-2 text-sm font-semibold rounded-lg bg-slate-100 text-slate-700">Muat ulang</button></div></div>' +
             '<div class="grid grid-cols-3 gap-2 sm:gap-3">' + card('Pengguna', D.users.length) + card('Total poin', tot) + card('Soal buatan', D.qs.length) + '</div>' + body + '</div></div>';
         icons();
     }
 
     function usersHtml() {
         var s = q.toLowerCase();
-        var rows = D.users.map(function (u) { u.pts = D.scores[u.id] || 0; return u; }).filter(function (u) { return !s || (u.name + ' ' + u.email + ' ' + (u.nickname || '')).toLowerCase().indexOf(s) >= 0; }).sort(function (a, b) { return b.pts - a.pts; });
-        return '<div class="flex flex-wrap gap-2"><input id="ad-q" value="' + esc(q) + '" placeholder="Cari nama atau email" class="flex-1 min-w-[200px] border border-slate-300 rounded-lg px-3 py-2 text-sm"><button data-act="csv" class="px-4 py-2 text-sm font-semibold rounded-lg bg-slate-100 text-slate-700">Unduh CSV</button></div>' +
-            '<div class="bg-white rounded-2xl border border-slate-200 overflow-x-auto"><table class="w-full text-sm"><thead class="text-left text-xs text-slate-500"><tr><th class="p-3">Profil</th><th>Username</th><th>Email</th><th>Poin</th><th>Login terakhir</th><th></th></tr></thead><tbody class="divide-y divide-slate-100">' +
+        var rows = D.users.map(function (u) { u.pts = D.scores[u.id] || 0; return u; }).filter(function (u) { return !s || (u.name + ' ' + u.email + ' ' + (u.nickname || '') + ' ' + (u.shortId || '')).toLowerCase().indexOf(s) >= 0; }).sort(function (a, b) { return b.pts - a.pts; });
+        return '<div class="flex flex-wrap gap-2"><input id="ad-q" value="' + esc(q) + '" placeholder="Cari nama, email, atau ID akun" class="flex-1 min-w-[200px] border border-slate-300 rounded-lg px-3 py-2 text-sm"><button data-act="csv" class="px-4 py-2 text-sm font-semibold rounded-lg bg-slate-100 text-slate-700">Unduh CSV</button></div>' +
+            '<div class="bg-white rounded-2xl border border-slate-200 overflow-x-auto"><table class="w-full text-sm"><thead class="text-left text-xs text-slate-500"><tr><th class="p-3">Profil</th><th>Username</th><th>Email</th><th>ID akun</th><th>Poin</th><th>Login terakhir</th><th></th></tr></thead><tbody class="divide-y divide-slate-100">' +
             (rows.length ? rows.map(function (u) {
-                return '<tr><td class="p-3">' + avatarHtml(u.name, u.photo, 'w-8 h-8') + '</td><td class="font-semibold text-slate-900">' + esc(u.nickname || (u.email || '').split('@')[0]) + '<div class="text-xs font-normal text-slate-500">' + esc(u.name) + '</div></td><td>' + esc(u.email) + '</td><td class="font-bold text-blue-600">' + u.pts + '</td><td class="text-xs text-slate-500">' + fmt(u.lastLogin) + '</td><td class="pr-3 text-right"><button data-act="delscore" data-id="' + esc(u.id) + '" class="text-xs text-red-600 font-semibold">Hapus skor</button></td></tr>';
-            }).join('') : '<tr><td colspan="6" class="p-6 text-center text-slate-500">Belum ada pengguna yang cocok.</td></tr>') + '</tbody></table></div>';
+                return '<tr><td class="p-3">' + avatarHtml(u.name, u.photo, 'w-8 h-8') + '</td><td class="font-semibold text-slate-900">' + esc(u.nickname || (u.email || '').split('@')[0]) + '<div class="text-xs font-normal text-slate-500">' + esc(u.name) + (u.shortId ? ' · ' + esc(u.shortId) : '') + '</div></td><td>' + esc(u.email) + '</td><td class="text-xs"><b class="select-all">' + esc(u.shortId || '-') + '</b><div class="text-[10px] text-slate-400 break-all max-w-[150px] select-all">' + esc(u.id) + '</div></td><td class="font-bold text-blue-600">' + u.pts + '</td><td class="text-xs text-slate-500">' + fmt(u.lastLogin) + '</td><td class="pr-3 text-right whitespace-nowrap"><button data-act="setid" data-id="' + esc(u.id) + '" class="text-xs text-blue-600 font-semibold mr-2">Ganti ID</button><button data-act="delscore" data-id="' + esc(u.id) + '" class="text-xs text-red-600 font-semibold">Hapus skor</button></td></tr>';
+            }).join('') : '<tr><td colspan="7" class="p-6 text-center text-slate-500">Belum ada pengguna yang cocok.</td></tr>') + '</tbody></table></div>';
     }
 
     function adminsHtml() {
         var owners = (window.ADMIN_ALLOW || []).map(function (x) { return String(x).toLowerCase(); });
-        var rows = owners.map(function (m) { return { email: m, owner: true }; }).concat(D.admins.filter(function (a) { return owners.indexOf(a.id) < 0; }).map(function (a) { return { email: a.id, by: a.addedBy }; }));
+        var rows = owners.map(function (m) { return { email: m, owner: true }; }).concat(D.admins.filter(function (a) { return owners.indexOf(a.id) < 0; }).map(function (a) { return { email: a.id, by: a.addedBy }; })).concat((D.adminUids || []).map(function (a) { return { email: a.shortId || a.id, by: a.addedBy, uidDoc: a.id }; }));
         var note = D.adminsErr ? '<p class="p-3 rounded-xl bg-amber-50 text-amber-800 text-xs border border-amber-200">Daftar admin tambahan belum bisa dimuat. Publikasikan firestore.rules terbaru di Firebase Console (tab Rules), lalu klik Muat ulang.</p>' : '';
-        return '<div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-3"><h2 class="font-bold text-slate-900">Tambah email admin</h2>' +
-            '<div class="flex flex-col sm:flex-row gap-2"><input id="ad-email" type="email" inputmode="email" autocapitalize="off" placeholder="email@gmail.com" class="flex-1 min-w-0 border border-slate-300 rounded-lg px-3 py-2 text-sm"><button data-act="addadmin" class="px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-lg">Tambah</button></div>' +
-            '<p class="text-xs text-slate-500">Email harus akun Google yang sudah terverifikasi. Admin baru langsung aktif saat login ulang.</p></div>' + note +
+        return '<div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-3"><h2 class="font-bold text-slate-900">Tambah admin</h2>' +
+            '<div class="flex flex-col sm:flex-row gap-2"><input id="ad-email" type="text" autocapitalize="off" autocomplete="off" placeholder="ID akun (777JAYA@3003uid) atau email" class="flex-1 min-w-0 border border-slate-300 rounded-lg px-3 py-2 text-sm"><button data-act="addadmin" class="px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-lg">Tambah</button></div>' +
+            '<p class="text-xs text-slate-500">Cukup tempel ID akun orangnya (lihat di Pengaturan miliknya atau tab Pengguna). Orang itu harus sudah pernah login sekali. Email Google terverifikasi juga masih bisa dipakai. Admin baru aktif saat login ulang.</p></div>' + note +
             '<div class="bg-white rounded-2xl border border-slate-200 divide-y divide-slate-100">' + rows.map(function (a) {
-                return '<div class="p-4 flex items-center gap-3"><div class="min-w-0 flex-1"><p class="text-sm font-semibold text-slate-900 truncate">' + esc(a.email) + '</p><p class="text-xs text-slate-500">' + (a.owner ? 'Pemilik (tetap)' : 'Ditambahkan oleh ' + esc(a.by || '-')) + '</p></div>' + (a.owner ? '' : '<button data-act="deladmin" data-id="' + esc(a.email) + '" class="text-xs text-red-600 font-semibold">Hapus</button>') + '</div>';
+                return '<div class="p-4 flex items-center gap-3"><div class="min-w-0 flex-1"><p class="text-sm font-semibold text-slate-900 truncate">' + esc(a.email) + '</p><p class="text-xs text-slate-500">' + (a.owner ? 'Pemilik (tetap)' : 'Ditambahkan oleh ' + esc(a.by || '-')) + '</p></div>' + (a.owner ? '' : '<button data-act="' + (a.uidDoc ? 'deladminuid' : 'deladmin') + '" data-id="' + esc(a.uidDoc || a.email) + '" data-label="' + esc(a.email) + '" class="text-xs text-red-600 font-semibold">Hapus</button>') + '</div>';
             }).join('') + '</div>';
     }
 
@@ -15095,23 +15242,82 @@ window.ADMIN_UIDS = [
         var form = '<div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-3"><h2 class="font-bold text-slate-900">' + (editId ? 'Ubah soal' : 'Tambah soal') + '</h2>' +
             '<select id="qf-topic" class="' + inp + '">' + mathTopics.map(function (t) { return '<option' + (t === e.topic ? ' selected' : '') + '>' + esc(t) + '</option>'; }).join('') + '</select>' +
             '<textarea id="qf-q" rows="3" class="' + inp + '" placeholder="Teks soal">' + esc(e.question || '') + '</textarea>' +
-            '<input id="qf-img" class="' + inp + '" placeholder="Link gambar (https://... atau /soal/gambar.png), boleh kosong" value="' + esc(e.image || '') + '"><div id="qf-prev"></div>' +
+            '<input id="qf-img" class="' + inp + '" placeholder="Link gambar (https://... atau /soal/gambar.png), boleh kosong" value="' + esc(e.image || '') + '"><input id="qf-ifile" type="file" accept="image/*,.svg" class="text-xs block"><div id="qf-prev"></div>' +
             [0, 1, 2, 3].map(function (i) { return '<div class="flex items-center gap-2"><input type="radio" name="qf-c" value="' + i + '"' + (i === ci ? ' checked' : '') + '><span class="font-bold text-sm w-4">' + 'ABCD'[i] + '</span><input class="qf-o ' + inp + '" placeholder="Pilihan ' + 'ABCD'[i] + '" value="' + esc(o[i] || '') + '"></div>'; }).join('') +
             '<p class="text-xs text-slate-500">Pilih tombol bulat di samping jawaban yang benar.</p><textarea id="qf-x" rows="2" class="' + inp + '" placeholder="Pembahasan (opsional)">' + esc(e.explanation || '') + '</textarea>' +
+            '<div class="rounded-xl border border-dashed border-slate-300 p-3 space-y-2"><p class="text-xs font-semibold text-slate-700">Gambar atau SVG untuk pembahasan (opsional)</p><p class="text-[11px] text-slate-500">Unggah foto/gambar, unggah file .svg, atau tempel kode SVG. SVG yang memakai animasi (SMIL/CSS) akan bergerak saat pembahasan tampil. Tanpa animasi sendiri, SVG diputar bertahap mengikuti baris pembahasan.</p>' +
+            '<input id="qf-xfile" type="file" accept="image/*,.svg" class="text-xs block">' +
+            '<textarea id="qf-xsvg" rows="3" class="' + inp + ' font-mono text-xs" placeholder="Atau tempel kode SVG di sini"></textarea>' +
+            '<input id="qf-xurl" class="' + inp + '" placeholder="Atau link gambar (https://...)" value="' + esc(/^https:|^\//.test(exv) ? exv : '') + '">' +
+            '<div id="qf-xprev">' + (safeUrl(exv) ? '<img src="' + safeUrl(exv) + '" alt="" class="max-h-40 rounded-lg border border-slate-200 bg-white">' : '') + '</div>' +
+            '<button type="button" data-act="xclear" class="text-xs text-red-600 font-semibold">Hapus gambar pembahasan</button></div>' +
             '<div class="flex gap-2"><button data-act="saveq" class="px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-lg">Simpan soal</button>' + (editId ? '<button data-act="cancelq" class="px-4 py-2 bg-slate-100 text-slate-700 text-sm font-semibold rounded-lg">Batal</button>' : '') + '</div></div>';
         var list = D.qs.map(function (x) {
             var im = safeUrl(x.image);
-            return '<div class="bg-white rounded-2xl border border-slate-200 p-4 flex gap-3"><div class="min-w-0 flex-1"><span class="text-[11px] font-bold text-blue-700">' + esc(x.topic) + '</span><p class="text-sm text-slate-800 mt-1 break-words">' + esc(x.question) + '</p><p class="text-xs text-emerald-700 mt-1">Kunci: ' + esc(x.correct) + '</p></div>' + (im ? '<img src="' + im + '" alt="" class="h-14 rounded-lg border border-slate-200" onerror="this.style.display=\'none\'">' : '') +
+            return '<div class="bg-white rounded-2xl border border-slate-200 p-4 flex gap-3"><div class="min-w-0 flex-1"><span class="text-[11px] font-bold text-blue-700">' + esc(x.topic) + '</span><p class="text-sm text-slate-800 mt-1 break-words">' + esc(x.question) + '</p><p class="text-xs text-emerald-700 mt-1">Kunci: ' + esc(x.correct) + '</p></div>' + (im ? '<img src="' + im + '" alt="" class="h-14 rounded-lg border border-slate-200" onerror="this.style.display=\'none\'">' : '') + (x.explainImage ? '<span class="text-[10px] font-bold text-violet-700 self-start">Pembahasan bergambar</span>' : '') +
                 '<div class="flex flex-col gap-1 text-xs font-semibold"><button data-act="editq" data-id="' + esc(x.id) + '" class="text-blue-600">Ubah</button><button data-act="delq" data-id="' + esc(x.id) + '" class="text-red-600">Hapus</button></div></div>';
         }).join('') || '<p class="text-sm text-slate-500">Belum ada soal buatan.</p>';
         return form + '<div class="space-y-3">' + list + '</div>';
     }
 
+    function fbHtml() {
+        if (D.fbErr) return '<p class="p-4 rounded-xl bg-red-50 text-red-700 text-sm border border-red-200">Saran belum bisa dimuat: ' + esc(D.fbErr) + '</p>';
+        if (!D.fbLoaded) return '<p class="text-sm text-slate-500">Memuat saran...</p>';
+        if (!D.fb.length) return '<p class="text-sm text-slate-500">Belum ada saran.</p>';
+        return '<p class="text-xs text-slate-500">Menampilkan hingga 100 saran terbaru.</p><div class="bg-white rounded-2xl border border-slate-200 divide-y divide-slate-100">' + D.fb.map(function (f) {
+            return '<div class="p-4 flex gap-3"><div class="min-w-0 flex-1"><p class="text-sm font-semibold text-slate-900">' + esc(f.name || '-') + ' <span class="text-[11px] font-bold text-blue-700">' + esc(f.category || '') + '</span></p><p class="text-sm text-slate-700 mt-1 break-words whitespace-pre-line">' + esc(f.text || '') + '</p><p class="text-xs text-slate-400 mt-1">' + fmt(f.createdAt) + ' · ' + ((f.helpful || []).length) + ' menilai berguna</p></div><button data-act="delfb" data-id="' + esc(f.id) + '" class="text-xs text-red-600 font-semibold self-start">Hapus</button></div>';
+        }).join('') + '</div>';
+    }
+
+    function idsHtml() {
+        if (D.idErr) return '<p class="p-4 rounded-xl bg-red-50 text-red-700 text-sm border border-red-200">Pengaturan ID belum bisa dimuat: ' + esc(D.idErr) + '. Pastikan firestore.rules terbaru sudah dipublikasikan.</p>';
+        if (!D.idLoaded) return '<p class="text-sm text-slate-500">Memuat pengaturan ID...</p>';
+        var inp = 'border border-slate-300 rounded-lg px-3 py-2 text-sm min-w-0';
+        var doms = '<div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-3"><h2 class="font-bold text-slate-900">Domain email dengan ID khusus</h2>' +
+            '<p class="text-xs text-slate-500">Bawaan: <b>smp.belajar.id</b> mendapat ID cantik berakhiran <b>@3003uid</b>. Email lain mendapat ID acak berakhiran <b>@2903uid</b>. Tambahkan domain lain di sini.</p>' +
+            '<div class="flex flex-col sm:flex-row gap-2"><input id="id-dom" placeholder="domain, mis. sma.belajar.id" autocapitalize="off" class="flex-1 ' + inp + '"><input id="id-suf" placeholder="4 angka akhiran, mis. 3103" inputmode="numeric" maxlength="4" class="sm:w-48 ' + inp + '"><label class="flex items-center gap-2 text-sm text-slate-700"><input id="id-pty" type="checkbox" checked> ID cantik</label><button data-act="addidom" class="px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-lg">Simpan</button></div>' +
+            (D.idDomains.length ? '<div class="divide-y divide-slate-100">' + D.idDomains.map(function (d) { return '<div class="py-2 flex items-center gap-3 text-sm"><span class="flex-1 min-w-0 truncate"><b>@' + esc(d.id) + '</b> · @' + esc(d.suffix) + 'uid · ' + (d.pretty ? 'cantik' : 'acak') + '</span><button data-act="delidom" data-id="' + esc(d.id) + '" class="text-xs text-red-600 font-semibold">Hapus</button></div>'; }).join('') + '</div>' : '<p class="text-xs text-slate-400">Belum ada domain tambahan.</p>') + '</div>';
+        var cus = '<div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-3"><h2 class="font-bold text-slate-900">ID khusus untuk email tertentu</h2>' +
+            '<p class="text-xs text-slate-500">Isi 3 angka + 4 huruf (mis. 777JAYA); akhiran @3003uid / @2903uid ditambahkan otomatis sesuai domain. Berlaku untuk orang yang belum punya ID. Untuk yang sudah punya ID, pakai tombol Ganti ID di tab Pengguna.</p>' +
+            '<div class="flex flex-col sm:flex-row gap-2"><input id="id-cem" placeholder="email@domain" autocapitalize="off" class="flex-1 ' + inp + '"><input id="id-cco" placeholder="777JAYA" maxlength="7" autocapitalize="characters" class="sm:w-40 ' + inp + '"><button data-act="addidcus" class="px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-lg">Simpan</button></div>' +
+            (D.idCustom.length ? '<div class="divide-y divide-slate-100">' + D.idCustom.map(function (d) { return '<div class="py-2 flex items-center gap-3 text-sm"><span class="flex-1 min-w-0 truncate"><b>' + esc(d.id) + '</b> → ' + esc(d.code) + '</span><button data-act="delidcus" data-id="' + esc(d.id) + '" class="text-xs text-red-600 font-semibold">Hapus</button></div>'; }).join('') + '</div>' : '<p class="text-xs text-slate-400">Belum ada ID khusus.</p>') + '</div>';
+        return doms + cus;
+    }
+
     function csv() {
-        var r = [['Username', 'Nama', 'Email', 'Poin', 'Login terakhir']].concat(D.users.map(function (u) { return [u.nickname || '', u.name || '', u.email || '', D.scores[u.id] || 0, fmt(u.lastLogin)]; }));
+        var r = [['Username', 'Nama', 'Email', 'ID akun', 'UID teknis', 'Poin', 'Login terakhir']].concat(D.users.map(function (u) { return [u.nickname || '', u.name || '', u.email || '', u.shortId || '', u.id || '', D.scores[u.id] || 0, fmt(u.lastLogin)]; }));
         var t = r.map(function (c) { return c.map(function (v) { v = String(v); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; }).join(','); }).join('\n');
         var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + t], { type: 'text/csv' })); a.download = 'pengguna-gealdo.csv'; a.click();
     }
+
+    /* ===== unggah gambar / SVG dari halaman admin (disimpan sebagai data di dokumen soal) ===== */
+    function svgToData(t) {
+        t = String(t || '').trim();
+        if (!/^(<\?xml[\s\S]*?\?>\s*)?<svg[\s>]/i.test(t)) throw new Error('Kode SVG harus diawali <svg ...>');
+        t = t.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*')/gi, '').replace(/<\?xml[\s\S]*?\?>/i, '');
+        if (!/xmlns\s*=/.test(t.slice(0, 400))) t = t.replace(/<svg/i, '<svg xmlns="http://www.w3.org/2000/svg"');
+        return 'data:image/svg+xml;utf8,' + encodeURIComponent(t).replace(/'/g, '%27');
+    }
+    function fileToData(file, maxSide) {
+        return new Promise(function (res, rej) {
+            if (!file) return rej(new Error('Tidak ada file.'));
+            var fr = new FileReader(); fr.onerror = function () { rej(new Error('File tidak bisa dibaca.')); };
+            if (/svg/i.test(file.type) || /\.svg$/i.test(file.name)) { fr.onload = function () { try { res(svgToData(String(fr.result))); } catch (e) { rej(e); } }; fr.readAsText(file); return; }
+            fr.onload = function () {
+                var im = new Image(); im.onerror = function () { rej(new Error('Gambar tidak bisa dibaca.')); };
+                im.onload = function () {
+                    var k = Math.min(1, maxSide / Math.max(im.width, im.height)), c = document.createElement('canvas');
+                    c.width = Math.max(1, Math.round(im.width * k)); c.height = Math.max(1, Math.round(im.height * k));
+                    var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height);
+                    res(c.toDataURL('image/jpeg', 0.8));
+                };
+                im.src = fr.result;
+            };
+            fr.readAsDataURL(file);
+        });
+    }
+    function showXPrev() { var el = $('qf-xprev'); if (el) el.innerHTML = safeUrl(exv) ? '<img src="' + safeUrl(exv) + '" alt="" class="max-h-40 rounded-lg border border-slate-200 bg-white">' : (exv ? '<p class="text-xs text-red-600">Gambar terlalu besar atau formatnya tidak diterima.</p>' : ''); }
+    function showQPrev() { var el = $('qf-prev'), u = safeUrl($('qf-img').value); if (el) el.innerHTML = u ? '<img src="' + u + '" alt="" class="max-h-32 rounded-lg border border-slate-200 bg-white">' : ''; }
 
     function saveQ(root) {
         var opts = [].map.call(document.querySelectorAll('.qf-o'), function (i) { return i.value.trim(); });
@@ -15119,8 +15325,10 @@ window.ADMIN_UIDS = [
         if (!text) return toast('Isi teks soal dulu.', 'warn');
         if (opts.filter(Boolean).length < 2 || !opts[ci]) return toast('Isi minimal dua pilihan dan pastikan jawaban benar tidak kosong.', 'warn');
         if (img && !safeUrl(img)) return toast('Link gambar harus diawali https:// atau /.', 'warn');
-        var data = { topic: $('qf-topic').value, question: text, image: img, options: opts.filter(Boolean), correct: opts[ci], explanation: $('qf-x').value.trim(), createdBy: authUser.uid };
-        Backend.get().then(function (be) { return be.saveQuestion(data, editId); }).then(function () { toast('Soal tersimpan.', 'success'); editId = null; load(root); }).catch(function (e) { toast('Gagal menyimpan: ' + (e.code || e.message), 'error'); });
+        if (exv && !safeUrl(exv)) return toast('Gambar pembahasan terlalu besar atau formatnya tidak diterima.', 'warn');
+        if ((img.length + exv.length) > 900000) return toast('Gambar soal + gambar pembahasan terlalu besar (maks sekitar 900 KB). Perkecil salah satunya.', 'warn');
+        var data = { topic: $('qf-topic').value, question: text, image: img, explainImage: exv, options: opts.filter(Boolean), correct: opts[ci], explanation: $('qf-x').value.trim(), createdBy: authUser.uid };
+        Backend.get().then(function (be) { return be.saveQuestion(data, editId); }).then(function () { toast('Soal tersimpan.', 'success'); editId = null; exv = ''; load(root); }).catch(function (e) { toast('Gagal menyimpan: ' + (e.code || e.message), 'error'); });
     }
 
     function bind(root) {
@@ -15129,20 +15337,65 @@ window.ADMIN_UIDS = [
             if (e.target.id === 'ad-q') { q = e.target.value; var p = e.target.selectionStart, x = $('ad-q'); paint(root); x = $('ad-q'); if (x) { x.focus(); x.setSelectionRange(p, p); } }
             if (e.target.id === 'qf-img') { var u = safeUrl(e.target.value); $('qf-prev').innerHTML = u ? '<img src="' + u + '" alt="" class="max-h-32 rounded-lg border border-slate-200" onerror="this.style.display=\'none\'">' : ''; }
         });
+        root.addEventListener('input', function (e) {
+            if (e.target.id === 'qf-xsvg') { var v = e.target.value.trim(); if (!v) return; try { exv = svgToData(v); } catch (x) { exv = ''; } showXPrev(); }
+            if (e.target.id === 'qf-xurl') { exv = e.target.value.trim(); showXPrev(); }
+        });
+        root.addEventListener('change', function (e) {
+            var t = e.target;
+            if (t.id === 'qf-xfile' && t.files && t.files[0]) fileToData(t.files[0], 900).then(function (d) { exv = d; showXPrev(); if (!safeUrl(d)) toast('Gambar terlalu besar. Pakai gambar yang lebih kecil.', 'warn'); }).catch(function (x) { toast(x.message, 'warn'); });
+            if (t.id === 'qf-ifile' && t.files && t.files[0]) fileToData(t.files[0], 800).then(function (d) { $('qf-img').value = d; showQPrev(); if (!safeUrl(d)) toast('Gambar terlalu besar. Pakai gambar yang lebih kecil.', 'warn'); }).catch(function (x) { toast(x.message, 'warn'); });
+        });
         root.addEventListener('click', function (e) {
             var b = e.target.closest('[data-act]'); if (!b || router.current !== 'admin') return;
             var a = b.dataset.act, id = b.dataset.id;
-            if (a === 'tab') { tab = id; paint(root); }
+            if (a === 'tab') { tab = id; paint(root); lazyLoad(root); }
             else if (a === 'reload') load(root);
             else if (a === 'csv') csv();
             else if (a === 'saveq') saveQ(root);
-            else if (a === 'cancelq') { editId = null; paint(root); }
-            else if (a === 'editq') { editId = id; paint(root); window.scrollTo(0, 0); }
+            else if (a === 'cancelq') { editId = null; exv = ''; paint(root); }
+            else if (a === 'editq') { editId = id; exv = (D.qs.filter(function (x) { return x.id === id; })[0] || {}).explainImage || ''; paint(root); window.scrollTo(0, 0); }
+            else if (a === 'xclear') { exv = ''; ['qf-xsvg', 'qf-xurl', 'qf-xfile'].forEach(function (k) { if ($(k)) $(k).value = ''; }); showXPrev(); }
+            else if (a === 'delfb') confirmModal('Hapus saran?', 'Saran ini dihapus untuk semua pengguna.', function () { Backend.get().then(function (be) { return be.removeFeedback(id); }).then(function () { D.fb = D.fb.filter(function (f) { return f.id !== id; }); toast('Saran dihapus.', 'success'); paint(root); }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); }); });
+            else if (a === 'addidom') {
+                var dm = ($('id-dom').value || '').trim().toLowerCase().replace(/^@/, ''), sf = ($('id-suf').value || '').trim();
+                if (!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(dm)) return toast('Domain tidak valid, contoh: sma.belajar.id', 'warn');
+                if (!/^\d{4}$/.test(sf) || sf === '2903') return toast('Akhiran harus 4 angka dan bukan 2903.', 'warn');
+                Backend.get().then(function (be) { return be.saveIdDomain(dm, sf, $('id-pty').checked); }).then(function () { toast('Domain disimpan.', 'success'); D.idLoaded = false; paint(root); lazyLoad(root); }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); });
+            }
+            else if (a === 'delidom') confirmModal('Hapus domain?', '@' + id + ' kembali memakai ID acak untuk pendaftar baru. ID yang sudah dibuat tidak berubah.', function () { Backend.get().then(function (be) { return be.removeIdDomain(id); }).then(function () { D.idLoaded = false; paint(root); lazyLoad(root); }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); }); });
+            else if (a === 'addidcus') {
+                var ce = ($('id-cem').value || '').trim().toLowerCase(), cc = ($('id-cco').value || '').trim().toUpperCase();
+                if (!/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/.test(ce)) return toast('Email tidak valid.', 'warn');
+                if (!/^\d{3}[A-Z]{4}$/.test(cc)) return toast('Kode harus 3 angka lalu 4 huruf, contoh 777JAYA.', 'warn');
+                Backend.get().then(function (be) { return be.saveIdCustom(ce, cc); }).then(function () { toast('ID khusus disimpan.', 'success'); D.idLoaded = false; paint(root); lazyLoad(root); }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); });
+            }
+            else if (a === 'delidcus') Backend.get().then(function (be) { return be.removeIdCustom(id); }).then(function () { D.idLoaded = false; paint(root); lazyLoad(root); }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); });
+            else if (a === 'setid') {
+                var u0 = D.users.filter(function (x) { return x.id === id; })[0] || {}, cur = u0.shortId || '';
+                var nv = window.prompt('ID akun baru untuk ' + (u0.nickname || u0.name || id) + '\nFormat: 3 angka + 4 huruf + akhiran, contoh 777JAYA@3003uid', cur);
+                if (!nv) return;
+                var mm = /^(\d{3})([A-Za-z]{4})@(\d{4})uid$/i.exec(nv.replace(/\s/g, ''));
+                if (!mm) return toast('Format ID tidak valid. Contoh: 777JAYA@3003uid', 'warn');
+                var nid = mm[1] + mm[2].toUpperCase() + '@' + mm[3] + 'uid';
+                Backend.get().then(function (be) { return be.setUserShortId(id, nid, cur); }).then(function () { toast('ID diganti menjadi ' + nid, 'success'); load(root); }).catch(function (x) { toast(x.code === 'permission-denied' ? 'Ditolak: ID sudah dipakai orang lain atau akhirannya belum diizinkan server.' : 'Gagal: ' + (x.code || x.message), 'error'); });
+            }
             else if (a === 'addadmin') {
-                var em = ($('ad-email').value || '').trim().toLowerCase();
-                if (!/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/.test(em)) return toast('Format email tidak valid.', 'warn');
+                var raw = ($('ad-email').value || '').replace(/\s/g, ''), em = raw.toLowerCase(), mid = /^(\d{3})([A-Za-z]{4})@(2903|3003)uid$/i.exec(raw);
+                if (mid) {
+                    var sid = mid[1] + mid[2].toUpperCase() + '@' + mid[3] + 'uid';
+                    Backend.get().then(function (be) {
+                        return be.resolveShortId(sid).then(function (uid) {
+                            if (!uid) { toast('ID ' + sid + ' belum terdaftar. Orang itu harus login sekali dulu.', 'warn'); return null; }
+                            return be.addAdminUid(uid, sid, (authUser && (authUser.shortId || authUser.email)) || '').then(function () { toast('Admin ditambahkan.', 'success'); load(root); });
+                        });
+                    }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); });
+                    return;
+                }
+                if (!/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/.test(em)) return toast('Isi ID akun (mis. 777JAYA@3003uid) atau email yang valid.', 'warn');
                 Backend.get().then(function (be) { return be.addAdmin(em, authUser.email); }).then(function () { toast('Admin ditambahkan.', 'success'); load(root); }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); });
             }
+            else if (a === 'deladminuid') confirmModal('Hapus admin?', (b.dataset.label || id) + ' tidak lagi bisa mengakses menu Admin.', function () { Backend.get().then(function (be) { return be.removeAdminUid(id); }).then(function () { load(root); }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); }); });
             else if (a === 'deladmin') confirmModal('Hapus admin?', id + ' tidak lagi bisa mengakses menu Admin.', function () { Backend.get().then(function (be) { return be.removeAdmin(id); }).then(function () { load(root); }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); }); });
             else if (a === 'delq') confirmModal('Hapus soal?', 'Soal ini akan hilang dari bank soal semua pengguna.', function () { Backend.get().then(function (be) { return be.deleteQuestion(id); }).then(function () { load(root); }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); }); });
             else if (a === 'delscore') confirmModal('Hapus dari papan skor?', 'Skor pengguna ini dihapus dari papan skor. Data login tetap ada.', function () { Backend.get().then(function (be) { return be.deleteScore(id); }).then(function () { load(root); }).catch(function (x) { toast('Gagal: ' + (x.code || x.message), 'error'); }); });
@@ -15160,7 +15413,7 @@ window.ADMIN_UIDS = [
             else if (!em) msg = 'Google tidak mengirim email untuk akun ini, jadi pengenalan lewat email tidak bisa dipakai. Gunakan kunci UID di bawah.';
             else if (!u.verified) msg = 'Email ' + esc(em) + ' belum terverifikasi oleh Google, jadi belum bisa dipakai sebagai admin.';
             else msg = 'Kamu masuk sebagai <b class="break-all">' + esc(em) + '</b>, tetapi email ini belum terdaftar sebagai admin. Masuk dengan email pemilik (' + esc((window.ADMIN_ALLOW || []).join(', ')) + ') atau minta pemilik menambahkanmu lewat Admin &gt; Admin.' +
-                '<span class="block mt-3 text-xs text-slate-500 text-left break-words">Rincian: email terbaca = ' + esc(em) + '; terverifikasi = ' + (u.verified ? 'ya' : 'tidak') + '; pemeriksaan server = ' + esc(window.GZ_PROBE_CODE || '-') + '.</span>';
+                '<span class="block mt-3 text-xs text-slate-500 text-left break-words">Rincian: email terbaca = ' + esc(em) + '; terverifikasi = ' + (u.verified ? 'ya' : 'tidak') + '; pemeriksaan server = ' + esc(window.GZ_PROBE_CODE || '-') + '; dokumen admins/' + esc(em.toLowerCase()) + ' = ' + esc(window.GZ_ADMINDOC || '-') + '.</span>';
             if (u && u.uid && window.GZ_MODE === 'firebase' && msg.indexOf('Memeriksa') !== 0)
                 msg += '<span class="block mt-3 text-xs text-slate-600 text-left break-words"><b>Kunci UID:</b> ID akun ini <b class="select-all">' + esc(u.uid) + '</b>. Jika ini akun pemilik, tempel ID itu ke <code>ADMIN_UIDS</code> di index.html dan ke <code>isOwner()</code> di firestore.rules (Publish), lalu muat ulang.</span>';
             root.innerHTML = '<div class="flex-1 flex items-center justify-center p-6" data-nolang><div class="max-w-md w-full bg-white rounded-2xl border border-slate-200 p-6 text-center"><h1 class="font-bold text-slate-900 text-lg">' + (msg.indexOf('Memeriksa') === 0 ? 'Memeriksa akses' : 'Akses ditolak') + '</h1><p class="text-sm text-slate-600 mt-2">' + msg + '</p>' + btn + '</div></div>';
