@@ -177,8 +177,8 @@ p {
 
 @media (max-width: 640px) { .bird:nth-of-type(n+3) { display: none; } .brand { left: 16px; top: 16px; } }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; }
-  .bird { display: none; }
+  .code { transform: none !important; transition: none; }
+  .sun::before { animation-duration: 120s; }
 }
 </style>
 </head>
@@ -202,7 +202,7 @@ p {
     <span class="sun"><i></i><i></i></span>
     <span>4</span>
   </div>
-  <h1>Halaman mana yang kamu cari?</h1>
+  <h1>Halaman apa yang anda cari?</h1>
   <p>Alamat yang kamu tuju tidak ada atau sudah dipindahkan.</p>
   <a class="home" href="/index.html">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
@@ -214,7 +214,7 @@ p {
 (function () {
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var fx = document.getElementById('fx'), r = Math.random, i, e;
-  if (!reduce) {
+  {
     for (i = 0; i < 16; i++) {          // partikel naik pelan
       e = document.createElement('i'); e.className = 'dot';
       var z = 3 + r() * 6;
@@ -226,6 +226,8 @@ p {
       e.style.cssText = 'left:' + (5 + r() * 90) + '%;top:' + (8 + r() * 60) + '%;--z:' + (10 + r() * 12).toFixed(0) + 'px;--t:' + (2 + r() * 2).toFixed(1) + 's;--d:-' + (r() * 3).toFixed(1) + 's';
       fx.appendChild(e);
     }
+  }
+  if (!reduce) {
     // parallax mengikuti kursor / sentuhan
     var code = document.querySelector('.code');
     addEventListener('pointermove', function (ev) {
