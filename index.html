@@ -5409,7 +5409,7 @@ async function makeFirebase() {
         uid: u.uid,
         name: u.displayName || (u.email || 'pengguna').split('@')[0],
         photo: u.photoURL || '',
-        email: u.email || ((u.providerData || []).filter(x => x && x.email)[0] || {}).email || '',
+        email: String(u.email || ((u.providerData || []).filter(x => x && x.email)[0] || {}).email || (u.reloadUserInfo && (u.reloadUserInfo.email || ((u.reloadUserInfo.providerUserInfo || []).filter(x => x && x.email)[0] || {}).email)) || '').trim().toLowerCase(),
         providers: (u.providerData || []).map(x => x && x.providerId).join(',') || 'tanpa-provider',
         anon: !!u.isAnonymous,
         verified: !!u.emailVerified || (u.providerData || []).some(x => x && x.providerId === 'google.com')
@@ -5419,7 +5419,11 @@ async function makeFirebase() {
         mode: 'firebase',
         async upsertUser(u) {
             /* nickname hanya dikirim bila sudah ada; username diubah lewat claimUsername supaya tetap satu per akun */
-            const d = { name: String(u.name || '').slice(0, 60), email: u.email || '', photo: u.photo || '', lastLogin: F.serverTimestamp() };
+            /* hanya tulis kolom yang terisi: login tanpa email/foto tidak lagi menimpa data lama dengan kosong */
+            const d = { lastLogin: F.serverTimestamp() };
+            if (u.name) d.name = String(u.name).slice(0, 60);
+            if (u.email) d.email = String(u.email).trim().toLowerCase();
+            if (u.photo) d.photo = u.photo;
             if (u.subject) d.subject = String(u.subject).slice(0, 30);
             await F.setDoc(F.doc(db, 'users', u.uid), d, { merge: true });
         },
@@ -5468,7 +5472,7 @@ async function makeFirebase() {
                     const stale = [...new Set([oldKey, oldLow, low])].filter(k => old && k && k !== key);
                     const sOld = await Promise.all(stale.map(k => tx.get(F.doc(db, 'usernames', k))));
                     tx.set(refU, { uid: uid, name: String(nick) });
-                    tx.set(refMe, { name: String(user.name || '').slice(0, 60), email: user.email || '', photo: user.photo || '', nickname: String(nick), lastLogin: F.serverTimestamp() }, { merge: true });
+                    tx.set(refMe, Object.assign({ nickname: String(nick), lastLogin: F.serverTimestamp() }, user.name ? { name: String(user.name).slice(0, 60) } : {}, user.email ? { email: String(user.email).trim().toLowerCase() } : {}, user.photo ? { photo: user.photo } : {}), { merge: true });
                     sOld.forEach((d, i) => { if (d.exists() && d.data().uid === uid) tx.delete(F.doc(db, 'usernames', stale[i])); });
                     return true;
                 });
@@ -5592,9 +5596,14 @@ async function makeFirebase() {
         async removeIdCustom(email) {
             await F.deleteDoc(F.doc(db, 'id_custom', String(email).toLowerCase()));
         },
-        async setUserShortId(uid, newId, oldId) {
+        async setUserShortId(uid, newId, oldId, extra) {
             await F.setDoc(F.doc(db, 'uids', newId), { uid: uid, createdAt: F.serverTimestamp() });
-            await F.setDoc(F.doc(db, 'users', uid), { shortId: newId }, { merge: true });
+            const refMe = F.doc(db, 'users', uid), add = { shortId: newId };
+            try {
+                const cur = (await F.getDoc(refMe)).data() || {};
+                ['name', 'photo', 'email'].forEach(k => { if (!cur[k] && extra && extra[k]) add[k] = extra[k]; });
+            } catch (e) { }
+            await F.setDoc(refMe, add, { merge: true });
             if (oldId && oldId !== newId) { try { await F.deleteDoc(F.doc(db, 'uids', oldId)); } catch (e) { } }
         },
         async listFeedback() {
@@ -13381,7 +13390,7 @@ body[data-view=test] header [role=link] { pointer-events: none; }
 
         var path = pathOf(v, p);
 
-        if (curPath() !== path) {
+        if (curPath() !== path && v !== 'test' && v !== 'quiz') {
             try {
                 history.pushState(null, '', HASH ? '#/tka' + (path === '/' ? '' : path) : '/tka' + (path === '/' ? '' : path));
             }
@@ -13397,6 +13406,7 @@ body[data-view=test] header [role=link] { pointer-events: none; }
         silent = false;
 
         try {
+            if (router.current === 'test' || router.current === 'quiz') return;
             var _q = pathOf(router.current, router.params); _q = '/tka' + (_q === '/' ? '' : _q); history.replaceState(null, '', HASH ? '#' + _q : _q);
         }
         catch (e) {
@@ -13416,6 +13426,9 @@ body[data-view=test] header [role=link] { pointer-events: none; }
     addEventListener('DOMContentLoaded', function () {
         if (curPath() !== '/')
             fromUrl();
+
+        /* alamat tidak lagi berubah ke /tes, jadi tes yang sedang berjalan dilanjutkan dari penyimpanan */
+        try { if (curPath() !== '/admin' && savedTest() && router.current !== 'test') { silent = true; router.navigate('test'); silent = false; } } catch (e) { silent = false; }
     });
 
     var _tg = window.toggleNavDrawer;
@@ -13537,7 +13550,7 @@ body[data-view=test] header [role=link] { pointer-events: none; }
             if (d)
                 ok++;
 
-            rows += '<button type="button" class="gz-qrow' + (i === currentTestIndex ? ' is-now' : '') + '" data-q="' + i + '">' +
+            rows += '<button type="button" class="gz-qrow' + (i === currentTestIndex ? ' is-now' : '') + (d ? ' is-done' : '') + '" data-q="' + i + '" aria-label="Soal ' + (i + 1) + (d ? ', sudah dikerjakan' : ', belum dikerjakan') + '" title="' + esc(q.topic || '') + '">' +
                 '<span class="gz-qno' + (d ? ' is-done' : '') + '">' + (i + 1) + '</span>' +
                 '<span class="gz-qtxt"><b>' + esc(q.topic || '') + '</b><span>' + esc(qSnippet(q)) + '</span></span>' +
                 '<span class="gz-qst' + (d ? ' is-done' : '') + '">' + (d ? GZI.i('check', 14) + ' Dijawab' : 'Belum dijawab') + '</span></button>';
@@ -13549,6 +13562,7 @@ body[data-view=test] header [role=link] { pointer-events: none; }
 
         m.innerHTML = '<div class="gz-qback" data-close></div><div class="gz-qpanel" role="dialog" aria-modal="true" aria-label="Daftar Soal">' +
             '<div class="gz-qhead"><div><h3>Daftar Soal</h3><p>' + ok + ' dari ' + n + ' soal terjawab</p></div><button type="button" class="gz-qclose" data-close aria-label="Tutup">' + GZI.i('x', 18) + '</button></div>' +
+            '<div class="gz-qlegend"><span><i class="lg-done"></i>Sudah dikerjakan</span><span><i class="lg-todo"></i>Belum dikerjakan</span></div>' +
             '<div class="gz-qlist">' + rows + '</div></div>';
 
         m.addEventListener('click', function (e) {
@@ -15448,7 +15462,7 @@ window.gzApplyIdConfig = function (c, email) {
         }).then(function (r) {
             D.users = r[0]; D.scores = {}; D.board = {}; r[1].forEach(function (x) { D.scores[x.id] = x.score || 0; D.board[x.id] = x; });
             /* samakan dengan papan skor: siapa pun yang ada di papan skor ikut tampil, walau dokumen akunnya belum ada */
-            var have = {}; D.users.forEach(function (u) { have[u.id] = 1; if (D.board[u.id] && D.board[u.id].photo) u.photo = D.board[u.id].photo; });
+            var have = {}; D.users.forEach(function (u) { have[u.id] = 1; var bb = D.board[u.id]; if (bb) { if (bb.photo && !u.photo) u.photo = bb.photo; if (!u.name && bb.name) u.name = bb.name; } });
             r[1].forEach(function (x) { if (!have[x.id]) D.users.push({ id: x.id, name: x.name || '(tanpa nama)', email: '', photo: x.photo || '', nickname: '', shortId: '', lastLogin: 0, noDoc: true }); }); D.qs = r[2]; D.admins = r[3] || []; D.adminUids = r[4] || []; D.adminsErr = r[3] === null || r[4] === null;
             if (window.gzSetRemote) gzSetRemote(D.qs);
         }).catch(function (e) { err = e.code === 'permission-denied' ? 'Server menolak akses. Email yang dibaca server: ' + ((authUser && authUser.email) || '-') + '. Buka Firebase Console > Firestore > Rules, tempel isi firestore.rules terbaru (email pemilik harus programmerterkeren@gmail.com), klik Publish, lalu muat ulang halaman.' : (e.message || 'Gagal memuat data.'); })
@@ -15652,7 +15666,7 @@ window.gzApplyIdConfig = function (c, email) {
                 var mm = /^(\d{3})([A-Za-z]{4})@(\d{4})uid$/i.exec(nv.replace(/\s/g, ''));
                 if (!mm) return toast('Format ID tidak valid. Contoh: 777JAYA@2903uid', 'warn');
                 var nid = mm[1] + mm[2].toUpperCase() + '@' + mm[3] + 'uid';
-                Backend.get().then(function (be) { return be.setUserShortId(id, nid, cur); }).then(function () { toast('ID diganti menjadi ' + nid, 'success'); load(root); }).catch(function (x) { toast(x.code === 'permission-denied' ? 'Ditolak: ID sudah dipakai orang lain atau akhirannya belum diizinkan server.' : 'Gagal: ' + (x.code || x.message), 'error'); });
+                Backend.get().then(function (be) { return be.setUserShortId(id, nid, cur, { name: u0.name && u0.name !== '(tanpa nama)' ? u0.name : '', photo: u0.photo || '', email: u0.email || '' }); }).then(function () { toast('ID diganti menjadi ' + nid, 'success'); load(root); }).catch(function (x) { toast(x.code === 'permission-denied' ? 'Ditolak: ID sudah dipakai orang lain atau akhirannya belum diizinkan server.' : 'Gagal: ' + (x.code || x.message), 'error'); });
             }
             else if (a === 'addadmin') {
                 var raw = ($('ad-email').value || '').replace(/\s/g, ''), em = raw.toLowerCase(), mid = /^(\d{3})([A-Za-z]{4})@(2903|3003)uid$/i.exec(raw);
@@ -16780,5 +16794,24 @@ html[data-theme="sketsa"] .group:hover [class*="group-hover:text-"]:not(:is([cla
   }).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
+<style id="gealdo-v13-css">
+/* GEALDO v13 · Daftar Soal berbentuk grid kotak */
+#gz-qmodal .gz-qlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:10px;padding:14px 16px 18px;overflow-y:auto}
+#gz-qmodal .gz-qrow{aspect-ratio:1/1;width:100%;min-height:0!important;padding:0!important;justify-content:center;align-items:center;border-radius:12px;gap:0}
+#gz-qmodal .gz-qtxt,#gz-qmodal .gz-qst{display:none!important}
+#gz-qmodal .gz-qno{width:100%;height:100%;border-radius:12px;font-size:16px;font-weight:700;background:#f1f5f9;color:#475569;border:2px solid #cbd5e1}
+#gz-qmodal .gz-qno.is-done{background:#16a34a;border-color:#15803d;color:#fff}
+#gz-qmodal .gz-qrow.is-now{outline:3px solid #2563eb;outline-offset:2px}
+.gz-qlegend{display:flex;flex-wrap:wrap;gap:6px 16px;padding:10px 16px 0;font-size:12px;color:#475569}
+.gz-qlegend span{display:inline-flex;align-items:center;gap:6px}
+.gz-qlegend i{width:14px;height:14px;border-radius:4px;display:inline-block;border:2px solid #cbd5e1;background:#f1f5f9}
+.gz-qlegend i.lg-done{background:#16a34a;border-color:#15803d}
+html[data-theme="sketsa"] #gz-qmodal .gz-qno{background:#fdfcf8;color:#252525;border:2px dashed #555}
+html[data-theme="sketsa"] #gz-qmodal .gz-qno.is-done{background:#2b2b2b;color:#fbfaf6;border:2px solid #2b2b2b}
+html[data-theme="sketsa"] .gz-qlegend{color:#252525}
+html[data-theme="sketsa"] .gz-qlegend i{background:#fdfcf8;border:2px dashed #555}
+html[data-theme="sketsa"] .gz-qlegend i.lg-done{background:#2b2b2b;border:2px solid #2b2b2b}
+@media (max-width:360px){#gz-qmodal .gz-qlist{grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:8px}#gz-qmodal .gz-qno{font-size:14px}}
+</style>
 </body>
 </html>
