@@ -5452,19 +5452,39 @@ async function makeFirebase() {
         },
         /* Satu akun hanya boleh punya satu username. Klaim baru, update profil, dan pelepasan username lama
            dikirim sebagai satu batch atomik. Username lama dibaca dari server, bukan dari perangkat. */
+        /* satu username = satu akun. Kunci dinormalisasi (huruf kecil, tanpa . _ -) sehingga Budi, budi, bu.di, budi_ dianggap sama.
+           Seluruh pengecekan dan penulisan berjalan dalam SATU transaksi, jadi dua orang yang mendaftar bersamaan tidak bisa lolos keduanya. */
         async claimUsername(user, nick) {
-            const uid = user.uid, key = String(nick).toLowerCase();
-            const refU = F.doc(db, 'usernames', key), refMe = F.doc(db, 'users', uid);
-            const [sU, sMe] = await Promise.all([F.getDoc(refU), F.getDoc(refMe)]);
-            if (sU.exists() && sU.data().uid !== uid) return false;
-            const old = sMe.exists() ? String(sMe.data().nickname || '') : '';
-            const b = F.writeBatch(db);
-            b.set(refU, { uid: uid, name: String(nick) });
-            b.set(refMe, { name: String(user.name || '').slice(0, 60), email: user.email || '', photo: user.photo || '', nickname: String(nick), lastLogin: F.serverTimestamp() }, { merge: true });
-            if (old && old.toLowerCase() !== key) b.delete(F.doc(db, 'usernames', old.toLowerCase()));
-            try { await b.commit(); }
-            catch (e) { if (e && e.code === 'permission-denied') { const again = await F.getDoc(refU); if (again.exists() && again.data().uid !== uid) return false; } throw e; }
-            return true;
+            const uid = user.uid, low = String(nick).toLowerCase(), key = low.replace(/[._-]+/g, '');
+            if (key.length < 3) return false;
+            const refU = F.doc(db, 'usernames', key), refL = F.doc(db, 'usernames', low), refMe = F.doc(db, 'users', uid);
+            try {
+                return await F.runTransaction(db, async tx => {
+                    const [sU, sL, sMe] = await Promise.all([tx.get(refU), tx.get(refL), tx.get(refMe)]);
+                    if (sU.exists() && sU.data().uid !== uid) return false;
+                    if (low !== key && sL.exists() && sL.data().uid !== uid) return false;
+                    const old = sMe.exists() ? String(sMe.data().nickname || '') : '';
+                    const oldLow = old.toLowerCase(), oldKey = oldLow.replace(/[._-]+/g, '');
+                    const stale = [...new Set([oldKey, oldLow, low])].filter(k => old && k && k !== key);
+                    const sOld = await Promise.all(stale.map(k => tx.get(F.doc(db, 'usernames', k))));
+                    tx.set(refU, { uid: uid, name: String(nick) });
+                    tx.set(refMe, { name: String(user.name || '').slice(0, 60), email: user.email || '', photo: user.photo || '', nickname: String(nick), lastLogin: F.serverTimestamp() }, { merge: true });
+                    sOld.forEach((d, i) => { if (d.exists() && d.data().uid === uid) tx.delete(F.doc(db, 'usernames', stale[i])); });
+                    return true;
+                });
+            } catch (e) {
+                if (e && e.code === 'permission-denied') { const again = await F.getDoc(refU); if (again.exists() && again.data().uid !== uid) return false; }
+                throw e;
+            }
+        },
+        /* baca saja: apakah username akun ini sudah tercatat atas namanya? 'ok' | 'missing' | 'taken' */
+        async checkNick(uid, nick) {
+            const low = String(nick || '').toLowerCase(), key = low.replace(/[._-]+/g, '');
+            if (key.length < 3) return 'ok';
+            const [a, b] = await Promise.all([F.getDoc(F.doc(db, 'usernames', key)), low !== key ? F.getDoc(F.doc(db, 'usernames', low)) : Promise.resolve(null)]);
+            if (a.exists() && a.data().uid !== uid) return 'taken';
+            if (b && b.exists() && b.data().uid !== uid) return 'taken';
+            return a.exists() ? 'ok' : 'missing';
         },
         async listUsers() {
             const s = await F.getDocs(F.collection(db, 'users'));
@@ -15909,6 +15929,18 @@ body[data-view=test] #gz-settings-btn,body[data-view=test] #gz-login-btn{display
         }
 
         accountNick = acc.nickname || '';
+        if (accountNick && be.checkNick) {
+            /* pemulihan akun lama: pastikan username tercatat atas nama akun ini; bila ternyata dipakai akun lain, minta ganti */
+            try {
+                var chk = await be.checkNick(u.uid, accountNick);
+                if (chk === 'missing') { if (!(await be.claimUsername(u, accountNick))) chk = 'taken'; }
+                if (chk === 'taken') {
+                    var dupName = accountNick;
+                    accountNick = ''; appState.user = null;
+                    toast('Username "' + dupName + '" ternyata sudah dipakai akun lain. Pilih username baru agar tidak kembar.', 'warn', 9000);
+                }
+            } catch (e) { console.warn('checkNick', e); }
+        }
         if (accountNick) {
             appState.user = Object.assign({ subject: 'Matematika', grade: 'SMP' }, appState.user, { nickname: accountNick });
         } else if (appState.user && appState.user.nickname && be.claimUsername) {
