@@ -1,10 +1,9 @@
 {
-  "version": "2026.11.28-1",
-  "judul": "Animasi baru & perlindungan lebih kuat!",
+  "version": "2026.11.29-1",
+  "judul": "Perbaikan proteksi & animasi baru!",
   "catatan": [
-    "Logo: tiap huruf dan bagian lambang punya gerakan masuk & gerak diam sendiri; klik logo untuk memutar ulang",
-    "Setiap halaman, kartu, judul, tombol, ikon, dan lencana kini bergerak dengan gaya yang berbeda-beda",
-    "Perlindungan F12/DevTools diperkuat dan kini juga aktif saat diuji di localhost"
+    "Perbaikan: pengunjung biasa tidak lagi salah terblokir saat masuk",
+    "Logo dan tiap elemen kini punya animasi yang berbeda-beda"
   ],
   "wajib": false
 }
