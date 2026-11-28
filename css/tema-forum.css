@@ -1,0 +1,5 @@
+/* ---- toast & chat ---- */
+.toast{background:rgb(var(--s))!important;border:1.5px solid var(--ink)!important;border-left-width:6px!important;border-radius:var(--r-sm)!important;box-shadow:4px 4px 0 rgba(27,42,74,.85)!important;animation:slideIn .35s var(--ease-out) both}
+.bubble-me{background:rgb(var(--g-600))!important;color:#fff;border-radius:12px 12px 2px 12px!important}
+.bubble-other{background:rgb(var(--s))!important;border:1.5px solid var(--line-strong)!important;border-radius:12px 12px 12px 2px!important}
+.toast-close{border-radius:4px}

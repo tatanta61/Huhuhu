@@ -1,0 +1,27 @@
+/* GEALDO · kelancaran. Hanya transform/opacity, tanpa mengubah tata letak. */
+
+/* fade masuk antar halaman */
+#app-root.gz-enter { animation: gz-enter .16s ease-out both; }
+@keyframes gz-enter { from { opacity: .35; } to { opacity: 1; } }
+
+/* kurangi kerja render untuk bagian yang di luar layar */
+.gz-ucard, .gzc-msg, #chat-messages-list > *, .gz-dq-cell { content-visibility: auto; contain-intrinsic-size: auto 120px; }
+.gz-footer { content-visibility: auto; contain-intrinsic-size: auto 260px; }
+
+/* animasi terpisah ke GPU, transisi tidak lagi "all" */
+button, a, .smooth-trans, .card-3d { -webkit-tap-highlight-color: transparent; }
+.smooth-trans { transition-property: color, background-color, border-color, box-shadow, transform, opacity !important; }
+html { scroll-behavior: smooth; }
+body { overscroll-behavior-y: none; }
+.modal-backdrop { will-change: opacity; }
+
+/* perangkat ringan / hemat data / pengguna minta gerak dikurangi */
+html.gz-lite *, html.gz-lite *::before, html.gz-lite *::after { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+html.gz-lite .animate-pulse-slow, html.gz-lite .animate-floaty, html.gz-lite #gi-particles { animation: none !important; }
+html.gz-lite header.fixed { box-shadow: 0 1px 0 rgba(0,0,0,.08); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  html:not(.gzv-penuh) *, html:not(.gzv-penuh) *::before, html:not(.gzv-penuh) *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+/* animasi tak terlihat saat tab di latar belakang */
+html.gz-bg *, html.gz-bg *::before, html.gz-bg *::after { animation-play-state: paused !important; }

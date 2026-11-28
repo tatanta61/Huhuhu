@@ -1,0 +1,19 @@
+.q-spin {
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  border: 3px solid var(--cream-300);
+  border-top-color: var(--sky-600);
+  animation: orbSpin .8s linear infinite;
+  flex-shrink: 0;
+}
+
+.q-skel {
+  height: var(--h,12px);
+  width: var(--w,100%);
+  border-radius: 10px;
+  background: linear-gradient(90deg,#EBD79A55 25%,#FFFBEA 50%,#EBD79A55 75%);
+  background-size: 200% 100%;
+  animation: shimmerMove 1.3s linear infinite;
+}
+    

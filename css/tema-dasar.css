@@ -1,0 +1,101 @@
+/* ===== GOGO · tema "Buku Latihan" =====
+   Krem dan biru langit, bentuk tegas, bayangan kertas bertumpuk.
+   Dua tema: Lembar (bawaan) dan Cetak (hitam putih hemat baterai). */
+:root{
+  /* netral hangat-hijau */
+  --n-50:253 249 232;--n-100:244 236 202;--n-200:232 220 178;--n-300:208 196 150;--n-400:150 156 172;
+  --n-500:108 116 138;--n-600:78 88 112;--n-700:54 64 92;--n-800:36 46 74;--n-900:27 42 74;
+  /* primer biru langit */
+  --g-50:234 241 252;--g-100:213 227 248;--g-200:181 205 240;--g-300:143 176 227;--g-400:108 151 214;
+  --g-500:78 127 196;--g-600:62 109 181;--g-700:47 91 163;--g-800:36 72 132;--g-900:27 42 74;
+  /* biru baja */
+  --w-50:238 243 251;--w-100:218 229 245;--w-200:184 205 235;--w-300:140 170 220;--w-400:98 135 200;
+  --w-500:66 104 172;--w-600:50 84 145;--w-700:40 68 118;--w-800:30 52 92;--w-900:22 38 68;
+  /* plum */
+  --m-50:244 240 244;--m-100:232 222 233;--m-200:211 191 214;--m-300:184 150 189;--m-400:154 111 160;
+  --m-500:124 79 131;--m-600:102 63 108;--m-700:80 49 86;--m-800:59 35 64;--m-900:40 22 43;
+  --hot:36 72 132;
+  --bg:251 244 216;--s:255 251 234;--grid:27 42 74;
+  --ink:#1B2A4A;--ink-2:#3B4B6E;--ink-3:#4E5C7A;
+  --line:rgba(27,42,74,.16);--line-strong:rgba(27,42,74,.55);
+  --cream-50:#FFFBEA;--cream-100:#FBF4D8;--cream-200:#F4E8BC;--cream-300:#EBD79A;--peach:#EBCB9A;
+  --sky-50:rgb(var(--g-50));--sky-100:rgb(var(--g-100));--sky-300:rgb(var(--g-300));--sky-500:rgb(var(--g-500));
+  --sky-600:rgb(var(--g-600));--sky-700:rgb(var(--g-700));--sky-800:rgb(var(--g-800));--sky-900:rgb(var(--g-900));
+  --card:rgba(255,251,234,.94);
+  --r-sm:6px;--r-md:10px;--r-lg:14px;--r-xl:18px;--gz-r:10px;
+  --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--sp-8:64px;
+  --fs-xs:.75rem;--fs-sm:.875rem;--fs-base:1rem;--fs-lg:1.125rem;--fs-xl:1.25rem;--fs-2xl:1.5rem;
+  --fs-3xl:clamp(1.75rem,1.3rem + 1.5vw,2.25rem);--fs-display:clamp(2.6rem,1.4rem + 4.8vw,4.6rem);
+  --shadow-1:2px 2px 0 rgba(27,42,74,.12);--shadow-2:4px 4px 0 rgba(27,42,74,.14);
+  --raise:3px 3px 0 rgba(27,42,74,.13);--raise-sm:2px 2px 0 rgba(27,42,74,.12);
+  --inset:inset 0 0 0 1.5px rgba(27,42,74,.16);--inset-sm:inset 0 0 0 1px rgba(27,42,74,.14);
+  --ease-out:cubic-bezier(.2,0,0,1);--ease-soft:cubic-bezier(.4,0,.2,1);--spring:cubic-bezier(.34,1.4,.5,1);
+  --f-display:'Bricolage Grotesque','Instrument Sans',system-ui,sans-serif;
+  --f-body:'Instrument Sans',system-ui,sans-serif;--f-mono:'JetBrains Mono',ui-monospace,monospace;
+}
+/* ---- Tema Cetak: hitam putih, tanpa latar hias ---- */
+html[data-theme="sketsa"]{
+  --n-50:247 247 247;--n-100:238 238 238;--n-200:222 222 222;--n-300:196 196 196;--n-400:146 146 146;
+  --n-500:104 104 104;--n-600:76 76 76;--n-700:54 54 54;--n-800:36 36 36;--n-900:20 20 20;
+  --g-50:243 243 243;--g-100:230 230 230;--g-200:208 208 208;--g-300:168 168 168;--g-400:120 120 120;
+  --g-500:70 70 70;--g-600:34 34 34;--g-700:24 24 24;--g-800:16 16 16;--g-900:8 8 8;
+  --w-50:243 243 243;--w-100:230 230 230;--w-200:208 208 208;--w-300:168 168 168;--w-400:120 120 120;--w-500:80 80 80;--w-600:50 50 50;--w-700:36 36 36;--w-800:24 24 24;--w-900:12 12 12;
+  --m-50:243 243 243;--m-100:230 230 230;--m-200:208 208 208;--m-300:168 168 168;--m-400:120 120 120;--m-500:80 80 80;--m-600:50 50 50;--m-700:36 36 36;--m-800:24 24 24;--m-900:12 12 12;
+  --hot:34 34 34;--bg:246 244 236;--s:255 255 255;--grid:0 0 0;--ink:#141414;--ink-2:#363636;--ink-3:#4c4c4c;
+  --line:rgba(0,0,0,.18);--line-strong:rgba(0,0,0,.7);--card:#fff;--cream-50:#fff;--cream-100:#fafaf8;--cream-200:#ececea;--cream-300:#d8d8d6;
+}
+html[data-theme="sketsa"] #gi .gi-particles{display:none}
+html[data-theme="sketsa"] .gg-pen path{stroke:var(--ink)}
+html[data-theme="sketsa"] *{animation-iteration-count:1!important}
+html[data-theme="sketsa"] .animate-pulse-slow,html[data-theme="sketsa"] .animate-floaty{animation:none!important}
+
+/* ---- dasar ---- */
+html,body{background-color:rgb(var(--bg))!important;color:var(--ink)}
+body{font-family:var(--f-body)!important;font-size:1rem;line-height:1.6;letter-spacing:0;
+  font-feature-settings:'ss01'}
+h1,h2,h3,.gg-h1{font-family:var(--f-display);letter-spacing:-.02em;font-weight:700}
+h4,h5{font-family:var(--f-display)}
+.font-mono,kbd,#test-timer,.tabular-nums{font-family:var(--f-mono)!important;font-variant-numeric:tabular-nums}
+::selection{background:rgb(var(--hot)/.85);color:#fff}
+:focus-visible{outline:2px solid rgb(var(--hot))!important;outline-offset:2px!important;border-radius:4px}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:rgb(var(--n-100))}
+::-webkit-scrollbar-thumb{background:rgb(var(--n-300));border:2px solid rgb(var(--n-100));border-radius:6px}
+::-webkit-scrollbar-thumb:hover{background:rgb(var(--g-500))}
+body #app-root>div,body #app-root section{background:transparent!important}
+body .bg-white{background-color:rgb(var(--s)/1)!important}
+body .bg-white\/95,body .bg-white\/90,body .bg-white\/80{background-color:rgb(var(--s)/.96)!important}
+body .bg-slate-50{background-color:rgb(var(--n-50)/.7)!important}
+body .text-slate-900,body .text-slate-800{color:var(--ink)!important}
+body .text-slate-700{color:var(--ink-2)!important}
+body .text-slate-600,body .text-slate-500{color:var(--ink-3)!important}
+body .border-slate-200,body .border-slate-100,body .border-slate-300{border-color:var(--line)!important}
+body .backdrop-blur{backdrop-filter:none!important}
+
+/* ---- bentuk: sudut tegas, bayangan kertas bertumpuk ---- */
+body .rounded-xl,body .rounded-2xl,body .rounded-3xl{border-radius:var(--r-md)!important}
+body .rounded-lg{border-radius:var(--r-sm)!important}
+body .rounded-md{border-radius:4px!important}
+body .shadow-sm,body .shadow,body .shadow-md,body .shadow-lg,body .shadow-xl,body .shadow-2xl{box-shadow:var(--shadow-2)!important}
+body .bg-white.border,body .card-3d{border:1.5px solid var(--line-strong)!important}
+.card-3d{transform:none;transition:transform .28s var(--ease-out),box-shadow .28s var(--ease-out)!important;position:relative}
+.card-3d:hover{transform:translate(-2px,-2px)!important;box-shadow:5px 5px 0 rgba(27,42,74,.2)!important}
+.hover-lift{transition:transform .22s var(--ease-out),box-shadow .22s var(--ease-out)}
+.hover-lift:hover{transform:translate(-1px,-2px);box-shadow:var(--shadow-2)}
+.smooth-trans{transition:background-color .2s var(--ease-soft),color .2s var(--ease-soft),border-color .2s var(--ease-soft),transform .2s var(--ease-out),box-shadow .2s var(--ease-out)}
+
+/* ---- tombol: keycap ---- */
+body button.bg-blue-600,body a.bg-blue-600,body .gg-btn-main{background:rgb(var(--g-600))!important;color:#fff!important;border:1.5px solid rgb(var(--g-900));
+  box-shadow:0 3px 0 rgb(var(--g-900))!important;transition:transform .12s var(--ease-out),box-shadow .12s var(--ease-out),background-color .2s}
+body button.bg-blue-600:hover,body .gg-btn-main:hover{background:rgb(var(--g-500))!important;transform:translateY(-1px);box-shadow:0 4px 0 rgb(var(--g-900))!important}
+body button.bg-blue-600:active,body .gg-btn-main:active{transform:translateY(3px);box-shadow:0 0 0 rgb(var(--g-900))!important}
+body button.bg-blue-600:disabled{opacity:.5;box-shadow:none!important}
+body button.bg-slate-900{background:rgb(var(--n-900))!important;color:#fff!important;box-shadow:0 3px 0 #000!important}
+body button.bg-slate-100,body .gg-btn-alt{background:rgb(var(--s))!important;border:1.5px solid var(--line-strong)!important;color:var(--ink)!important;box-shadow:0 2px 0 rgba(27,42,74,.35)}
+body button.bg-slate-100:hover,body .gg-btn-alt:hover{background:rgb(var(--g-50))!important;transform:translateY(-1px)}
+body button.bg-slate-100:active,body .gg-btn-alt:active{transform:translateY(2px);box-shadow:none}
+body .hover\:bg-blue-700:hover{background-color:rgb(var(--g-700))!important}
+/* ---- input ---- */
+body input,body select,body textarea{background:rgb(var(--s))!important;border:1.5px solid var(--line-strong)!important;border-radius:var(--r-sm)!important;color:var(--ink);font-family:var(--f-body)}
+body input:focus,body select:focus,body textarea:focus{border-color:rgb(var(--g-600))!important;box-shadow:0 0 0 3px rgb(var(--g-300)/.5)!important;outline:none!important}
+body input::placeholder,body textarea::placeholder{color:rgb(var(--n-400))}
+body input[type=checkbox],body input[type=radio]{accent-color:rgb(var(--g-600))}

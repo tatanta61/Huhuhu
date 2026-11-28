@@ -1,0 +1,230 @@
+{
+ "versi": 1,
+ "mapel": "bahasa-indonesia",
+ "tipe": "Kelogisan Teks",
+ "soal": [
+  {
+   "id": "idn-0045",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Susunlah kalimat berikut menjadi paragraf yang padu!\n\n(1) Setelah itu, aduk adonan hingga rata.\n(2) Pertama, campurkan tepung, telur, dan gula dalam wadah.\n(3) Terakhir, panggang adonan selama 30 menit.\n(4) Kemudian, tuang adonan ke dalam loyang.",
+   "gambar": "",
+   "pilihan": [
+    "2-1-4-3",
+    "2-4-1-3",
+    "1-2-4-3",
+    "2-1-3-4"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Urutan: pertama (2), setelah itu (1), kemudian (4), terakhir (3)."
+  },
+  {
+   "id": "idn-0046",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah paragraf berikut!\n\n(1) Olahraga teratur menyehatkan jantung. (2) Selain itu, olahraga membantu mengendalikan berat badan. (3) Harga sepatu olahraga sekarang cukup mahal. (4) Olahraga juga mengurangi stres.\n\nKalimat yang tidak padu dengan gagasan paragraf adalah kalimat nomor ...",
+   "gambar": "",
+   "pilihan": [
+    "(1)",
+    "(2)",
+    "(3)",
+    "(4)"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Kalimat (3) membahas harga sepatu, bukan manfaat olahraga."
+  },
+  {
+   "id": "idn-0047",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Dia rajin belajar, ... nilainya selalu bagus. Kata hubung yang tepat adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sehingga",
+    "tetapi",
+    "meskipun",
+    "kecuali"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Hubungan akibat: rajin belajar menyebabkan nilai bagus."
+  },
+  {
+   "id": "idn-0048",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Hujan turun dengan deras. ..., pertandingan tetap dilanjutkan. Kata hubung antarkalimat yang tepat adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Oleh karena itu",
+    "Namun",
+    "Jadi",
+    "Sebab"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Dua kalimat berhubungan pertentangan sehingga memerlukan \"namun\"."
+  },
+  {
+   "id": "idn-0049",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Kalimat yang hubungan sebab-akibatnya paling logis adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Karena rajin belajar, ia tidak lulus ujian.",
+    "Karena listrik padam, kami belajar menggunakan lilin.",
+    "Karena hujan deras, jemuran menjadi kering.",
+    "Karena sehat, ia dirawat di rumah sakit."
+   ],
+   "jawaban": "B",
+   "pembahasan": "Hanya pilihan ini yang sebab dan akibatnya masuk akal."
+  },
+  {
+   "id": "idn-0050",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Meskipun sakit, ia tetap hadir di sekolah\" menyatakan hubungan pertentangan (konsesif).",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Konjungsi \"meskipun\" menyatakan hubungan konsesif."
+  },
+  {
+   "id": "idn-0051",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Lengkapilah paragraf rumpang berikut!\n\nSampah plastik sangat sulit terurai oleh tanah. (...) Oleh karena itu, kita perlu mengurangi penggunaan plastik sekali pakai.\n\nKalimat yang tepat untuk mengisi bagian rumpang adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Plastik biasanya berwarna-warni.",
+    "Akibatnya, sampah menumpuk dan mencemari tanah serta laut.",
+    "Banyak orang suka berbelanja.",
+    "Harga plastik sangat murah di pasar."
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kalimat tersebut menjembatani sebab (sulit terurai) dengan simpulan (perlu mengurangi plastik)."
+  },
+  {
+   "id": "idn-0052",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Urutkan kalimat berikut secara kronologis!\n\n(1) Ia berangkat ke sekolah pukul enam pagi.\n(2) Setelah bangun, Rina mandi dan sarapan.\n(3) Alarm berbunyi tepat pukul lima.\n(4) Di sekolah, ia mengikuti upacara bendera.",
+   "gambar": "",
+   "pilihan": [
+    "3-2-1-4",
+    "2-3-1-4",
+    "3-1-2-4",
+    "1-3-2-4"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Alarm - bangun dan mandi - berangkat - upacara di sekolah."
+  },
+  {
+   "id": "idn-0053",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda_kompleks",
+   "soal": "Pilihlah SEMUA konjungsi yang menyatakan hubungan pertentangan!",
+   "gambar": "",
+   "pilihan": [
+    "tetapi",
+    "sehingga",
+    "namun",
+    "karena"
+   ],
+   "jawaban": [
+    "A",
+    "C"
+   ],
+   "pembahasan": "Sehingga menyatakan akibat dan karena menyatakan sebab."
+  },
+  {
+   "id": "idn-0054",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Kata hubung antarkalimat yang tepat untuk menambahkan informasi pada kalimat sebelumnya adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Selain itu",
+    "Akan tetapi",
+    "Oleh sebab itu",
+    "Sebaliknya"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"Selain itu\" menyatakan penambahan."
+  },
+  {
+   "id": "idn-0055",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Semua mamalia bernapas dengan paru-paru. Paus adalah mamalia. Jadi, ...",
+   "gambar": "",
+   "pilihan": [
+    "Paus hidup di darat",
+    "Paus bernapas dengan paru-paru",
+    "Paus adalah ikan",
+    "Paus bernapas dengan insang"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Penalaran deduktif: premis umum diterapkan pada kasus khusus."
+  },
+  {
+   "id": "idn-0056",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "benar_salah",
+   "soal": "Dalam paragraf yang padu, setiap kalimat harus mendukung gagasan utama paragraf.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Kepaduan (koherensi) menuntut semua kalimat berkaitan dengan gagasan utama."
+  },
+  {
+   "id": "idn-0057",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Budi pandai matematika, jadi ia pasti pandai semua mata pelajaran. Kesalahan penalaran pada kalimat tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Generalisasi yang terlalu luas",
+    "Analogi yang tepat",
+    "Hubungan sebab-akibat yang jelas",
+    "Simpulan berdasarkan data"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Dari satu kemampuan ditarik simpulan umum tanpa dasar yang cukup."
+  },
+  {
+   "id": "idn-0058",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Kelogisan Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Kakaknya rajin menabung. Sebaliknya, adiknya sangat boros. Kata \"Sebaliknya\" menyatakan hubungan ...",
+   "gambar": "",
+   "pilihan": [
+    "Penambahan",
+    "Pertentangan",
+    "Sebab",
+    "Waktu"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Sifat rajin menabung dan boros saling bertentangan."
+  }
+ ]
+}

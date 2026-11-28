@@ -1,0 +1,37 @@
+{
+  "versi": 1,
+  "soal": [
+    {
+      "id": "contoh-aljabar-1",
+      "tipe": "aljabar",
+      "soal": "Sederhanakan 7a − 2b + 3a + 6b.",
+      "gambar": "",
+      "pilihan": ["10a + 4b", "10a + 8b", "4a + 4b", "10a − 4b"],
+      "jawaban": "A",
+      "pembahasan": "Kelompokkan suku sejenis.\n(7a + 3a) + (−2b + 6b)\n= 10a + 4b"
+    },
+    {
+      "id": "contoh-geometri-1",
+      "tipe": "geometri",
+      "soal": "Perhatikan gambar. Panjang sisi miring segitiga siku-siku tersebut adalah ...",
+      "gambar": "/gambar/segitiga-siku.svg",
+      "pilihan": ["8 cm", "10 cm", "12 cm", "14 cm"],
+      "jawaban": "B",
+      "pembahasan": "Gunakan teorema Pythagoras.\nc² = 6² + 8²\nc² = 36 + 64 = 100\nc = 10 cm"
+    },
+    {
+      "id": "contoh-geometri-2",
+      "tipe": "geometri",
+      "soal": "Manakah gambar yang menunjukkan persegi dengan panjang sisi 4 satuan?",
+      "gambar": "",
+      "pilihan": [
+        { "gambar": "/gambar/pilihan-persegi.svg" },
+        { "gambar": "/gambar/pilihan-persegi-panjang.svg" },
+        { "teks": "Tidak ada yang benar" }
+      ],
+      "jawaban": "A",
+      "pembahasan": "Persegi memiliki empat sisi yang sama panjang.",
+      "media_pembahasan": { "jenis": "svg", "sumber": "<svg viewBox='0 0 120 120'><rect x='20' y='20' width='80' height='80' fill='none' stroke='#244884' stroke-width='4'/><text x='60' y='116' font-size='12' text-anchor='middle'>4 satuan</text></svg>" }
+    }
+  ]
+}

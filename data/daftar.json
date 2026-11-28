@@ -1,0 +1,25 @@
+{
+ "versi": 1,
+ "catatan": "Daftar file soal yang dimuat. Tambahkan file JSON baru di sini. soal.json = soal buatan guru.",
+ "ganti_generator": true,
+ "file": [
+  "soal.json",
+  "matematika/bilangan-real.json",
+  "matematika/persamaan-dan-pertidaksamaan-linear.json",
+  "matematika/fungsi.json",
+  "bahasa-indonesia/makna-dan-kosakata.json",
+  "bahasa-indonesia/informasi-tersurat.json",
+  "bahasa-indonesia/struktur-dan-ciri-teks.json",
+  "bahasa-indonesia/kelogisan-teks.json",
+  "bahasa-indonesia/simpulan-inferensi.json",
+  "bahasa-indonesia/evaluasi-gagasan-atau-informasi.json",
+  "bahasa-indonesia/unsur-intrinsik-ekstrinsik.json",
+  "matematika/bentuk-aljabar.json",
+  "matematika/barisan-dan-deret.json",
+  "matematika/objek-geometri.json",
+  "matematika/pengukuran.json",
+  "matematika/transformasi-geometri.json",
+  "matematika/data.json",
+  "matematika/peluang.json"
+ ]
+}

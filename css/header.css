@@ -1,0 +1,98 @@
+/* =====================================================================
+   NAVBAR RESPONSIF. Kiri: menu + logo. Tengah: menu utama. Kanan: Admin, profil, masuk/keluar.
+   Kelas gz-compact / gz-nonav / gz-noword dipasang otomatis oleh skrip "gealdo-header-fit"
+   hanya saat ruang tidak cukup, jadi tidak ada elemen yang saling menimpa.
+   ===================================================================== */
+header.fixed > div {
+  display: flex !important;
+  align-items: center;
+  gap: .5rem;
+  max-width: 1760px;
+  padding-left: clamp(.5rem, 2.2vw, 1.5rem);
+  padding-right: clamp(.5rem, 2.2vw, 1.5rem);
+}
+header.fixed > div > * { min-width: 0; }
+
+header.fixed .justify-self-start { flex: 0 0 auto; }
+header.fixed .justify-self-start span { white-space: nowrap; }
+
+header.fixed .justify-self-end {
+  flex: 0 0 auto;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  white-space: nowrap;
+}
+header.fixed .justify-self-end > * { margin: 0 !important; }
+header.fixed #auth-nav-container button,
+header.fixed #auth-nav-container span { white-space: nowrap; }
+
+/* menu utama (tengah) */
+header.fixed nav {
+  display: none;
+  flex: 1 1 0;
+  min-width: 0;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  overflow: hidden;
+  padding: 2px 0;
+}
+@media (min-width: 1024px) { header.fixed nav { display: flex; } }
+header.fixed nav > button {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  padding: 6px 10px;
+  font-size: 12.5px;
+}
+header.fixed nav > button svg { width: 16px; height: 16px; }
+@media (min-width: 1536px) { header.fixed nav > button { font-size: 13.5px; padding: 7px 12px; } }
+
+/* menu lain tetap tersedia lewat tombol menu (drawer) di kiri */
+header.fixed nav [data-nav="pdfsummarizer"],
+header.fixed nav [data-nav="feedback"],
+header.fixed nav [data-nav="settings"],
+header.fixed nav [data-nav="landing"] { display: none !important; }
+
+/* tahap 1: hanya ikon (nama menu jadi tooltip) */
+header.fixed.gz-compact nav > button > span:not(.sr-only) {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+header.fixed.gz-compact nav > button { padding: 7px 9px; }
+/* tahap 2: menu tengah disembunyikan, semua halaman lewat tombol menu */
+header.fixed.gz-nonav nav { display: none !important; }
+/* tahap 3: logo tulisan disembunyikan, lambang tetap tampil */
+header.fixed.gz-noword #gn-word { display: none !important; }
+
+/* tombol Admin: selalu di area kanan, tidak bisa tertutup menu lain */
+#gz-admin-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  height: 34px;
+  padding: 0 11px;
+  border-radius: 9999px;
+  background: var(--card, #fff);
+  box-shadow: var(--raise-sm, 0 1px 3px rgba(0, 0, 0, .15));
+  color: rgb(var(--g-800));
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#gz-admin-btn svg { width: 16px; height: 16px; }
+#gz-admin-btn:focus-visible { outline: 2px solid rgb(var(--g-700)); outline-offset: 2px; }
+@media (max-width: 639px) {
+  #gz-admin-btn { width: 34px; padding: 0; justify-content: center; }
+  #gz-admin-btn .gz-ab-t { display: none; }
+  #gz-profile-btn { padding: 3px !important; }
+}
+
+/* layar kecil */
+@media (max-width: 479px) {
+  header.fixed .justify-self-start > * + * { margin-left: .4rem !important; }
+  header.fixed #auth-nav-container button { padding: .3rem .55rem; }
+  header.fixed > div { gap: .35rem; }
+  #gn-word { width: 96px; }
+}

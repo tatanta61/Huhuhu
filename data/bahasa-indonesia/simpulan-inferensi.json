@@ -1,0 +1,2790 @@
+{
+ "versi": 1,
+ "mapel": "bahasa-indonesia",
+ "tipe": "Simpulan/Inferensi",
+ "soal": [
+  {
+   "id": "idn-0059",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nSetiap pagi, Pak Darman berjalan kaki sejauh dua kilometer menuju pasar. Ia tidak pernah mengeluh meski usianya hampir 70 tahun. Dokter mengatakan kondisi jantung dan paru-parunya sangat baik.\n\nSimpulan yang tepat adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Pak Darman tidak memiliki kendaraan",
+    "Kebiasaan berjalan kaki membuat Pak Darman tetap bugar",
+    "Pak Darman sering berobat ke dokter",
+    "Pasar berjarak sangat jauh dari rumahnya"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kebiasaan aktif dan kondisi sehat dalam teks mengarah pada simpulan ini."
+  },
+  {
+   "id": "idn-0060",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nSejak sekolah menerapkan program membaca 15 menit sebelum pelajaran, nilai ulangan Bahasa Indonesia siswa naik rata-rata 10 poin. Perpustakaan pun semakin ramai dikunjungi.\n\nSimpulan teks tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Siswa tidak menyukai pelajaran Bahasa Indonesia",
+    "Program membaca berdampak positif pada hasil belajar dan minat baca",
+    "Perpustakaan perlu diperluas",
+    "Nilai siswa naik karena soal dipermudah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Nilai naik dan perpustakaan ramai setelah program berjalan."
+  },
+  {
+   "id": "idn-0061",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nMuka air sungai terus meningkat dan hewan-hewan kecil mulai berpindah ke tempat yang lebih tinggi. Petani memperkirakan hujan lebat akan segera tiba.\n\nInferensi yang tepat adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Musim kemarau akan datang",
+    "Wilayah tersebut berpotensi dilanda banjir",
+    "Sungai akan mengering",
+    "Petani akan panen raya"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Air sungai naik dan hujan lebat diperkirakan, sehingga potensi banjir tinggi."
+  },
+  {
+   "id": "idn-0062",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah dialog berikut!\n\n\"Sudah tiga hari ini Rani tidak masuk kelas, ponselnya juga mati,\" kata Dita.\n\"Kemarin kulihat ia membawa koper besar di terminal,\" sahut Anto.\n\nInferensi yang paling mungkin adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Rani sedang berlibur atau pergi ke luar kota",
+    "Rani pindah ke kelas lain",
+    "Rani sedang ujian",
+    "Rani kehilangan ponselnya"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Koper dan terminal mengisyaratkan Rani bepergian."
+  },
+  {
+   "id": "idn-0063",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "benar_salah",
+   "soal": "Simpulan yang baik harus ditarik berdasarkan fakta atau informasi yang terdapat dalam teks.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Simpulan harus dapat dipertanggungjawabkan dengan bukti dari teks."
+  },
+  {
+   "id": "idn-0064",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda_kompleks",
+   "soal": "Pilihlah SEMUA kata atau frasa yang biasanya menandai simpulan!",
+   "gambar": "",
+   "pilihan": [
+    "Jadi",
+    "Misalnya",
+    "Dengan demikian",
+    "Contohnya"
+   ],
+   "jawaban": [
+    "A",
+    "C"
+   ],
+   "pembahasan": "Misalnya dan contohnya menandai pemberian contoh, bukan simpulan."
+  },
+  {
+   "id": "idn-0065",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah kutipan berikut!\n\nSang nenek memandangi foto lama itu lama sekali. Air matanya menetes, tetapi bibirnya tersenyum.\n\nPerasaan sang nenek yang paling tepat adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Marah",
+    "Haru dan rindu",
+    "Takut",
+    "Bosan"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menangis sambil tersenyum menandakan kenangan yang mengharukan."
+  },
+  {
+   "id": "idn-0066",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nHarga cabai rawit melonjak dari Rp40.000 menjadi Rp80.000 per kilogram. Menurut pedagang, hal itu disebabkan gagal panen akibat curah hujan tinggi di sentra produksi.\n\nSimpulan yang tepat adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Gagal panen menyebabkan kenaikan harga cabai",
+    "Pedagang sengaja menaikkan harga",
+    "Permintaan cabai menurun",
+    "Curah hujan tinggi menurunkan harga"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Teks menghubungkan kenaikan harga dengan gagal panen."
+  },
+  {
+   "id": "idn-0067",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nHarga cabai rawit melonjak dari Rp40.000 menjadi Rp80.000 per kilogram. Menurut pedagang, hal itu disebabkan gagal panen akibat curah hujan tinggi di sentra produksi.\n\nHarga cabai rawit mengalami kenaikan sebesar ...",
+   "gambar": "",
+   "pilihan": [
+    "Setengah kali lipat",
+    "Dua kali lipat",
+    "Tiga kali lipat",
+    "Empat kali lipat"
+   ],
+   "jawaban": "B",
+   "pembahasan": "80.000 dibagi 40.000 sama dengan 2, berarti naik dua kali lipat."
+  },
+  {
+   "id": "idn-0068",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nDi toko itu, setiap pembeli selalu disapa dengan senyum dan dilayani sepenuh hati. Penjualnya juga mengantar barang tanpa biaya tambahan. Pelanggan pun terus bertambah.\n\nSimpulan yang tepat adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Toko itu menjual barang termurah",
+    "Pelayanan yang ramah menjadi kunci bertambahnya pelanggan",
+    "Pembeli hanya datang karena promosi",
+    "Toko itu baru dibuka"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Teks menekankan pelayanan ramah dan antar gratis, lalu pelanggan bertambah."
+  },
+  {
+   "id": "idn-0069",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Wajah Ibu murung saat melihat rapor adikku. Makna tersirat kalimat tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Adik mendapat peringkat terbaik",
+    "Nilai adik kurang memuaskan",
+    "Ibu baru pulang dari pasar",
+    "Adik akan pindah sekolah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Wajah murung saat melihat rapor mengisyaratkan hasil yang mengecewakan."
+  },
+  {
+   "id": "idn-0070",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nPenggunaan kendaraan listrik terus meningkat. Pemerintah memberikan insentif pajak dan membangun stasiun pengisian daya di berbagai kota.\n\nSimpulan teks tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Kendaraan listrik dilarang beredar",
+    "Pemerintah mendukung perkembangan kendaraan listrik",
+    "Kendaraan listrik lebih murah dari motor biasa",
+    "Stasiun pengisian daya sudah tersedia di semua desa"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Insentif pajak dan pembangunan stasiun pengisian daya adalah bentuk dukungan."
+  },
+  {
+   "id": "idn-0071",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "benar_salah",
+   "soal": "Dari kalimat \"Lampu kelas padam dan siswa pulang lebih awal\", dapat disimpulkan dengan pasti bahwa PLN memadamkan listrik di seluruh kota.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Informasi tidak cukup. Kelas bisa padam karena gangguan setempat, sehingga simpulan itu berlebihan."
+  },
+  {
+   "id": "idn-0072",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Meski telah mendaki selama enam jam, Dani tidak tampak lelah, bahkan ia mendahului rombongan. Inferensi yang tepat adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Dani baru pertama kali mendaki",
+    "Dani memiliki stamina yang prima",
+    "Dani tersesat",
+    "Dani ingin cepat pulang"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Tidak lelah dan mendahului rombongan menunjukkan stamina yang kuat."
+  },
+  {
+   "id": "idn-0988",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-0988.svg",
+   "pilihan": [
+    "Seni",
+    "Matematika",
+    "IPA",
+    "IPS"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-0989",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-0989.svg",
+   "pilihan": [
+    "220",
+    "190",
+    "200",
+    "210"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 60 + 30 + 80 + 20 + 10 = 200."
+  },
+  {
+   "id": "idn-0990",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-0990.svg",
+   "pilihan": [
+    "60",
+    "120",
+    "70",
+    "50"
+   ],
+   "jawaban": "A",
+   "pembahasan": "90 − 30 = 60."
+  },
+  {
+   "id": "idn-0991",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-0991.svg",
+   "pilihan": [
+    "310",
+    "290",
+    "300",
+    "320"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 20 + 50 + 90 + 60 + 80 = 300."
+  },
+  {
+   "id": "idn-0992",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-0992.svg",
+   "pilihan": [
+    "IPS",
+    "B. Indo",
+    "IPA",
+    "Matematika"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-0993",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-0993.svg",
+   "pilihan": [
+    "260",
+    "290",
+    "270",
+    "280"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 40 + 30 + 50 + 90 + 60 = 270."
+  },
+  {
+   "id": "idn-0994",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-0994.svg",
+   "pilihan": [
+    "B. Indo",
+    "IPS",
+    "Matematika",
+    "IPA"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 60."
+  },
+  {
+   "id": "idn-0995",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-0995.svg",
+   "pilihan": [
+    "80",
+    "110",
+    "70",
+    "60"
+   ],
+   "jawaban": "C",
+   "pembahasan": "90 − 20 = 70."
+  },
+  {
+   "id": "idn-0996",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-0996.svg",
+   "pilihan": [
+    "70",
+    "60",
+    "80",
+    "50"
+   ],
+   "jawaban": "B",
+   "pembahasan": "70 − 10 = 60."
+  },
+  {
+   "id": "idn-0997",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-0997.svg",
+   "pilihan": [
+    "Fiksi",
+    "Sejarah",
+    "Sains",
+    "Biografi"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 70."
+  },
+  {
+   "id": "idn-0998",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-0998.svg",
+   "pilihan": [
+    "Basket",
+    "Renang",
+    "Futsal",
+    "Voli"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-0999",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-0999.svg",
+   "pilihan": [
+    "IPA",
+    "IPS",
+    "Seni",
+    "Matematika"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1000",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1000.svg",
+   "pilihan": [
+    "80",
+    "70",
+    "60",
+    "50"
+   ],
+   "jawaban": "C",
+   "pembahasan": "70 − 10 = 60."
+  },
+  {
+   "id": "idn-1001",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1001.svg",
+   "pilihan": [
+    "Futsal",
+    "Voli",
+    "Renang",
+    "Basket"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 60."
+  },
+  {
+   "id": "idn-1002",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1002.svg",
+   "pilihan": [
+    "350",
+    "370",
+    "360",
+    "340"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 70 + 90 + 80 + 60 + 50 = 350."
+  },
+  {
+   "id": "idn-1003",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1003.svg",
+   "pilihan": [
+    "280",
+    "250",
+    "260",
+    "270"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 30 + 80 + 60 + 70 + 20 = 260."
+  },
+  {
+   "id": "idn-1004",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1004.svg",
+   "pilihan": [
+    "Sejarah",
+    "Komik",
+    "Sains",
+    "Fiksi"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1005",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1005.svg",
+   "pilihan": [
+    "Komik",
+    "Sains",
+    "Fiksi",
+    "Sejarah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1006",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1006.svg",
+   "pilihan": [
+    "70",
+    "110",
+    "80",
+    "60"
+   ],
+   "jawaban": "A",
+   "pembahasan": "90 − 20 = 70."
+  },
+  {
+   "id": "idn-1007",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1007.svg",
+   "pilihan": [
+    "Sejarah",
+    "Fiksi",
+    "Komik",
+    "Sains"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1008",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1008.svg",
+   "pilihan": [
+    "260",
+    "270",
+    "290",
+    "280"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Jumlah = 40 + 50 + 90 + 20 + 70 = 270."
+  },
+  {
+   "id": "idn-1009",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1009.svg",
+   "pilihan": [
+    "80",
+    "70",
+    "90",
+    "60"
+   ],
+   "jawaban": "B",
+   "pembahasan": "80 − 10 = 70."
+  },
+  {
+   "id": "idn-1010",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1010.svg",
+   "pilihan": [
+    "300",
+    "320",
+    "290",
+    "310"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 70 + 20 + 40 + 80 + 90 = 300."
+  },
+  {
+   "id": "idn-1011",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1011.svg",
+   "pilihan": [
+    "70",
+    "90",
+    "60",
+    "80"
+   ],
+   "jawaban": "A",
+   "pembahasan": "80 − 10 = 70."
+  },
+  {
+   "id": "idn-1012",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1012.svg",
+   "pilihan": [
+    "IPS",
+    "Matematika",
+    "B. Indo",
+    "IPA"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang terendah bernilai 30."
+  },
+  {
+   "id": "idn-1013",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1013.svg",
+   "pilihan": [
+    "Basket",
+    "Futsal",
+    "Renang",
+    "Voli"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 60."
+  },
+  {
+   "id": "idn-1014",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1014.svg",
+   "pilihan": [
+    "Sejarah",
+    "Sains",
+    "Fiksi",
+    "Komik"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1015",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1015.svg",
+   "pilihan": [
+    "Voli",
+    "Basket",
+    "Renang",
+    "Futsal"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1016",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1016.svg",
+   "pilihan": [
+    "290",
+    "300",
+    "280",
+    "270"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 50 + 20 + 80 + 70 + 60 = 280."
+  },
+  {
+   "id": "idn-1017",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1017.svg",
+   "pilihan": [
+    "Sejarah",
+    "Fiksi",
+    "Sains",
+    "Komik"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1018",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1018.svg",
+   "pilihan": [
+    "IPA",
+    "IPS",
+    "Matematika",
+    "B. Indo"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1019",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1019.svg",
+   "pilihan": [
+    "B. Indo",
+    "Matematika",
+    "IPS",
+    "IPA"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang tertinggi bernilai 70."
+  },
+  {
+   "id": "idn-1020",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1020.svg",
+   "pilihan": [
+    "Komik",
+    "Fiksi",
+    "Sains",
+    "Sejarah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1021",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1021.svg",
+   "pilihan": [
+    "260",
+    "230",
+    "240",
+    "250"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 70 + 50 + 90 + 20 + 10 = 240."
+  },
+  {
+   "id": "idn-1022",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1022.svg",
+   "pilihan": [
+    "Voli",
+    "Basket",
+    "Renang",
+    "Futsal"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 30."
+  },
+  {
+   "id": "idn-1023",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1023.svg",
+   "pilihan": [
+    "Fiksi",
+    "Komik",
+    "Sejarah",
+    "Sains"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1024",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1024.svg",
+   "pilihan": [
+    "240",
+    "260",
+    "270",
+    "250"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Jumlah = 50 + 60 + 20 + 30 + 90 = 250."
+  },
+  {
+   "id": "idn-1025",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1025.svg",
+   "pilihan": [
+    "290",
+    "260",
+    "280",
+    "270"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Jumlah = 50 + 30 + 60 + 90 + 40 = 270."
+  },
+  {
+   "id": "idn-1026",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1026.svg",
+   "pilihan": [
+    "Voli",
+    "Renang",
+    "Basket",
+    "Futsal"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1027",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1027.svg",
+   "pilihan": [
+    "270",
+    "240",
+    "250",
+    "260"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 50 + 60 + 90 + 20 + 30 = 250."
+  },
+  {
+   "id": "idn-1028",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1028.svg",
+   "pilihan": [
+    "Komik",
+    "Sains",
+    "Fiksi",
+    "Sejarah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1029",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1029.svg",
+   "pilihan": [
+    "Renang",
+    "Futsal",
+    "Basket",
+    "Voli"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1030",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1030.svg",
+   "pilihan": [
+    "Sejarah",
+    "Sains",
+    "Fiksi",
+    "Biografi"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1031",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1031.svg",
+   "pilihan": [
+    "270",
+    "250",
+    "260",
+    "280"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 70 + 90 + 10 + 60 + 30 = 260."
+  },
+  {
+   "id": "idn-1032",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1032.svg",
+   "pilihan": [
+    "60",
+    "70",
+    "50",
+    "80"
+   ],
+   "jawaban": "A",
+   "pembahasan": "70 − 10 = 60."
+  },
+  {
+   "id": "idn-1033",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1033.svg",
+   "pilihan": [
+    "Fiksi",
+    "Biografi",
+    "Sejarah",
+    "Sains"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1034",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1034.svg",
+   "pilihan": [
+    "70",
+    "100",
+    "50",
+    "60"
+   ],
+   "jawaban": "D",
+   "pembahasan": "80 − 20 = 60."
+  },
+  {
+   "id": "idn-1035",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1035.svg",
+   "pilihan": [
+    "Komik",
+    "Sejarah",
+    "Sains",
+    "Fiksi"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1036",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1036.svg",
+   "pilihan": [
+    "260",
+    "270",
+    "240",
+    "250"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Jumlah = 10 + 80 + 50 + 70 + 40 = 250."
+  },
+  {
+   "id": "idn-1037",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1037.svg",
+   "pilihan": [
+    "40",
+    "50",
+    "70",
+    "60"
+   ],
+   "jawaban": "B",
+   "pembahasan": "60 − 10 = 50."
+  },
+  {
+   "id": "idn-1038",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1038.svg",
+   "pilihan": [
+    "100",
+    "70",
+    "80",
+    "90"
+   ],
+   "jawaban": "C",
+   "pembahasan": "90 − 10 = 80."
+  },
+  {
+   "id": "idn-1039",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1039.svg",
+   "pilihan": [
+    "Basket",
+    "Futsal",
+    "Voli",
+    "Renang"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 80."
+  },
+  {
+   "id": "idn-1040",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1040.svg",
+   "pilihan": [
+    "320",
+    "290",
+    "300",
+    "310"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 40 + 80 + 20 + 70 + 90 = 300."
+  },
+  {
+   "id": "idn-1041",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1041.svg",
+   "pilihan": [
+    "Futsal",
+    "Basket",
+    "Voli",
+    "Renang"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1042",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1042.svg",
+   "pilihan": [
+    "240",
+    "250",
+    "230",
+    "220"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 30 + 80 + 50 + 60 + 10 = 230."
+  },
+  {
+   "id": "idn-1043",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1043.svg",
+   "pilihan": [
+    "40",
+    "110",
+    "50",
+    "60"
+   ],
+   "jawaban": "C",
+   "pembahasan": "80 − 30 = 50."
+  },
+  {
+   "id": "idn-1044",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1044.svg",
+   "pilihan": [
+    "270",
+    "290",
+    "300",
+    "280"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Jumlah = 70 + 10 + 30 + 80 + 90 = 280."
+  },
+  {
+   "id": "idn-1045",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1045.svg",
+   "pilihan": [
+    "280",
+    "310",
+    "290",
+    "300"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 80 + 70 + 30 + 50 + 60 = 290."
+  },
+  {
+   "id": "idn-1046",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1046.svg",
+   "pilihan": [
+    "Sains",
+    "Fiksi",
+    "Komik",
+    "Sejarah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang tertinggi bernilai 80."
+  },
+  {
+   "id": "idn-1047",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1047.svg",
+   "pilihan": [
+    "Matematika",
+    "IPS",
+    "B. Indo",
+    "IPA"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1048",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1048.svg",
+   "pilihan": [
+    "Komik",
+    "Sains",
+    "Sejarah",
+    "Fiksi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1049",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1049.svg",
+   "pilihan": [
+    "IPS",
+    "IPA",
+    "B. Indo",
+    "Matematika"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1050",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1050.svg",
+   "pilihan": [
+    "60",
+    "80",
+    "70",
+    "110"
+   ],
+   "jawaban": "C",
+   "pembahasan": "90 − 20 = 70."
+  },
+  {
+   "id": "idn-1051",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1051.svg",
+   "pilihan": [
+    "Fiksi",
+    "Sains",
+    "Komik",
+    "Sejarah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1052",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1052.svg",
+   "pilihan": [
+    "Fiksi",
+    "Sejarah",
+    "Komik",
+    "Sains"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1053",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1053.svg",
+   "pilihan": [
+    "IPA",
+    "Matematika",
+    "IPS",
+    "B. Indo"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1054",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1054.svg",
+   "pilihan": [
+    "250",
+    "220",
+    "230",
+    "240"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 30 + 60 + 20 + 40 + 80 = 230."
+  },
+  {
+   "id": "idn-1055",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1055.svg",
+   "pilihan": [
+    "280",
+    "270",
+    "260",
+    "250"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 30 + 80 + 50 + 40 + 60 = 260."
+  },
+  {
+   "id": "idn-1056",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1056.svg",
+   "pilihan": [
+    "Fiksi",
+    "Sains",
+    "Biografi",
+    "Sejarah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1057",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1057.svg",
+   "pilihan": [
+    "370",
+    "340",
+    "350",
+    "360"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 60 + 70 + 50 + 90 + 80 = 350."
+  },
+  {
+   "id": "idn-1058",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1058.svg",
+   "pilihan": [
+    "Fiksi",
+    "Sejarah",
+    "Sains",
+    "Biografi"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1059",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1059.svg",
+   "pilihan": [
+    "40",
+    "60",
+    "50",
+    "130"
+   ],
+   "jawaban": "C",
+   "pembahasan": "90 − 40 = 50."
+  },
+  {
+   "id": "idn-1060",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1060.svg",
+   "pilihan": [
+    "Futsal",
+    "Panahan",
+    "Basket",
+    "Voli"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1061",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1061.svg",
+   "pilihan": [
+    "80",
+    "110",
+    "70",
+    "60"
+   ],
+   "jawaban": "C",
+   "pembahasan": "90 − 20 = 70."
+  },
+  {
+   "id": "idn-1062",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1062.svg",
+   "pilihan": [
+    "220",
+    "230",
+    "210",
+    "200"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 30 + 50 + 40 + 70 + 20 = 210."
+  },
+  {
+   "id": "idn-1063",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1063.svg",
+   "pilihan": [
+    "Renang",
+    "Voli",
+    "Futsal",
+    "Basket"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 80."
+  },
+  {
+   "id": "idn-1064",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1064.svg",
+   "pilihan": [
+    "80",
+    "110",
+    "70",
+    "60"
+   ],
+   "jawaban": "C",
+   "pembahasan": "90 − 20 = 70."
+  },
+  {
+   "id": "idn-1065",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1065.svg",
+   "pilihan": [
+    "Voli",
+    "Futsal",
+    "Renang",
+    "Basket"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1066",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1066.svg",
+   "pilihan": [
+    "Komik",
+    "Sejarah",
+    "Fiksi",
+    "Sains"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1067",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1067.svg",
+   "pilihan": [
+    "100",
+    "70",
+    "80",
+    "90"
+   ],
+   "jawaban": "C",
+   "pembahasan": "90 − 10 = 80."
+  },
+  {
+   "id": "idn-1068",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1068.svg",
+   "pilihan": [
+    "250",
+    "260",
+    "280",
+    "270"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Jumlah = 40 + 70 + 50 + 90 + 10 = 260."
+  },
+  {
+   "id": "idn-1069",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1069.svg",
+   "pilihan": [
+    "210",
+    "230",
+    "220",
+    "240"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 60 + 30 + 40 + 70 + 20 = 220."
+  },
+  {
+   "id": "idn-1070",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1070.svg",
+   "pilihan": [
+    "70",
+    "80",
+    "100",
+    "90"
+   ],
+   "jawaban": "B",
+   "pembahasan": "90 − 10 = 80."
+  },
+  {
+   "id": "idn-1071",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1071.svg",
+   "pilihan": [
+    "Voli",
+    "Basket",
+    "Renang",
+    "Futsal"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 30."
+  },
+  {
+   "id": "idn-1072",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1072.svg",
+   "pilihan": [
+    "Biografi",
+    "Fiksi",
+    "Sejarah",
+    "Sains"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1073",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1073.svg",
+   "pilihan": [
+    "Komik",
+    "Sains",
+    "Sejarah",
+    "Fiksi"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1074",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1074.svg",
+   "pilihan": [
+    "40",
+    "50",
+    "120",
+    "30"
+   ],
+   "jawaban": "A",
+   "pembahasan": "80 − 40 = 40."
+  },
+  {
+   "id": "idn-1075",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1075.svg",
+   "pilihan": [
+    "Komik",
+    "Fiksi",
+    "Sains",
+    "Sejarah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1076",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1076.svg",
+   "pilihan": [
+    "Futsal",
+    "Basket",
+    "Renang",
+    "Voli"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1077",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1077.svg",
+   "pilihan": [
+    "120",
+    "60",
+    "70",
+    "50"
+   ],
+   "jawaban": "B",
+   "pembahasan": "90 − 30 = 60."
+  },
+  {
+   "id": "idn-1078",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1078.svg",
+   "pilihan": [
+    "Renang",
+    "Futsal",
+    "Voli",
+    "Basket"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1079",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1079.svg",
+   "pilihan": [
+    "IPS",
+    "B. Indo",
+    "IPA",
+    "Matematika"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1080",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1080.svg",
+   "pilihan": [
+    "Sains",
+    "Sejarah",
+    "Fiksi",
+    "Komik"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1081",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1081.svg",
+   "pilihan": [
+    "200",
+    "210",
+    "190",
+    "180"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 90 + 40 + 30 + 10 + 20 = 190."
+  },
+  {
+   "id": "idn-1082",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1082.svg",
+   "pilihan": [
+    "Renang",
+    "Voli",
+    "Futsal",
+    "Basket"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang tertinggi bernilai 80."
+  },
+  {
+   "id": "idn-1083",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1083.svg",
+   "pilihan": [
+    "70",
+    "50",
+    "120",
+    "60"
+   ],
+   "jawaban": "D",
+   "pembahasan": "90 − 30 = 60."
+  },
+  {
+   "id": "idn-1084",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1084.svg",
+   "pilihan": [
+    "IPA",
+    "IPS",
+    "Matematika",
+    "B. Indo"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1085",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1085.svg",
+   "pilihan": [
+    "Matematika",
+    "IPA",
+    "IPS",
+    "B. Indo"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1086",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1086.svg",
+   "pilihan": [
+    "Matematika",
+    "IPS",
+    "B. Indo",
+    "IPA"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1087",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1087.svg",
+   "pilihan": [
+    "IPS",
+    "Matematika",
+    "B. Indo",
+    "IPA"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1088",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1088.svg",
+   "pilihan": [
+    "210",
+    "230",
+    "200",
+    "220"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 30 + 60 + 10 + 40 + 70 = 210."
+  },
+  {
+   "id": "idn-1089",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1089.svg",
+   "pilihan": [
+    "Futsal",
+    "Basket",
+    "Voli",
+    "Renang"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1090",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1090.svg",
+   "pilihan": [
+    "B. Indo",
+    "IPA",
+    "Matematika",
+    "IPS"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1091",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1091.svg",
+   "pilihan": [
+    "80",
+    "60",
+    "90",
+    "70"
+   ],
+   "jawaban": "D",
+   "pembahasan": "80 − 10 = 70."
+  },
+  {
+   "id": "idn-1092",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1092.svg",
+   "pilihan": [
+    "270",
+    "260",
+    "250",
+    "280"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Jumlah = 10 + 60 + 30 + 70 + 90 = 260."
+  },
+  {
+   "id": "idn-1093",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1093.svg",
+   "pilihan": [
+    "Fiksi",
+    "Komik",
+    "Sejarah",
+    "Sains"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 30."
+  },
+  {
+   "id": "idn-1094",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1094.svg",
+   "pilihan": [
+    "Matematika",
+    "IPS",
+    "IPA",
+    "B. Indo"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1095",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1095.svg",
+   "pilihan": [
+    "Panahan",
+    "Voli",
+    "Basket",
+    "Futsal"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 80."
+  },
+  {
+   "id": "idn-1096",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1096.svg",
+   "pilihan": [
+    "Futsal",
+    "Basket",
+    "Voli",
+    "Panahan"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1097",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1097.svg",
+   "pilihan": [
+    "Renang",
+    "Futsal",
+    "Basket",
+    "Voli"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang tertinggi bernilai 80."
+  },
+  {
+   "id": "idn-1098",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1098.svg",
+   "pilihan": [
+    "Fiksi",
+    "Sains",
+    "Komik",
+    "Sejarah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1099",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1099.svg",
+   "pilihan": [
+    "240",
+    "230",
+    "250",
+    "260"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 10 + 60 + 20 + 70 + 80 = 240."
+  },
+  {
+   "id": "idn-1100",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1100.svg",
+   "pilihan": [
+    "40",
+    "30",
+    "50",
+    "60"
+   ],
+   "jawaban": "A",
+   "pembahasan": "50 − 10 = 40."
+  },
+  {
+   "id": "idn-1101",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1101.svg",
+   "pilihan": [
+    "340",
+    "360",
+    "330",
+    "350"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 90 + 70 + 60 + 40 + 80 = 340."
+  },
+  {
+   "id": "idn-1102",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1102.svg",
+   "pilihan": [
+    "300",
+    "310",
+    "290",
+    "320"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 80 + 90 + 40 + 20 + 70 = 300."
+  },
+  {
+   "id": "idn-1103",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1103.svg",
+   "pilihan": [
+    "Futsal",
+    "Renang",
+    "Voli",
+    "Basket"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1104",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1104.svg",
+   "pilihan": [
+    "Sains",
+    "Fiksi",
+    "Sejarah",
+    "Komik"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1105",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1105.svg",
+   "pilihan": [
+    "210",
+    "220",
+    "230",
+    "200"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 40 + 20 + 50 + 70 + 30 = 210."
+  },
+  {
+   "id": "idn-1106",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1106.svg",
+   "pilihan": [
+    "Panahan",
+    "Futsal",
+    "Voli",
+    "Basket"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1107",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1107.svg",
+   "pilihan": [
+    "B. Indo",
+    "IPS",
+    "Matematika",
+    "IPA"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1108",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1108.svg",
+   "pilihan": [
+    "190",
+    "200",
+    "210",
+    "180"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 50 + 10 + 40 + 30 + 60 = 190."
+  },
+  {
+   "id": "idn-1109",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1109.svg",
+   "pilihan": [
+    "210",
+    "190",
+    "200",
+    "220"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 20 + 30 + 60 + 80 + 10 = 200."
+  },
+  {
+   "id": "idn-1110",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1110.svg",
+   "pilihan": [
+    "240",
+    "260",
+    "250",
+    "230"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 10 + 40 + 90 + 70 + 30 = 240."
+  },
+  {
+   "id": "idn-1111",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1111.svg",
+   "pilihan": [
+    "60",
+    "50",
+    "120",
+    "70"
+   ],
+   "jawaban": "A",
+   "pembahasan": "90 − 30 = 60."
+  },
+  {
+   "id": "idn-1112",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1112.svg",
+   "pilihan": [
+    "60",
+    "50",
+    "70",
+    "100"
+   ],
+   "jawaban": "A",
+   "pembahasan": "80 − 20 = 60."
+  },
+  {
+   "id": "idn-1113",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1113.svg",
+   "pilihan": [
+    "Futsal",
+    "Basket",
+    "Renang",
+    "Voli"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1114",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1114.svg",
+   "pilihan": [
+    "320",
+    "300",
+    "290",
+    "310"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Jumlah = 50 + 90 + 10 + 80 + 70 = 300."
+  },
+  {
+   "id": "idn-1115",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1115.svg",
+   "pilihan": [
+    "Renang",
+    "Voli",
+    "Basket",
+    "Futsal"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang tertinggi bernilai 70."
+  },
+  {
+   "id": "idn-1116",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1116.svg",
+   "pilihan": [
+    "Seni",
+    "IPS",
+    "IPA",
+    "Matematika"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1117",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1117.svg",
+   "pilihan": [
+    "210",
+    "230",
+    "220",
+    "240"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 70 + 90 + 20 + 30 + 10 = 220."
+  },
+  {
+   "id": "idn-1118",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1118.svg",
+   "pilihan": [
+    "Basket",
+    "Voli",
+    "Futsal",
+    "Panahan"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 80."
+  },
+  {
+   "id": "idn-1119",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1119.svg",
+   "pilihan": [
+    "70",
+    "50",
+    "60",
+    "80"
+   ],
+   "jawaban": "C",
+   "pembahasan": "70 − 10 = 60."
+  },
+  {
+   "id": "idn-1120",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1120.svg",
+   "pilihan": [
+    "IPA",
+    "Matematika",
+    "IPS",
+    "B. Indo"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 80."
+  },
+  {
+   "id": "idn-1121",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1121.svg",
+   "pilihan": [
+    "100",
+    "30",
+    "40",
+    "50"
+   ],
+   "jawaban": "C",
+   "pembahasan": "70 − 30 = 40."
+  },
+  {
+   "id": "idn-1122",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1122.svg",
+   "pilihan": [
+    "320",
+    "330",
+    "310",
+    "340"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 80 + 50 + 30 + 70 + 90 = 320."
+  },
+  {
+   "id": "idn-1123",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1123.svg",
+   "pilihan": [
+    "IPA",
+    "IPS",
+    "B. Indo",
+    "Matematika"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1124",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1124.svg",
+   "pilihan": [
+    "Matematika",
+    "IPS",
+    "B. Indo",
+    "IPA"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1125",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1125.svg",
+   "pilihan": [
+    "IPS",
+    "IPA",
+    "Matematika",
+    "B. Indo"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1126",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1126.svg",
+   "pilihan": [
+    "Sains",
+    "Sejarah",
+    "Biografi",
+    "Fiksi"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1127",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1127.svg",
+   "pilihan": [
+    "Fiksi",
+    "Komik",
+    "Sains",
+    "Sejarah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 70."
+  },
+  {
+   "id": "idn-1128",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1128.svg",
+   "pilihan": [
+    "IPS",
+    "Seni",
+    "Matematika",
+    "IPA"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1129",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1129.svg",
+   "pilihan": [
+    "280",
+    "290",
+    "270",
+    "300"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Jumlah = 10 + 50 + 90 + 70 + 60 = 280."
+  },
+  {
+   "id": "idn-1130",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1130.svg",
+   "pilihan": [
+    "Basket",
+    "Renang",
+    "Voli",
+    "Futsal"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1131",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Ekstrakurikuler pilihan siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1131.svg",
+   "pilihan": [
+    "Renang",
+    "Voli",
+    "Futsal",
+    "Basket"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1132",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1132.svg",
+   "pilihan": [
+    "50",
+    "100",
+    "60",
+    "70"
+   ],
+   "jawaban": "C",
+   "pembahasan": "80 − 20 = 60."
+  },
+  {
+   "id": "idn-1133",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1133.svg",
+   "pilihan": [
+    "B. Indo",
+    "IPS",
+    "IPA",
+    "Matematika"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 30."
+  },
+  {
+   "id": "idn-1134",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1134.svg",
+   "pilihan": [
+    "IPS",
+    "B. Indo",
+    "Matematika",
+    "IPA"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang tertinggi bernilai 80."
+  },
+  {
+   "id": "idn-1135",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1135.svg",
+   "pilihan": [
+    "Sains",
+    "Sejarah",
+    "Fiksi",
+    "Komik"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1136",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1136.svg",
+   "pilihan": [
+    "Matematika",
+    "IPA",
+    "IPS",
+    "Seni"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 40."
+  },
+  {
+   "id": "idn-1137",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1137.svg",
+   "pilihan": [
+    "100",
+    "50",
+    "70",
+    "60"
+   ],
+   "jawaban": "D",
+   "pembahasan": "80 − 20 = 60."
+  },
+  {
+   "id": "idn-1138",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1138.svg",
+   "pilihan": [
+    "IPS",
+    "B. Indo",
+    "IPA",
+    "Matematika"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Batang tertinggi bernilai 80."
+  },
+  {
+   "id": "idn-1139",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", jumlah seluruh siswa yang disurvei adalah ...",
+   "gambar": "/gambar/bank/idn-1139.svg",
+   "pilihan": [
+    "250",
+    "230",
+    "240",
+    "260"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Jumlah = 60 + 90 + 10 + 30 + 50 = 240."
+  },
+  {
+   "id": "idn-1140",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1140.svg",
+   "pilihan": [
+    "Sains",
+    "Fiksi",
+    "Sejarah",
+    "Komik"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang terendah bernilai 10."
+  },
+  {
+   "id": "idn-1141",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1141.svg",
+   "pilihan": [
+    "100",
+    "70",
+    "90",
+    "80"
+   ],
+   "jawaban": "D",
+   "pembahasan": "90 − 10 = 80."
+  },
+  {
+   "id": "idn-1142",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1142.svg",
+   "pilihan": [
+    "Sains",
+    "Komik",
+    "Sejarah",
+    "Fiksi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang tertinggi bernilai 70."
+  },
+  {
+   "id": "idn-1143",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1143.svg",
+   "pilihan": [
+    "Sejarah",
+    "Fiksi",
+    "Komik",
+    "Sains"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1144",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Jenis bacaan favorit siswa (orang)\", simpulan yang tepat adalah ... paling banyak diminati.",
+   "gambar": "/gambar/bank/idn-1144.svg",
+   "pilihan": [
+    "Sains",
+    "Komik",
+    "Sejarah",
+    "Fiksi"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang tertinggi bernilai 90."
+  },
+  {
+   "id": "idn-1145",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", selisih peminat terbanyak dan tersedikit adalah ...",
+   "gambar": "/gambar/bank/idn-1145.svg",
+   "pilihan": [
+    "70",
+    "100",
+    "60",
+    "50"
+   ],
+   "jawaban": "C",
+   "pembahasan": "80 − 20 = 60."
+  },
+  {
+   "id": "idn-1146",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1146.svg",
+   "pilihan": [
+    "Matematika",
+    "IPS",
+    "B. Indo",
+    "IPA"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Batang terendah bernilai 20."
+  },
+  {
+   "id": "idn-1147",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Simpulan/Inferensi",
+   "jenis": "pilihan_ganda",
+   "soal": "Berdasarkan grafik \"Mata pelajaran favorit siswa (orang)\", yang paling sedikit peminatnya adalah ...",
+   "gambar": "/gambar/bank/idn-1147.svg",
+   "pilihan": [
+    "IPA",
+    "B. Indo",
+    "Matematika",
+    "IPS"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Batang terendah bernilai 30."
+  }
+ ]
+}

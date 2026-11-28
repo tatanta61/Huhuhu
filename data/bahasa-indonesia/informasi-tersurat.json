@@ -1,0 +1,3766 @@
+{
+ "versi": 1,
+ "mapel": "bahasa-indonesia",
+ "tipe": "Informasi Tersurat",
+ "soal": [
+  {
+   "id": "idn-0016",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nCandi Borobudur dibangun pada abad ke-8 oleh Dinasti Syailendra. Candi ini terletak di Magelang, Jawa Tengah. Borobudur terdiri atas sembilan teras berundak dengan sebuah stupa induk di puncaknya.\n\nCandi Borobudur dibangun oleh ...",
+   "gambar": "",
+   "pilihan": [
+    "Dinasti Sanjaya",
+    "Dinasti Syailendra",
+    "Kerajaan Majapahit",
+    "Kerajaan Sriwijaya"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kalimat pertama menyebutkan bahwa Borobudur dibangun oleh Dinasti Syailendra."
+  },
+  {
+   "id": "idn-0017",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nCandi Borobudur dibangun pada abad ke-8 oleh Dinasti Syailendra. Candi ini terletak di Magelang, Jawa Tengah. Borobudur terdiri atas sembilan teras berundak dengan sebuah stupa induk di puncaknya.\n\nJumlah teras Candi Borobudur adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Tujuh",
+    "Delapan",
+    "Sembilan",
+    "Sepuluh"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Teks menyebut Borobudur terdiri atas sembilan teras berundak."
+  },
+  {
+   "id": "idn-0018",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "benar_salah",
+   "soal": "Bacalah teks berikut!\n\nCandi Borobudur dibangun pada abad ke-8 oleh Dinasti Syailendra. Candi ini terletak di Magelang, Jawa Tengah. Borobudur terdiri atas sembilan teras berundak dengan sebuah stupa induk di puncaknya.\n\nPernyataan: Candi Borobudur terletak di Yogyakarta.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut teks, Borobudur terletak di Magelang, Jawa Tengah."
+  },
+  {
+   "id": "idn-0019",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nHutan mangrove berfungsi sebagai penahan abrasi dan gelombang pasang. Akar-akar mangrove yang kuat mampu menyaring sedimen sehingga air laut menjadi lebih jernih. Selain itu, hutan ini menjadi tempat berkembang biak ikan, udang, dan kepiting. Sayangnya, luas hutan mangrove di Indonesia terus menyusut akibat alih fungsi lahan menjadi tambak dan permukiman.\n\nSelain menahan abrasi, hutan mangrove berfungsi sebagai ...",
+   "gambar": "",
+   "pilihan": [
+    "Penghasil kayu bakar",
+    "Tempat berkembang biak ikan, udang, dan kepiting",
+    "Pengatur arus sungai",
+    "Penghasil garam"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Disebutkan pada kalimat ketiga teks."
+  },
+  {
+   "id": "idn-0020",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nHutan mangrove berfungsi sebagai penahan abrasi dan gelombang pasang. Akar-akar mangrove yang kuat mampu menyaring sedimen sehingga air laut menjadi lebih jernih. Selain itu, hutan ini menjadi tempat berkembang biak ikan, udang, dan kepiting. Sayangnya, luas hutan mangrove di Indonesia terus menyusut akibat alih fungsi lahan menjadi tambak dan permukiman.\n\nPenyebab menyusutnya luas hutan mangrove adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Abrasi pantai",
+    "Alih fungsi lahan",
+    "Gelombang pasang",
+    "Penyaringan sedimen"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kalimat terakhir menyebut penyusutan akibat alih fungsi lahan menjadi tambak dan permukiman."
+  },
+  {
+   "id": "idn-0021",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda_kompleks",
+   "soal": "Bacalah teks berikut!\n\nHutan mangrove berfungsi sebagai penahan abrasi dan gelombang pasang. Akar-akar mangrove yang kuat mampu menyaring sedimen sehingga air laut menjadi lebih jernih. Selain itu, hutan ini menjadi tempat berkembang biak ikan, udang, dan kepiting. Sayangnya, luas hutan mangrove di Indonesia terus menyusut akibat alih fungsi lahan menjadi tambak dan permukiman.\n\nPilihlah SEMUA informasi yang sesuai dengan teks!",
+   "gambar": "",
+   "pilihan": [
+    "Akar mangrove menyaring sedimen",
+    "Mangrove menyebabkan air laut keruh",
+    "Mangrove menjadi tempat berkembang biak kepiting",
+    "Luas mangrove di Indonesia terus bertambah"
+   ],
+   "jawaban": [
+    "A",
+    "C"
+   ],
+   "pembahasan": "Mangrove justru menjernihkan air laut dan luasnya terus menyusut."
+  },
+  {
+   "id": "idn-0022",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nKopi Gayo berasal dari Dataran Tinggi Gayo, Aceh Tengah. Kopi ini ditanam pada ketinggian 1.200 meter di atas permukaan laut. Proses pascapanennya dilakukan secara basah bergilir sehingga menghasilkan cita rasa yang khas dengan keasaman rendah.\n\nKopi Gayo ditanam pada ketinggian ...",
+   "gambar": "",
+   "pilihan": [
+    "800 mdpl",
+    "1.000 mdpl",
+    "1.200 mdpl",
+    "1.500 mdpl"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Disebutkan pada kalimat kedua: 1.200 meter di atas permukaan laut."
+  },
+  {
+   "id": "idn-0023",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nKopi Gayo berasal dari Dataran Tinggi Gayo, Aceh Tengah. Kopi ini ditanam pada ketinggian 1.200 meter di atas permukaan laut. Proses pascapanennya dilakukan secara basah bergilir sehingga menghasilkan cita rasa yang khas dengan keasaman rendah.\n\nCita rasa khas Kopi Gayo ditandai dengan ...",
+   "gambar": "",
+   "pilihan": [
+    "Rasa manis pekat",
+    "Keasaman rendah",
+    "Aroma bunga kuat",
+    "Rasa pahit tinggi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kalimat terakhir menyebut cita rasa khas dengan keasaman rendah."
+  },
+  {
+   "id": "idn-0024",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "benar_salah",
+   "soal": "Bacalah teks berikut!\n\nKopi Gayo berasal dari Dataran Tinggi Gayo, Aceh Tengah. Kopi ini ditanam pada ketinggian 1.200 meter di atas permukaan laut. Proses pascapanennya dilakukan secara basah bergilir sehingga menghasilkan cita rasa yang khas dengan keasaman rendah.\n\nPernyataan: Kopi Gayo berasal dari Sumatera Utara.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Teks menyebut Kopi Gayo berasal dari Aceh Tengah."
+  },
+  {
+   "id": "idn-0025",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah pengumuman berikut!\n\nSMA Nusantara akan menggelar lomba cerdas cermat pada Sabtu, 15 Agustus 2026, pukul 08.00 WIB di aula sekolah. Pendaftaran dibuka hingga 5 Agustus 2026 melalui panitia di ruang OSIS.\n\nLomba cerdas cermat akan diselenggarakan di ...",
+   "gambar": "",
+   "pilihan": [
+    "Ruang OSIS",
+    "Lapangan upacara",
+    "Aula sekolah",
+    "Perpustakaan"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Tempat lomba disebut di aula sekolah."
+  },
+  {
+   "id": "idn-0026",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah pengumuman berikut!\n\nSMA Nusantara akan menggelar lomba cerdas cermat pada Sabtu, 15 Agustus 2026, pukul 08.00 WIB di aula sekolah. Pendaftaran dibuka hingga 5 Agustus 2026 melalui panitia di ruang OSIS.\n\nPendaftaran lomba ditutup pada ...",
+   "gambar": "",
+   "pilihan": [
+    "5 Agustus 2026",
+    "8 Agustus 2026",
+    "12 Agustus 2026",
+    "15 Agustus 2026"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pendaftaran dibuka hingga 5 Agustus 2026."
+  },
+  {
+   "id": "idn-0027",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah pengumuman berikut!\n\nSMA Nusantara akan menggelar lomba cerdas cermat pada Sabtu, 15 Agustus 2026, pukul 08.00 WIB di aula sekolah. Pendaftaran dibuka hingga 5 Agustus 2026 melalui panitia di ruang OSIS.\n\nLomba dimulai pada pukul ...",
+   "gambar": "",
+   "pilihan": [
+    "07.00 WIB",
+    "08.00 WIB",
+    "09.00 WIB",
+    "10.00 WIB"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Waktu pelaksanaan lomba: pukul 08.00 WIB."
+  },
+  {
+   "id": "idn-0028",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nTempe adalah makanan tradisional Indonesia yang dibuat dari kedelai yang difermentasi dengan jamur Rhizopus. Tempe kaya akan protein, serat, dan vitamin B12. Tempe dikenal sebagai sumber protein nabati yang murah dan mudah ditemukan.\n\nBahan dasar pembuatan tempe adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Kacang tanah",
+    "Kedelai",
+    "Kacang hijau",
+    "Jagung"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kalimat pertama: tempe dibuat dari kedelai."
+  },
+  {
+   "id": "idn-0029",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nTempe adalah makanan tradisional Indonesia yang dibuat dari kedelai yang difermentasi dengan jamur Rhizopus. Tempe kaya akan protein, serat, dan vitamin B12. Tempe dikenal sebagai sumber protein nabati yang murah dan mudah ditemukan.\n\nJamur yang digunakan dalam fermentasi tempe adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Saccharomyces",
+    "Aspergillus",
+    "Rhizopus",
+    "Penicillium"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Disebutkan secara tersurat dalam kalimat pertama."
+  },
+  {
+   "id": "idn-0030",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nTempe adalah makanan tradisional Indonesia yang dibuat dari kedelai yang difermentasi dengan jamur Rhizopus. Tempe kaya akan protein, serat, dan vitamin B12. Tempe dikenal sebagai sumber protein nabati yang murah dan mudah ditemukan.\n\nZat gizi yang TIDAK disebutkan dalam teks adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Protein",
+    "Serat",
+    "Vitamin B12",
+    "Vitamin C"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Teks hanya menyebut protein, serat, dan vitamin B12."
+  },
+  {
+   "id": "idn-0768",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Turnamen Futsal Antarkelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0768.svg",
+   "pilihan": [
+    "jas almamater",
+    "topi",
+    "tikar",
+    "botol minum"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa topi."
+  },
+  {
+   "id": "idn-0769",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pentas Seni Sekolah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0769.svg",
+   "pilihan": [
+    "topi",
+    "alat tulis",
+    "botol minum",
+    "tikar"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: bawa botol minum."
+  },
+  {
+   "id": "idn-0770",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0770.svg",
+   "pilihan": [
+    "Minggu",
+    "Rabu",
+    "Selasa",
+    "Kamis"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Selasa."
+  },
+  {
+   "id": "idn-0771",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0771.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Perpustakaan",
+    "Ruang multimedia",
+    "Lapangan utama"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0772",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0772.svg",
+   "pilihan": [
+    "Selasa",
+    "Sabtu",
+    "Kamis",
+    "Jumat"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0773",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pelatihan Pramuka\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0773.svg",
+   "pilihan": [
+    "jas almamater",
+    "alat tulis",
+    "kartu pelajar",
+    "topi"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa jas almamater."
+  },
+  {
+   "id": "idn-0774",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0774.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Perpustakaan",
+    "Balai desa",
+    "Aula sekolah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Perpustakaan."
+  },
+  {
+   "id": "idn-0775",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pentas Seni Sekolah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0775.svg",
+   "pilihan": [
+    "topi",
+    "kartu pelajar",
+    "jas almamater",
+    "alat tulis"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa topi."
+  },
+  {
+   "id": "idn-0776",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Seminar Literasi\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0776.svg",
+   "pilihan": [
+    "tikar",
+    "botol minum",
+    "alat tulis",
+    "jas almamater"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa botol minum."
+  },
+  {
+   "id": "idn-0777",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Lomba Kebersihan Kelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0777.svg",
+   "pilihan": [
+    "jas almamater",
+    "kartu pelajar",
+    "tikar",
+    "alat tulis"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0778",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0778.svg",
+   "pilihan": [
+    "Sabtu",
+    "Jumat",
+    "Kamis",
+    "Senin"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Jumat."
+  },
+  {
+   "id": "idn-0779",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0779.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Lapangan utama",
+    "Aula sekolah",
+    "Balai desa"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0780",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0780.svg",
+   "pilihan": [
+    "Kamis",
+    "Minggu",
+    "Rabu",
+    "Jumat"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Jumat."
+  },
+  {
+   "id": "idn-0781",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0781.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Balai desa",
+    "Perpustakaan",
+    "Ruang multimedia"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0782",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0782.svg",
+   "pilihan": [
+    "Jumat",
+    "Rabu",
+    "Kamis",
+    "Selasa"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Selasa."
+  },
+  {
+   "id": "idn-0783",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0783.svg",
+   "pilihan": [
+    "07.00",
+    "14.30",
+    "08.30",
+    "15.30"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 15.30."
+  },
+  {
+   "id": "idn-0784",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0784.svg",
+   "pilihan": [
+    "Senin",
+    "Kamis",
+    "Jumat",
+    "Sabtu"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Jumat."
+  },
+  {
+   "id": "idn-0785",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0785.svg",
+   "pilihan": [
+    "07.00",
+    "13.00",
+    "09.00",
+    "15.30"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 07.00."
+  },
+  {
+   "id": "idn-0786",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0786.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Taman sekolah",
+    "Aula sekolah",
+    "Lapangan utama"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0787",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0787.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Aula sekolah",
+    "Lapangan utama",
+    "Balai desa"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0788",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0788.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Ruang multimedia",
+    "Perpustakaan",
+    "Lapangan utama"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Taman sekolah."
+  },
+  {
+   "id": "idn-0789",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Turnamen Futsal Antarkelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0789.svg",
+   "pilihan": [
+    "alat tulis",
+    "kartu pelajar",
+    "tikar",
+    "topi"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0790",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0790.svg",
+   "pilihan": [
+    "Selasa",
+    "Kamis",
+    "Sabtu",
+    "Jumat"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0791",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0791.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Taman sekolah",
+    "Perpustakaan",
+    "Lapangan utama"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0792",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0792.svg",
+   "pilihan": [
+    "Minggu",
+    "Rabu",
+    "Selasa",
+    "Sabtu"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0793",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0793.svg",
+   "pilihan": [
+    "Sabtu",
+    "Kamis",
+    "Jumat",
+    "Senin"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Jumat."
+  },
+  {
+   "id": "idn-0794",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0794.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Perpustakaan",
+    "Ruang multimedia",
+    "Balai desa"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0795",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0795.svg",
+   "pilihan": [
+    "Aula sekolah",
+    "Ruang multimedia",
+    "Balai desa",
+    "Taman sekolah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0796",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Bazar Buku Murah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0796.svg",
+   "pilihan": [
+    "kartu pelajar",
+    "topi",
+    "tikar",
+    "alat tulis"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0797",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0797.svg",
+   "pilihan": [
+    "Lapangan utama",
+    "Perpustakaan",
+    "Balai desa",
+    "Taman sekolah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0798",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0798.svg",
+   "pilihan": [
+    "Aula sekolah",
+    "Taman sekolah",
+    "Balai desa",
+    "Perpustakaan"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0799",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0799.svg",
+   "pilihan": [
+    "Balai desa",
+    "Aula sekolah",
+    "Perpustakaan",
+    "Lapangan utama"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Aula sekolah."
+  },
+  {
+   "id": "idn-0800",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0800.svg",
+   "pilihan": [
+    "15.30",
+    "08.30",
+    "14.30",
+    "09.00"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0801",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0801.svg",
+   "pilihan": [
+    "14.30",
+    "09.00",
+    "13.00",
+    "15.30"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0802",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0802.svg",
+   "pilihan": [
+    "Rabu",
+    "Senin",
+    "Sabtu",
+    "Jumat"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Jumat."
+  },
+  {
+   "id": "idn-0803",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0803.svg",
+   "pilihan": [
+    "Kamis",
+    "Sabtu",
+    "Jumat",
+    "Rabu"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Jumat."
+  },
+  {
+   "id": "idn-0804",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0804.svg",
+   "pilihan": [
+    "Perpustakaan",
+    "Aula sekolah",
+    "Lapangan utama",
+    "Ruang multimedia"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0805",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Donor Darah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0805.svg",
+   "pilihan": [
+    "tikar",
+    "alat tulis",
+    "botol minum",
+    "jas almamater"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0806",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0806.svg",
+   "pilihan": [
+    "Senin",
+    "Selasa",
+    "Rabu",
+    "Kamis"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Senin."
+  },
+  {
+   "id": "idn-0807",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0807.svg",
+   "pilihan": [
+    "Balai desa",
+    "Lapangan utama",
+    "Perpustakaan",
+    "Ruang multimedia"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0808",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0808.svg",
+   "pilihan": [
+    "Rabu",
+    "Kamis",
+    "Senin",
+    "Minggu"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Minggu."
+  },
+  {
+   "id": "idn-0809",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Lomba Kebersihan Kelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0809.svg",
+   "pilihan": [
+    "jas almamater",
+    "alat tulis",
+    "kartu pelajar",
+    "tikar"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa jas almamater."
+  },
+  {
+   "id": "idn-0810",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0810.svg",
+   "pilihan": [
+    "Kamis",
+    "Senin",
+    "Minggu",
+    "Rabu"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Minggu."
+  },
+  {
+   "id": "idn-0811",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0811.svg",
+   "pilihan": [
+    "Rabu",
+    "Jumat",
+    "Kamis",
+    "Sabtu"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0812",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Turnamen Futsal Antarkelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0812.svg",
+   "pilihan": [
+    "kartu pelajar",
+    "topi",
+    "jas almamater",
+    "tikar"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0813",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0813.svg",
+   "pilihan": [
+    "07.00",
+    "08.30",
+    "14.30",
+    "13.00"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 07.00."
+  },
+  {
+   "id": "idn-0814",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Turnamen Futsal Antarkelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0814.svg",
+   "pilihan": [
+    "jas almamater",
+    "kartu pelajar",
+    "alat tulis",
+    "topi"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa jas almamater."
+  },
+  {
+   "id": "idn-0815",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0815.svg",
+   "pilihan": [
+    "Senin",
+    "Sabtu",
+    "Rabu",
+    "Kamis"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0816",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0816.svg",
+   "pilihan": [
+    "09.00",
+    "08.30",
+    "14.30",
+    "13.00"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 09.00."
+  },
+  {
+   "id": "idn-0817",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0817.svg",
+   "pilihan": [
+    "Balai desa",
+    "Lapangan utama",
+    "Perpustakaan",
+    "Taman sekolah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0818",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Lomba Kebersihan Kelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0818.svg",
+   "pilihan": [
+    "topi",
+    "tikar",
+    "kartu pelajar",
+    "jas almamater"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0819",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0819.svg",
+   "pilihan": [
+    "Senin",
+    "Sabtu",
+    "Minggu",
+    "Jumat"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Senin."
+  },
+  {
+   "id": "idn-0820",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0820.svg",
+   "pilihan": [
+    "Minggu",
+    "Kamis",
+    "Jumat",
+    "Sabtu"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Jumat."
+  },
+  {
+   "id": "idn-0821",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Donor Darah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0821.svg",
+   "pilihan": [
+    "jas almamater",
+    "topi",
+    "botol minum",
+    "tikar"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa jas almamater."
+  },
+  {
+   "id": "idn-0822",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0822.svg",
+   "pilihan": [
+    "Selasa",
+    "Sabtu",
+    "Senin",
+    "Rabu"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Selasa."
+  },
+  {
+   "id": "idn-0823",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0823.svg",
+   "pilihan": [
+    "09.00",
+    "07.00",
+    "13.00",
+    "14.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 07.00."
+  },
+  {
+   "id": "idn-0824",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0824.svg",
+   "pilihan": [
+    "Lapangan utama",
+    "Aula sekolah",
+    "Balai desa",
+    "Ruang multimedia"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0825",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pelatihan Pramuka\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0825.svg",
+   "pilihan": [
+    "tikar",
+    "kartu pelajar",
+    "topi",
+    "alat tulis"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0826",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0826.svg",
+   "pilihan": [
+    "Senin",
+    "Rabu",
+    "Sabtu",
+    "Minggu"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Senin."
+  },
+  {
+   "id": "idn-0827",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0827.svg",
+   "pilihan": [
+    "14.30",
+    "07.00",
+    "13.00",
+    "15.30"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: pukul 13.00."
+  },
+  {
+   "id": "idn-0828",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Lomba Kebersihan Kelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0828.svg",
+   "pilihan": [
+    "topi",
+    "jas almamater",
+    "botol minum",
+    "alat tulis"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: bawa botol minum."
+  },
+  {
+   "id": "idn-0829",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0829.svg",
+   "pilihan": [
+    "Lapangan utama",
+    "Perpustakaan",
+    "Taman sekolah",
+    "Ruang multimedia"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0830",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0830.svg",
+   "pilihan": [
+    "Sabtu",
+    "Jumat",
+    "Senin",
+    "Minggu"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Minggu."
+  },
+  {
+   "id": "idn-0831",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0831.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Lapangan utama",
+    "Ruang multimedia",
+    "Balai desa"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0832",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0832.svg",
+   "pilihan": [
+    "Balai desa",
+    "Aula sekolah",
+    "Perpustakaan",
+    "Lapangan utama"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: tempat Perpustakaan."
+  },
+  {
+   "id": "idn-0833",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Donor Darah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0833.svg",
+   "pilihan": [
+    "topi",
+    "botol minum",
+    "jas almamater",
+    "kartu pelajar"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa topi."
+  },
+  {
+   "id": "idn-0834",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0834.svg",
+   "pilihan": [
+    "08.30",
+    "13.00",
+    "07.00",
+    "14.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 13.00."
+  },
+  {
+   "id": "idn-0835",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Kerja Bakti Lingkungan\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0835.svg",
+   "pilihan": [
+    "tikar",
+    "alat tulis",
+    "jas almamater",
+    "botol minum"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: bawa botol minum."
+  },
+  {
+   "id": "idn-0836",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pelatihan Pramuka\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0836.svg",
+   "pilihan": [
+    "topi",
+    "kartu pelajar",
+    "tikar",
+    "jas almamater"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0837",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0837.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Balai desa",
+    "Lapangan utama",
+    "Aula sekolah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0838",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0838.svg",
+   "pilihan": [
+    "09.00",
+    "07.00",
+    "14.30",
+    "08.30"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 08.30."
+  },
+  {
+   "id": "idn-0839",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0839.svg",
+   "pilihan": [
+    "Balai desa",
+    "Ruang multimedia",
+    "Perpustakaan",
+    "Taman sekolah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0840",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0840.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Perpustakaan",
+    "Balai desa",
+    "Aula sekolah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Perpustakaan."
+  },
+  {
+   "id": "idn-0841",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0841.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Perpustakaan",
+    "Ruang multimedia",
+    "Balai desa"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Perpustakaan."
+  },
+  {
+   "id": "idn-0842",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0842.svg",
+   "pilihan": [
+    "Minggu",
+    "Sabtu",
+    "Jumat",
+    "Selasa"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Jumat."
+  },
+  {
+   "id": "idn-0843",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0843.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Balai desa",
+    "Ruang multimedia",
+    "Lapangan utama"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Taman sekolah."
+  },
+  {
+   "id": "idn-0844",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0844.svg",
+   "pilihan": [
+    "Aula sekolah",
+    "Lapangan utama",
+    "Ruang multimedia",
+    "Taman sekolah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Taman sekolah."
+  },
+  {
+   "id": "idn-0845",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0845.svg",
+   "pilihan": [
+    "14.30",
+    "09.00",
+    "07.00",
+    "15.30"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0846",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0846.svg",
+   "pilihan": [
+    "14.30",
+    "15.30",
+    "09.00",
+    "07.00"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0847",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0847.svg",
+   "pilihan": [
+    "Balai desa",
+    "Taman sekolah",
+    "Perpustakaan",
+    "Ruang multimedia"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Taman sekolah."
+  },
+  {
+   "id": "idn-0848",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0848.svg",
+   "pilihan": [
+    "Minggu",
+    "Sabtu",
+    "Rabu",
+    "Kamis"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0849",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0849.svg",
+   "pilihan": [
+    "Sabtu",
+    "Jumat",
+    "Selasa",
+    "Senin"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0850",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0850.svg",
+   "pilihan": [
+    "Lapangan utama",
+    "Ruang multimedia",
+    "Aula sekolah",
+    "Taman sekolah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0851",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0851.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Aula sekolah",
+    "Perpustakaan",
+    "Taman sekolah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Taman sekolah."
+  },
+  {
+   "id": "idn-0852",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0852.svg",
+   "pilihan": [
+    "Minggu",
+    "Rabu",
+    "Kamis",
+    "Jumat"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Minggu."
+  },
+  {
+   "id": "idn-0853",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0853.svg",
+   "pilihan": [
+    "08.30",
+    "13.00",
+    "14.30",
+    "07.00"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 08.30."
+  },
+  {
+   "id": "idn-0854",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Donor Darah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0854.svg",
+   "pilihan": [
+    "topi",
+    "kartu pelajar",
+    "tikar",
+    "botol minum"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0855",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Seminar Literasi\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0855.svg",
+   "pilihan": [
+    "kartu pelajar",
+    "jas almamater",
+    "botol minum",
+    "alat tulis"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa jas almamater."
+  },
+  {
+   "id": "idn-0856",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0856.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Aula sekolah",
+    "Balai desa",
+    "Lapangan utama"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Aula sekolah."
+  },
+  {
+   "id": "idn-0857",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pentas Seni Sekolah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0857.svg",
+   "pilihan": [
+    "botol minum",
+    "tikar",
+    "alat tulis",
+    "kartu pelajar"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa botol minum."
+  },
+  {
+   "id": "idn-0858",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pentas Seni Sekolah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0858.svg",
+   "pilihan": [
+    "botol minum",
+    "tikar",
+    "jas almamater",
+    "kartu pelajar"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0859",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Seminar Literasi\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0859.svg",
+   "pilihan": [
+    "alat tulis",
+    "kartu pelajar",
+    "botol minum",
+    "tikar"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa alat tulis."
+  },
+  {
+   "id": "idn-0860",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Donor Darah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0860.svg",
+   "pilihan": [
+    "topi",
+    "tikar",
+    "jas almamater",
+    "botol minum"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa topi."
+  },
+  {
+   "id": "idn-0861",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0861.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Lapangan utama",
+    "Aula sekolah",
+    "Balai desa"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Taman sekolah."
+  },
+  {
+   "id": "idn-0862",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0862.svg",
+   "pilihan": [
+    "Lapangan utama",
+    "Taman sekolah",
+    "Ruang multimedia",
+    "Perpustakaan"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0863",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0863.svg",
+   "pilihan": [
+    "Sabtu",
+    "Kamis",
+    "Jumat",
+    "Senin"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0864",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0864.svg",
+   "pilihan": [
+    "08.30",
+    "15.30",
+    "07.00",
+    "14.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 15.30."
+  },
+  {
+   "id": "idn-0865",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0865.svg",
+   "pilihan": [
+    "Kamis",
+    "Minggu",
+    "Rabu",
+    "Selasa"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Rabu."
+  },
+  {
+   "id": "idn-0866",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0866.svg",
+   "pilihan": [
+    "15.30",
+    "13.00",
+    "07.00",
+    "14.30"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 15.30."
+  },
+  {
+   "id": "idn-0867",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0867.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Lapangan utama",
+    "Taman sekolah",
+    "Aula sekolah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0868",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Bazar Buku Murah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0868.svg",
+   "pilihan": [
+    "kartu pelajar",
+    "jas almamater",
+    "alat tulis",
+    "botol minum"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0869",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Seminar Literasi\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0869.svg",
+   "pilihan": [
+    "jas almamater",
+    "topi",
+    "alat tulis",
+    "tikar"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0870",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Lomba Kebersihan Kelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0870.svg",
+   "pilihan": [
+    "topi",
+    "jas almamater",
+    "alat tulis",
+    "botol minum"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa jas almamater."
+  },
+  {
+   "id": "idn-0871",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0871.svg",
+   "pilihan": [
+    "15.30",
+    "08.30",
+    "13.00",
+    "07.00"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 07.00."
+  },
+  {
+   "id": "idn-0872",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0872.svg",
+   "pilihan": [
+    "09.00",
+    "15.30",
+    "13.00",
+    "08.30"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 08.30."
+  },
+  {
+   "id": "idn-0873",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0873.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Balai desa",
+    "Perpustakaan",
+    "Aula sekolah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Aula sekolah."
+  },
+  {
+   "id": "idn-0874",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0874.svg",
+   "pilihan": [
+    "Perpustakaan",
+    "Ruang multimedia",
+    "Lapangan utama",
+    "Taman sekolah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Taman sekolah."
+  },
+  {
+   "id": "idn-0875",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0875.svg",
+   "pilihan": [
+    "13.00",
+    "09.00",
+    "08.30",
+    "15.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 09.00."
+  },
+  {
+   "id": "idn-0876",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0876.svg",
+   "pilihan": [
+    "Aula sekolah",
+    "Ruang multimedia",
+    "Lapangan utama",
+    "Balai desa"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0877",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0877.svg",
+   "pilihan": [
+    "Jumat",
+    "Minggu",
+    "Sabtu",
+    "Selasa"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Selasa."
+  },
+  {
+   "id": "idn-0878",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Lomba Kebersihan Kelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0878.svg",
+   "pilihan": [
+    "jas almamater",
+    "topi",
+    "tikar",
+    "kartu pelajar"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0879",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pelatihan Pramuka\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0879.svg",
+   "pilihan": [
+    "kartu pelajar",
+    "tikar",
+    "jas almamater",
+    "botol minum"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0880",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pelatihan Pramuka\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0880.svg",
+   "pilihan": [
+    "topi",
+    "tikar",
+    "botol minum",
+    "alat tulis"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: bawa alat tulis."
+  },
+  {
+   "id": "idn-0881",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0881.svg",
+   "pilihan": [
+    "Aula sekolah",
+    "Ruang multimedia",
+    "Lapangan utama",
+    "Taman sekolah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0882",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Bazar Buku Murah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0882.svg",
+   "pilihan": [
+    "tikar",
+    "jas almamater",
+    "kartu pelajar",
+    "topi"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0883",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Turnamen Futsal Antarkelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0883.svg",
+   "pilihan": [
+    "botol minum",
+    "topi",
+    "tikar",
+    "jas almamater"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: bawa jas almamater."
+  },
+  {
+   "id": "idn-0884",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0884.svg",
+   "pilihan": [
+    "07.00",
+    "09.00",
+    "15.30",
+    "08.30"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 08.30."
+  },
+  {
+   "id": "idn-0885",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0885.svg",
+   "pilihan": [
+    "15.30",
+    "13.00",
+    "09.00",
+    "14.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 13.00."
+  },
+  {
+   "id": "idn-0886",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0886.svg",
+   "pilihan": [
+    "Balai desa",
+    "Ruang multimedia",
+    "Aula sekolah",
+    "Lapangan utama"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0887",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0887.svg",
+   "pilihan": [
+    "Aula sekolah",
+    "Balai desa",
+    "Taman sekolah",
+    "Ruang multimedia"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0888",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0888.svg",
+   "pilihan": [
+    "Rabu",
+    "Minggu",
+    "Jumat",
+    "Selasa"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Rabu."
+  },
+  {
+   "id": "idn-0889",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0889.svg",
+   "pilihan": [
+    "Jumat",
+    "Selasa",
+    "Sabtu",
+    "Rabu"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Rabu."
+  },
+  {
+   "id": "idn-0890",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0890.svg",
+   "pilihan": [
+    "Jumat",
+    "Kamis",
+    "Senin",
+    "Selasa"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Kamis."
+  },
+  {
+   "id": "idn-0891",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0891.svg",
+   "pilihan": [
+    "Aula sekolah",
+    "Balai desa",
+    "Taman sekolah",
+    "Lapangan utama"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0892",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0892.svg",
+   "pilihan": [
+    "Senin",
+    "Kamis",
+    "Sabtu",
+    "Selasa"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0893",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0893.svg",
+   "pilihan": [
+    "Balai desa",
+    "Ruang multimedia",
+    "Perpustakaan",
+    "Lapangan utama"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0894",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0894.svg",
+   "pilihan": [
+    "Kamis",
+    "Rabu",
+    "Selasa",
+    "Jumat"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Rabu."
+  },
+  {
+   "id": "idn-0895",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0895.svg",
+   "pilihan": [
+    "Jumat",
+    "Senin",
+    "Rabu",
+    "Selasa"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Selasa."
+  },
+  {
+   "id": "idn-0896",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Kerja Bakti Lingkungan\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0896.svg",
+   "pilihan": [
+    "tikar",
+    "botol minum",
+    "jas almamater",
+    "alat tulis"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: bawa alat tulis."
+  },
+  {
+   "id": "idn-0897",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0897.svg",
+   "pilihan": [
+    "Aula sekolah",
+    "Balai desa",
+    "Perpustakaan",
+    "Ruang multimedia"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0898",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0898.svg",
+   "pilihan": [
+    "Jumat",
+    "Minggu",
+    "Sabtu",
+    "Selasa"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Jumat."
+  },
+  {
+   "id": "idn-0899",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0899.svg",
+   "pilihan": [
+    "14.30",
+    "07.00",
+    "08.30",
+    "13.00"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 07.00."
+  },
+  {
+   "id": "idn-0900",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Kerja Bakti Lingkungan\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0900.svg",
+   "pilihan": [
+    "jas almamater",
+    "alat tulis",
+    "kartu pelajar",
+    "tikar"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa alat tulis."
+  },
+  {
+   "id": "idn-0901",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0901.svg",
+   "pilihan": [
+    "07.00",
+    "14.30",
+    "08.30",
+    "15.30"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 15.30."
+  },
+  {
+   "id": "idn-0902",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0902.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Balai desa",
+    "Taman sekolah",
+    "Lapangan utama"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0903",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0903.svg",
+   "pilihan": [
+    "Sabtu",
+    "Minggu",
+    "Selasa",
+    "Senin"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0904",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0904.svg",
+   "pilihan": [
+    "Perpustakaan",
+    "Ruang multimedia",
+    "Aula sekolah",
+    "Lapangan utama"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Perpustakaan."
+  },
+  {
+   "id": "idn-0905",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pelatihan Pramuka\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0905.svg",
+   "pilihan": [
+    "alat tulis",
+    "botol minum",
+    "topi",
+    "tikar"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0906",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0906.svg",
+   "pilihan": [
+    "09.00",
+    "14.30",
+    "08.30",
+    "07.00"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0907",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0907.svg",
+   "pilihan": [
+    "08.30",
+    "14.30",
+    "13.00",
+    "15.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0908",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Kerja Bakti Lingkungan\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0908.svg",
+   "pilihan": [
+    "botol minum",
+    "kartu pelajar",
+    "topi",
+    "tikar"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa botol minum."
+  },
+  {
+   "id": "idn-0909",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0909.svg",
+   "pilihan": [
+    "Selasa",
+    "Jumat",
+    "Minggu",
+    "Rabu"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Selasa."
+  },
+  {
+   "id": "idn-0910",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0910.svg",
+   "pilihan": [
+    "07.00",
+    "13.00",
+    "09.00",
+    "08.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 13.00."
+  },
+  {
+   "id": "idn-0911",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0911.svg",
+   "pilihan": [
+    "Minggu",
+    "Sabtu",
+    "Kamis",
+    "Selasa"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0912",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0912.svg",
+   "pilihan": [
+    "15.30",
+    "09.00",
+    "08.30",
+    "13.00"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 13.00."
+  },
+  {
+   "id": "idn-0913",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0913.svg",
+   "pilihan": [
+    "Senin",
+    "Minggu",
+    "Sabtu",
+    "Rabu"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Minggu."
+  },
+  {
+   "id": "idn-0914",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0914.svg",
+   "pilihan": [
+    "09.00",
+    "15.30",
+    "13.00",
+    "14.30"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 09.00."
+  },
+  {
+   "id": "idn-0915",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0915.svg",
+   "pilihan": [
+    "Senin",
+    "Selasa",
+    "Rabu",
+    "Minggu"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Rabu."
+  },
+  {
+   "id": "idn-0916",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0916.svg",
+   "pilihan": [
+    "07.00",
+    "14.30",
+    "09.00",
+    "08.30"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: pukul 09.00."
+  },
+  {
+   "id": "idn-0917",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0917.svg",
+   "pilihan": [
+    "Jumat",
+    "Minggu",
+    "Selasa",
+    "Rabu"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Rabu."
+  },
+  {
+   "id": "idn-0918",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0918.svg",
+   "pilihan": [
+    "Rabu",
+    "Jumat",
+    "Sabtu",
+    "Selasa"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Rabu."
+  },
+  {
+   "id": "idn-0919",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0919.svg",
+   "pilihan": [
+    "14.30",
+    "08.30",
+    "07.00",
+    "15.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 08.30."
+  },
+  {
+   "id": "idn-0920",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0920.svg",
+   "pilihan": [
+    "Lapangan utama",
+    "Aula sekolah",
+    "Balai desa",
+    "Taman sekolah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Taman sekolah."
+  },
+  {
+   "id": "idn-0921",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0921.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Aula sekolah",
+    "Balai desa",
+    "Perpustakaan"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0922",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0922.svg",
+   "pilihan": [
+    "Selasa",
+    "Jumat",
+    "Kamis",
+    "Sabtu"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Jumat."
+  },
+  {
+   "id": "idn-0923",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Turnamen Futsal Antarkelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0923.svg",
+   "pilihan": [
+    "tikar",
+    "topi",
+    "alat tulis",
+    "botol minum"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: bawa alat tulis."
+  },
+  {
+   "id": "idn-0924",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0924.svg",
+   "pilihan": [
+    "Jumat",
+    "Minggu",
+    "Sabtu",
+    "Kamis"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Kamis."
+  },
+  {
+   "id": "idn-0925",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0925.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Perpustakaan",
+    "Balai desa",
+    "Aula sekolah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Aula sekolah."
+  },
+  {
+   "id": "idn-0926",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0926.svg",
+   "pilihan": [
+    "08.30",
+    "15.30",
+    "14.30",
+    "13.00"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0927",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Lomba Kebersihan Kelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0927.svg",
+   "pilihan": [
+    "kartu pelajar",
+    "jas almamater",
+    "tikar",
+    "alat tulis"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa jas almamater."
+  },
+  {
+   "id": "idn-0928",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0928.svg",
+   "pilihan": [
+    "15.30",
+    "08.30",
+    "13.00",
+    "07.00"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 15.30."
+  },
+  {
+   "id": "idn-0929",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0929.svg",
+   "pilihan": [
+    "07.00",
+    "09.00",
+    "13.00",
+    "15.30"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: pukul 13.00."
+  },
+  {
+   "id": "idn-0930",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pentas Seni Sekolah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0930.svg",
+   "pilihan": [
+    "jas almamater",
+    "tikar",
+    "kartu pelajar",
+    "topi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0931",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0931.svg",
+   "pilihan": [
+    "13.00",
+    "08.30",
+    "15.30",
+    "14.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 08.30."
+  },
+  {
+   "id": "idn-0932",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0932.svg",
+   "pilihan": [
+    "Balai desa",
+    "Lapangan utama",
+    "Taman sekolah",
+    "Ruang multimedia"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0933",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0933.svg",
+   "pilihan": [
+    "Kamis",
+    "Sabtu",
+    "Senin",
+    "Rabu"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Kamis."
+  },
+  {
+   "id": "idn-0934",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0934.svg",
+   "pilihan": [
+    "Aula sekolah",
+    "Lapangan utama",
+    "Balai desa",
+    "Taman sekolah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0935",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0935.svg",
+   "pilihan": [
+    "07.00",
+    "09.00",
+    "14.30",
+    "08.30"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 07.00."
+  },
+  {
+   "id": "idn-0936",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0936.svg",
+   "pilihan": [
+    "15.30",
+    "07.00",
+    "09.00",
+    "08.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 07.00."
+  },
+  {
+   "id": "idn-0937",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0937.svg",
+   "pilihan": [
+    "Rabu",
+    "Jumat",
+    "Kamis",
+    "Sabtu"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Rabu."
+  },
+  {
+   "id": "idn-0938",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0938.svg",
+   "pilihan": [
+    "14.30",
+    "07.00",
+    "13.00",
+    "08.30"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0939",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0939.svg",
+   "pilihan": [
+    "Senin",
+    "Minggu",
+    "Kamis",
+    "Selasa"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Minggu."
+  },
+  {
+   "id": "idn-0940",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0940.svg",
+   "pilihan": [
+    "Kamis",
+    "Rabu",
+    "Jumat",
+    "Selasa"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Selasa."
+  },
+  {
+   "id": "idn-0941",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0941.svg",
+   "pilihan": [
+    "Minggu",
+    "Selasa",
+    "Sabtu",
+    "Rabu"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Selasa."
+  },
+  {
+   "id": "idn-0942",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Kerja Bakti Lingkungan\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0942.svg",
+   "pilihan": [
+    "jas almamater",
+    "tikar",
+    "kartu pelajar",
+    "topi"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0943",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pelatihan Pramuka\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0943.svg",
+   "pilihan": [
+    "kartu pelajar",
+    "alat tulis",
+    "jas almamater",
+    "tikar"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0944",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pelatihan Pramuka\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0944.svg",
+   "pilihan": [
+    "Selasa",
+    "Sabtu",
+    "Jumat",
+    "Minggu"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Minggu."
+  },
+  {
+   "id": "idn-0945",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0945.svg",
+   "pilihan": [
+    "Taman sekolah",
+    "Lapangan utama",
+    "Ruang multimedia",
+    "Perpustakaan"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Perpustakaan."
+  },
+  {
+   "id": "idn-0946",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0946.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Balai desa",
+    "Lapangan utama",
+    "Aula sekolah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: tempat Ruang multimedia."
+  },
+  {
+   "id": "idn-0947",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0947.svg",
+   "pilihan": [
+    "Lapangan utama",
+    "Aula sekolah",
+    "Ruang multimedia",
+    "Balai desa"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Aula sekolah."
+  },
+  {
+   "id": "idn-0948",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0948.svg",
+   "pilihan": [
+    "Balai desa",
+    "Perpustakaan",
+    "Ruang multimedia",
+    "Aula sekolah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Aula sekolah."
+  },
+  {
+   "id": "idn-0949",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0949.svg",
+   "pilihan": [
+    "Jumat",
+    "Selasa",
+    "Sabtu",
+    "Kamis"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0950",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0950.svg",
+   "pilihan": [
+    "Lapangan utama",
+    "Perpustakaan",
+    "Balai desa",
+    "Taman sekolah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: tempat Balai desa."
+  },
+  {
+   "id": "idn-0951",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0951.svg",
+   "pilihan": [
+    "Perpustakaan",
+    "Ruang multimedia",
+    "Balai desa",
+    "Aula sekolah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Aula sekolah."
+  },
+  {
+   "id": "idn-0952",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0952.svg",
+   "pilihan": [
+    "07.00",
+    "08.30",
+    "15.30",
+    "14.30"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 07.00."
+  },
+  {
+   "id": "idn-0953",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Bazar Buku Murah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0953.svg",
+   "pilihan": [
+    "topi",
+    "jas almamater",
+    "tikar",
+    "botol minum"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa topi."
+  },
+  {
+   "id": "idn-0954",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0954.svg",
+   "pilihan": [
+    "Senin",
+    "Rabu",
+    "Selasa",
+    "Sabtu"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: hari Senin."
+  },
+  {
+   "id": "idn-0955",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0955.svg",
+   "pilihan": [
+    "15.30",
+    "08.30",
+    "07.00",
+    "14.30"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: pukul 07.00."
+  },
+  {
+   "id": "idn-0956",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0956.svg",
+   "pilihan": [
+    "13.00",
+    "15.30",
+    "09.00",
+    "08.30"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 08.30."
+  },
+  {
+   "id": "idn-0957",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0957.svg",
+   "pilihan": [
+    "15.30",
+    "08.30",
+    "07.00",
+    "14.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 08.30."
+  },
+  {
+   "id": "idn-0958",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0958.svg",
+   "pilihan": [
+    "Selasa",
+    "Rabu",
+    "Kamis",
+    "Senin"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Rabu."
+  },
+  {
+   "id": "idn-0959",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pelatihan Pramuka\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0959.svg",
+   "pilihan": [
+    "kartu pelajar",
+    "topi",
+    "alat tulis",
+    "botol minum"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: bawa botol minum."
+  },
+  {
+   "id": "idn-0960",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0960.svg",
+   "pilihan": [
+    "14.30",
+    "09.00",
+    "15.30",
+    "07.00"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0961",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0961.svg",
+   "pilihan": [
+    "14.30",
+    "15.30",
+    "08.30",
+    "09.00"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 09.00."
+  },
+  {
+   "id": "idn-0962",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Turnamen Futsal Antarkelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0962.svg",
+   "pilihan": [
+    "tikar",
+    "topi",
+    "jas almamater",
+    "kartu pelajar"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0963",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0963.svg",
+   "pilihan": [
+    "Sabtu",
+    "Kamis",
+    "Selasa",
+    "Rabu"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Kamis."
+  },
+  {
+   "id": "idn-0964",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0964.svg",
+   "pilihan": [
+    "08.30",
+    "14.30",
+    "13.00",
+    "15.30"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 15.30."
+  },
+  {
+   "id": "idn-0965",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0965.svg",
+   "pilihan": [
+    "Kamis",
+    "Senin",
+    "Rabu",
+    "Minggu"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Minggu."
+  },
+  {
+   "id": "idn-0966",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Seminar Literasi\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0966.svg",
+   "pilihan": [
+    "kartu pelajar",
+    "tikar",
+    "botol minum",
+    "jas almamater"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0967",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Seminar Literasi\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0967.svg",
+   "pilihan": [
+    "Rabu",
+    "Kamis",
+    "Senin",
+    "Minggu"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Senin."
+  },
+  {
+   "id": "idn-0968",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0968.svg",
+   "pilihan": [
+    "Minggu",
+    "Rabu",
+    "Sabtu",
+    "Senin"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Senin."
+  },
+  {
+   "id": "idn-0969",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0969.svg",
+   "pilihan": [
+    "Jumat",
+    "Sabtu",
+    "Senin",
+    "Kamis"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: hari Kamis."
+  },
+  {
+   "id": "idn-0970",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0970.svg",
+   "pilihan": [
+    "14.30",
+    "07.00",
+    "15.30",
+    "09.00"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 09.00."
+  },
+  {
+   "id": "idn-0971",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Seminar Literasi\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0971.svg",
+   "pilihan": [
+    "botol minum",
+    "tikar",
+    "jas almamater",
+    "kartu pelajar"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: bawa kartu pelajar."
+  },
+  {
+   "id": "idn-0972",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0972.svg",
+   "pilihan": [
+    "Rabu",
+    "Sabtu",
+    "Kamis",
+    "Jumat"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Sabtu."
+  },
+  {
+   "id": "idn-0973",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0973.svg",
+   "pilihan": [
+    "07.00",
+    "15.30",
+    "09.00",
+    "08.30"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 08.30."
+  },
+  {
+   "id": "idn-0974",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Lomba Kebersihan Kelas\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0974.svg",
+   "pilihan": [
+    "14.30",
+    "09.00",
+    "07.00",
+    "13.00"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0975",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0975.svg",
+   "pilihan": [
+    "Rabu",
+    "Jumat",
+    "Minggu",
+    "Senin"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Pada pengumuman tertulis: hari Minggu."
+  },
+  {
+   "id": "idn-0976",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0976.svg",
+   "pilihan": [
+    "15.30",
+    "14.30",
+    "09.00",
+    "13.00"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0977",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0977.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Taman sekolah",
+    "Balai desa",
+    "Lapangan utama"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: tempat Taman sekolah."
+  },
+  {
+   "id": "idn-0978",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Lomba Kebersihan Kelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0978.svg",
+   "pilihan": [
+    "tikar",
+    "botol minum",
+    "kartu pelajar",
+    "jas almamater"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: bawa tikar."
+  },
+  {
+   "id": "idn-0979",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Seminar Literasi\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0979.svg",
+   "pilihan": [
+    "botol minum",
+    "kartu pelajar",
+    "tikar",
+    "topi"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: bawa topi."
+  },
+  {
+   "id": "idn-0980",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Turnamen Futsal Antarkelas\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0980.svg",
+   "pilihan": [
+    "Ruang multimedia",
+    "Taman sekolah",
+    "Perpustakaan",
+    "Lapangan utama"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0981",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Pentas Seni Sekolah\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0981.svg",
+   "pilihan": [
+    "kartu pelajar",
+    "topi",
+    "jas almamater",
+    "botol minum"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa topi."
+  },
+  {
+   "id": "idn-0982",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Donor Darah\" pada pengumuman di atas dilaksanakan pada hari ...",
+   "gambar": "/gambar/bank/idn-0982.svg",
+   "pilihan": [
+    "Sabtu",
+    "Minggu",
+    "Kamis",
+    "Senin"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: hari Minggu."
+  },
+  {
+   "id": "idn-0983",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas bertempat di ...",
+   "gambar": "/gambar/bank/idn-0983.svg",
+   "pilihan": [
+    "Aula sekolah",
+    "Ruang multimedia",
+    "Taman sekolah",
+    "Lapangan utama"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: tempat Lapangan utama."
+  },
+  {
+   "id": "idn-0984",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Kerja Bakti Lingkungan\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0984.svg",
+   "pilihan": [
+    "14.30",
+    "07.00",
+    "15.30",
+    "13.00"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pada pengumuman tertulis: pukul 14.30."
+  },
+  {
+   "id": "idn-0985",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Pentas Seni Sekolah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0985.svg",
+   "pilihan": [
+    "13.00",
+    "07.00",
+    "14.30",
+    "09.00"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Pada pengumuman tertulis: pukul 09.00."
+  },
+  {
+   "id": "idn-0986",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Barang yang harus dibawa peserta \"Lomba Kebersihan Kelas\" menurut pengumuman adalah ...",
+   "gambar": "/gambar/bank/idn-0986.svg",
+   "pilihan": [
+    "jas almamater",
+    "botol minum",
+    "tikar",
+    "topi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: bawa botol minum."
+  },
+  {
+   "id": "idn-0987",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Informasi Tersurat",
+   "jenis": "pilihan_ganda",
+   "soal": "Kegiatan \"Bazar Buku Murah\" pada pengumuman di atas dimulai pukul ... WIB.",
+   "gambar": "/gambar/bank/idn-0987.svg",
+   "pilihan": [
+    "08.30",
+    "13.00",
+    "15.30",
+    "14.30"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Pada pengumuman tertulis: pukul 13.00."
+  }
+ ]
+}

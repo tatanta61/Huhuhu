@@ -1,0 +1,16 @@
+/* GEALDO v7 · penyempurnaan desain (aman untuk dua tema) */
+:focus-visible{outline:3px solid rgb(var(--g-700));outline-offset:2px;border-radius:6px}
+html[data-theme="sketsa"] :focus-visible{outline-color:#1f2125}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{padding-bottom:env(safe-area-inset-bottom,0)}
+button,[role=button],[role=radio],a{min-height:36px;touch-action:manipulation}
+img,svg,canvas,video{max-width:100%}
+#app-root{overflow-x:clip}
+@media (max-width:480px){h1{word-break:break-word}table{display:block;overflow-x:auto}}
+#gz7-net{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);z-index:99999;background:#272a2f;color:#fff;padding:.55rem 1rem;border-radius:999px;font:600 13px/1.3 Inter,system-ui,sans-serif;transition:transform .3s;box-shadow:0 6px 20px rgba(0,0,0,.25);pointer-events:none}
+#gz7-net.on{transform:translate(-50%,0)}
+html[data-theme="sketsa"] #gz7-net{background:#f8f8f9;color:#1f2125;border:2px solid #1f2125;border-radius:10px;box-shadow:3px 3px 0 #1f2125}
+#gz7-top{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:9990;width:42px;height:42px;border-radius:999px;border:0;background:rgb(var(--g-700));color:#fff;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(8px);box-shadow:0 4px 14px rgba(0,0,0,.25)}
+#gz7-top.on{opacity:1;pointer-events:auto;transform:none}
+html[data-theme="sketsa"] #gz7-top{background:#f8f8f9;color:#1f2125;border:2px solid #1f2125;box-shadow:2px 2px 0 #1f2125}
+@media print{#gz7-top,#gz7-net{display:none!important}}

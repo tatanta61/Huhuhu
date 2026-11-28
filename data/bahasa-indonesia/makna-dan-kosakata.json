@@ -1,0 +1,7880 @@
+{
+ "versi": 1,
+ "mapel": "bahasa-indonesia",
+ "tipe": "Makna dan Kosakata",
+ "soal": [
+  {
+   "id": "idn-0001",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Kata \"ambigu\" memiliki makna ...",
+   "gambar": "",
+   "pilihan": [
+    "Bermakna ganda sehingga membingungkan",
+    "Bermakna jelas",
+    "Bermakna kiasan",
+    "Bermakna sempit"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Ambigu berarti bermakna lebih dari satu (taksa) sehingga menimbulkan keraguan."
+  },
+  {
+   "id": "idn-0002",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"gigih\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Mudah putus asa",
+    "Pantang menyerah",
+    "Malas",
+    "Ragu-ragu"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Gigih berarti tekun dan keras hati dalam berusaha, sepadan dengan pantang menyerah."
+  },
+  {
+   "id": "idn-0003",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"kikir\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Hemat",
+    "Dermawan",
+    "Pelit",
+    "Tamak"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kikir (pelit) berlawanan makna dengan dermawan (suka memberi)."
+  },
+  {
+   "id": "idn-0004",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Makna ungkapan \"membanting tulang\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Mematahkan tulang",
+    "Bekerja keras",
+    "Beristirahat",
+    "Berolahraga"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Membanting tulang adalah idiom yang berarti bekerja sekuat tenaga."
+  },
+  {
+   "id": "idn-0005",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Kata \"eksis\" dalam KBBI bermakna ...",
+   "gambar": "",
+   "pilihan": [
+    "Hilang",
+    "Ada atau keberadaannya diakui",
+    "Terkenal",
+    "Ditinggalkan"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Eksis berasal dari kata exist yang berarti ada atau berada."
+  },
+  {
+   "id": "idn-0006",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Kalimat berikut yang menggunakan makna denotatif adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Ia anak emas di kantornya.",
+    "Ayah membeli sebuah rumah di pinggir kota.",
+    "Ibu panjang tangan terhadap barang tetangga.",
+    "Dia adalah buah hati kami."
+   ],
+   "jawaban": "B",
+   "pembahasan": "Makna denotatif adalah makna sebenarnya. Kalimat lain memakai ungkapan kiasan (anak emas, panjang tangan, buah hati)."
+  },
+  {
+   "id": "idn-0007",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bunga\" pada kalimat \"Bunga bank bulan ini naik\" bermakna sama dengan \"bunga\" pada kalimat \"Bunga mawar itu harum\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kedua kata berhomonim: ejaan dan lafal sama tetapi maknanya berbeda (keuntungan pinjaman vs. tumbuhan)."
+  },
+  {
+   "id": "idn-0008",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda_kompleks",
+   "soal": "Pilihlah SEMUA pasangan sinonim yang benar!",
+   "gambar": "",
+   "pilihan": [
+    "Rupawan - Elok",
+    "Murka - Gembira",
+    "Lazim - Biasa",
+    "Fana - Abadi"
+   ],
+   "jawaban": [
+    "A",
+    "C"
+   ],
+   "pembahasan": "Murka berarti marah (bukan gembira) dan fana berarti tidak kekal (antonim abadi)."
+  },
+  {
+   "id": "idn-0009",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Hipotesis adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Kesimpulan akhir penelitian",
+    "Dugaan sementara yang perlu dibuktikan",
+    "Data hasil observasi",
+    "Kutipan pendapat ahli"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Hipotesis ialah jawaban sementara terhadap masalah yang masih harus diuji kebenarannya."
+  },
+  {
+   "id": "idn-0010",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Penulisan kata baku yang benar terdapat pada ...",
+   "gambar": "",
+   "pilihan": [
+    "Apotik",
+    "Apotek",
+    "Apotick",
+    "Apotex"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Bentuk baku menurut KBBI adalah apotek."
+  },
+  {
+   "id": "idn-0011",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Kata yang berkonotasi positif untuk menggambarkan tubuh yang tidak gemuk adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Kerempeng",
+    "Ramping",
+    "Kurus kering",
+    "Kerdil"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Ramping bernilai rasa positif, sedangkan kerempeng, kurus kering, dan kerdil bernilai rasa negatif."
+  },
+  {
+   "id": "idn-0012",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Kasus korupsi itu menjadi buah bibir masyarakat. Makna \"buah bibir\" pada kalimat tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Buah yang dimakan",
+    "Bahan pembicaraan orang banyak",
+    "Rahasia yang dijaga",
+    "Berita bohong"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Buah bibir adalah idiom yang berarti sesuatu yang banyak dibicarakan orang."
+  },
+  {
+   "id": "idn-0013",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sikapnya yang arogan membuat rekan kerjanya enggan berdiskusi. Makna kata \"arogan\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Ramah",
+    "Sombong",
+    "Pemalu",
+    "Gugup"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Arogan berarti sombong atau congkak."
+  },
+  {
+   "id": "idn-0014",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Padanan kata \"download\" dalam bahasa Indonesia adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Unggah",
+    "Unduh",
+    "Ubah",
+    "Undang"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Download = unduh, sedangkan upload = unggah."
+  },
+  {
+   "id": "idn-0015",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Kata yang bermakna umum (hipernim) dari mawar, melati, dan anggrek adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Bunga",
+    "Daun",
+    "Akar",
+    "Batang"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Mawar, melati, dan anggrek termasuk (hiponim dari) bunga."
+  },
+  {
+   "id": "idn-0101",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"gigih\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "tekun",
+    "rendah hati",
+    "malas",
+    "ceroboh"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"gigih\" berantonim dengan \"malas\"."
+  },
+  {
+   "id": "idn-0102",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"gigih\" bersinonim dengan kata \"tekun\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"gigih\" sepadan dengan \"tekun\"."
+  },
+  {
+   "id": "idn-0103",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"gigih\" berantonim dengan kata \"malas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"gigih\" adalah \"malas\"."
+  },
+  {
+   "id": "idn-0104",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"gigih\" bersinonim dengan kata \"berada\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"gigih\" adalah \"tekun\"."
+  },
+  {
+   "id": "idn-0105",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"gigih\" bersinonim dengan kata \"ikhlas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"gigih\" adalah \"tekun\"."
+  },
+  {
+   "id": "idn-0106",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"gigih\" bersinonim dengan kata \"konkret\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"gigih\" adalah \"tekun\"."
+  },
+  {
+   "id": "idn-0107",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"gigih\" berantonim dengan kata \"kasar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"gigih\" adalah \"malas\"."
+  },
+  {
+   "id": "idn-0108",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"gigih\" berantonim dengan kata \"gagap\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"gigih\" adalah \"malas\"."
+  },
+  {
+   "id": "idn-0109",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"gigih\" berantonim dengan kata \"mudah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"gigih\" adalah \"malas\"."
+  },
+  {
+   "id": "idn-0110",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"arogan\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sombong",
+    "utuh",
+    "minim",
+    "rendah hati"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"arogan\" bersinonim dengan \"sombong\"."
+  },
+  {
+   "id": "idn-0111",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"arogan\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sombong",
+    "kuat",
+    "palsu",
+    "rendah hati"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"arogan\" berantonim dengan \"rendah hati\"."
+  },
+  {
+   "id": "idn-0112",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"arogan\" bersinonim dengan kata \"sombong\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"arogan\" sepadan dengan \"sombong\"."
+  },
+  {
+   "id": "idn-0113",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"arogan\" berantonim dengan kata \"rendah hati\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"arogan\" adalah \"rendah hati\"."
+  },
+  {
+   "id": "idn-0114",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"arogan\" bersinonim dengan kata \"konkret\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"arogan\" adalah \"sombong\"."
+  },
+  {
+   "id": "idn-0115",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"arogan\" bersinonim dengan kata \"terampil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"arogan\" adalah \"sombong\"."
+  },
+  {
+   "id": "idn-0116",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"arogan\" bersinonim dengan kata \"santun\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"arogan\" adalah \"sombong\"."
+  },
+  {
+   "id": "idn-0117",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"arogan\" berantonim dengan kata \"mundur\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"arogan\" adalah \"rendah hati\"."
+  },
+  {
+   "id": "idn-0118",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"arogan\" berantonim dengan kata \"adil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"arogan\" adalah \"rendah hati\"."
+  },
+  {
+   "id": "idn-0119",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"arogan\" berantonim dengan kata \"lamban\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"arogan\" adalah \"rendah hati\"."
+  },
+  {
+   "id": "idn-0120",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"kikir\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lancar",
+    "ikhlas",
+    "pelit",
+    "dermawan"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"kikir\" bersinonim dengan \"pelit\"."
+  },
+  {
+   "id": "idn-0121",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kikir\" bersinonim dengan kata \"pelit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"kikir\" sepadan dengan \"pelit\"."
+  },
+  {
+   "id": "idn-0122",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kikir\" berantonim dengan kata \"dermawan\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"kikir\" adalah \"dermawan\"."
+  },
+  {
+   "id": "idn-0123",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kikir\" bersinonim dengan kata \"berkembang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"kikir\" adalah \"pelit\"."
+  },
+  {
+   "id": "idn-0124",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kikir\" bersinonim dengan kata \"penting\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"kikir\" adalah \"pelit\"."
+  },
+  {
+   "id": "idn-0125",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kikir\" bersinonim dengan kata \"teliti\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"kikir\" adalah \"pelit\"."
+  },
+  {
+   "id": "idn-0126",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kikir\" berantonim dengan kata \"malas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"kikir\" adalah \"dermawan\"."
+  },
+  {
+   "id": "idn-0127",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kikir\" berantonim dengan kata \"mudah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"kikir\" adalah \"dermawan\"."
+  },
+  {
+   "id": "idn-0128",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kikir\" berantonim dengan kata \"terburuk\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"kikir\" adalah \"dermawan\"."
+  },
+  {
+   "id": "idn-0129",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"cermat\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "teliti",
+    "terampil",
+    "konkret",
+    "ceroboh"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"cermat\" bersinonim dengan \"teliti\"."
+  },
+  {
+   "id": "idn-0130",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"cermat\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "pamrih",
+    "ceroboh",
+    "kurang",
+    "teliti"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"cermat\" berantonim dengan \"ceroboh\"."
+  },
+  {
+   "id": "idn-0131",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"cermat\" bersinonim dengan kata \"teliti\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"cermat\" sepadan dengan \"teliti\"."
+  },
+  {
+   "id": "idn-0132",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"cermat\" berantonim dengan kata \"ceroboh\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"cermat\" adalah \"ceroboh\"."
+  },
+  {
+   "id": "idn-0133",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"cermat\" bersinonim dengan kata \"benderang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"cermat\" adalah \"teliti\"."
+  },
+  {
+   "id": "idn-0134",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"cermat\" bersinonim dengan kata \"gagah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"cermat\" adalah \"teliti\"."
+  },
+  {
+   "id": "idn-0135",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"cermat\" bersinonim dengan kata \"berada\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"cermat\" adalah \"teliti\"."
+  },
+  {
+   "id": "idn-0136",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"cermat\" berantonim dengan kata \"lirih\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"cermat\" adalah \"ceroboh\"."
+  },
+  {
+   "id": "idn-0137",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"cermat\" berantonim dengan kata \"rendah hati\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"cermat\" adalah \"ceroboh\"."
+  },
+  {
+   "id": "idn-0138",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"cermat\" berantonim dengan kata \"kacau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"cermat\" adalah \"ceroboh\"."
+  },
+  {
+   "id": "idn-0139",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"damai\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lantang",
+    "jangkung",
+    "kacau",
+    "tenteram"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"damai\" bersinonim dengan \"tenteram\"."
+  },
+  {
+   "id": "idn-0140",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"damai\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "kacau",
+    "tenteram",
+    "sabar",
+    "lirih"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"damai\" berantonim dengan \"kacau\"."
+  },
+  {
+   "id": "idn-0141",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"damai\" bersinonim dengan kata \"tenteram\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"damai\" sepadan dengan \"tenteram\"."
+  },
+  {
+   "id": "idn-0142",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"damai\" berantonim dengan kata \"kacau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"damai\" adalah \"kacau\"."
+  },
+  {
+   "id": "idn-0143",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"damai\" bersinonim dengan kata \"lancar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"damai\" adalah \"tenteram\"."
+  },
+  {
+   "id": "idn-0144",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"damai\" bersinonim dengan kata \"purba\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"damai\" adalah \"tenteram\"."
+  },
+  {
+   "id": "idn-0145",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"damai\" bersinonim dengan kata \"mula\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"damai\" adalah \"tenteram\"."
+  },
+  {
+   "id": "idn-0146",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"damai\" berantonim dengan kata \"dermawan\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"damai\" adalah \"kacau\"."
+  },
+  {
+   "id": "idn-0147",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"damai\" berantonim dengan kata \"sabar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"damai\" adalah \"kacau\"."
+  },
+  {
+   "id": "idn-0148",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"damai\" berantonim dengan kata \"mudah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"damai\" adalah \"kacau\"."
+  },
+  {
+   "id": "idn-0149",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"fasih\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lancar",
+    "penting",
+    "elok",
+    "gagap"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"fasih\" bersinonim dengan \"lancar\"."
+  },
+  {
+   "id": "idn-0150",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"fasih\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "malas",
+    "lancar",
+    "gagap",
+    "mudah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"fasih\" berantonim dengan \"gagap\"."
+  },
+  {
+   "id": "idn-0151",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"fasih\" bersinonim dengan kata \"lancar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"fasih\" sepadan dengan \"lancar\"."
+  },
+  {
+   "id": "idn-0152",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"fasih\" berantonim dengan kata \"gagap\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"fasih\" adalah \"gagap\"."
+  },
+  {
+   "id": "idn-0153",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"fasih\" bersinonim dengan kata \"kekal\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"fasih\" adalah \"lancar\"."
+  },
+  {
+   "id": "idn-0154",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"fasih\" bersinonim dengan kata \"pelit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"fasih\" adalah \"lancar\"."
+  },
+  {
+   "id": "idn-0155",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"fasih\" bersinonim dengan kata \"berada\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"fasih\" adalah \"lancar\"."
+  },
+  {
+   "id": "idn-0156",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"fasih\" berantonim dengan kata \"sederhana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"fasih\" adalah \"gagap\"."
+  },
+  {
+   "id": "idn-0157",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"fasih\" berantonim dengan kata \"canggung\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"fasih\" adalah \"gagap\"."
+  },
+  {
+   "id": "idn-0158",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"fasih\" berantonim dengan kata \"ganjil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"fasih\" adalah \"gagap\"."
+  },
+  {
+   "id": "idn-0159",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"indah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "elok",
+    "jangkung",
+    "buruk",
+    "gagah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"indah\" bersinonim dengan \"elok\"."
+  },
+  {
+   "id": "idn-0160",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"indah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "ceroboh",
+    "elok",
+    "buruk",
+    "remeh"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"indah\" berantonim dengan \"buruk\"."
+  },
+  {
+   "id": "idn-0161",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"indah\" bersinonim dengan kata \"elok\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"indah\" sepadan dengan \"elok\"."
+  },
+  {
+   "id": "idn-0162",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"indah\" berantonim dengan kata \"buruk\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"indah\" adalah \"buruk\"."
+  },
+  {
+   "id": "idn-0163",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"indah\" bersinonim dengan kata \"tenteram\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"indah\" adalah \"elok\"."
+  },
+  {
+   "id": "idn-0164",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"indah\" bersinonim dengan kata \"rumit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"indah\" adalah \"elok\"."
+  },
+  {
+   "id": "idn-0165",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"indah\" bersinonim dengan kata \"gagah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"indah\" adalah \"elok\"."
+  },
+  {
+   "id": "idn-0166",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"indah\" berantonim dengan kata \"pendek\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"indah\" adalah \"buruk\"."
+  },
+  {
+   "id": "idn-0167",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"indah\" berantonim dengan kata \"mahal\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"indah\" adalah \"buruk\"."
+  },
+  {
+   "id": "idn-0168",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"indah\" berantonim dengan kata \"kurang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"indah\" adalah \"buruk\"."
+  },
+  {
+   "id": "idn-0169",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"jujur\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "curang",
+    "berang",
+    "tenteram",
+    "lurus hati"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"jujur\" bersinonim dengan \"lurus hati\"."
+  },
+  {
+   "id": "idn-0170",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"jujur\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lurus hati",
+    "dungu",
+    "curang",
+    "malas"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"jujur\" berantonim dengan \"curang\"."
+  },
+  {
+   "id": "idn-0171",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jujur\" bersinonim dengan kata \"lurus hati\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"jujur\" sepadan dengan \"lurus hati\"."
+  },
+  {
+   "id": "idn-0172",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jujur\" berantonim dengan kata \"curang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"jujur\" adalah \"curang\"."
+  },
+  {
+   "id": "idn-0173",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jujur\" bersinonim dengan kata \"utuh\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"jujur\" adalah \"lurus hati\"."
+  },
+  {
+   "id": "idn-0174",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jujur\" bersinonim dengan kata \"tekun\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"jujur\" adalah \"lurus hati\"."
+  },
+  {
+   "id": "idn-0175",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jujur\" bersinonim dengan kata \"kekal\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"jujur\" adalah \"lurus hati\"."
+  },
+  {
+   "id": "idn-0176",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jujur\" berantonim dengan kata \"pamrih\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"jujur\" adalah \"curang\"."
+  },
+  {
+   "id": "idn-0177",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jujur\" berantonim dengan kata \"mudah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"jujur\" adalah \"curang\"."
+  },
+  {
+   "id": "idn-0178",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jujur\" berantonim dengan kata \"fana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"jujur\" adalah \"curang\"."
+  },
+  {
+   "id": "idn-0179",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"kaya\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "mewah",
+    "berada",
+    "miskin",
+    "yakin"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"kaya\" bersinonim dengan \"berada\"."
+  },
+  {
+   "id": "idn-0180",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"kaya\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sempit",
+    "miskin",
+    "berada",
+    "penakut"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"kaya\" berantonim dengan \"miskin\"."
+  },
+  {
+   "id": "idn-0181",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kaya\" bersinonim dengan kata \"berada\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"kaya\" sepadan dengan \"berada\"."
+  },
+  {
+   "id": "idn-0182",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kaya\" berantonim dengan kata \"miskin\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"kaya\" adalah \"miskin\"."
+  },
+  {
+   "id": "idn-0183",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kaya\" bersinonim dengan kata \"lancar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"kaya\" adalah \"berada\"."
+  },
+  {
+   "id": "idn-0184",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kaya\" bersinonim dengan kata \"benderang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"kaya\" adalah \"berada\"."
+  },
+  {
+   "id": "idn-0185",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kaya\" bersinonim dengan kata \"cerdas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"kaya\" adalah \"berada\"."
+  },
+  {
+   "id": "idn-0186",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kaya\" berantonim dengan kata \"pendek\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"kaya\" adalah \"miskin\"."
+  },
+  {
+   "id": "idn-0187",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kaya\" berantonim dengan kata \"fana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"kaya\" adalah \"miskin\"."
+  },
+  {
+   "id": "idn-0188",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kaya\" berantonim dengan kata \"kasar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"kaya\" adalah \"miskin\"."
+  },
+  {
+   "id": "idn-0189",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"lemah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "kuat",
+    "benderang",
+    "lunglai",
+    "tenteram"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"lemah\" bersinonim dengan \"lunglai\"."
+  },
+  {
+   "id": "idn-0190",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"lemah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lunglai",
+    "pinggir",
+    "kuat",
+    "dermawan"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"lemah\" berantonim dengan \"kuat\"."
+  },
+  {
+   "id": "idn-0191",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lemah\" bersinonim dengan kata \"lunglai\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"lemah\" sepadan dengan \"lunglai\"."
+  },
+  {
+   "id": "idn-0192",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lemah\" berantonim dengan kata \"kuat\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"lemah\" adalah \"kuat\"."
+  },
+  {
+   "id": "idn-0193",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lemah\" bersinonim dengan kata \"gesit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"lemah\" adalah \"lunglai\"."
+  },
+  {
+   "id": "idn-0194",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lemah\" bersinonim dengan kata \"lapang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"lemah\" adalah \"lunglai\"."
+  },
+  {
+   "id": "idn-0195",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lemah\" bersinonim dengan kata \"konkret\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"lemah\" adalah \"lunglai\"."
+  },
+  {
+   "id": "idn-0196",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lemah\" berantonim dengan kata \"semu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"lemah\" adalah \"kuat\"."
+  },
+  {
+   "id": "idn-0197",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lemah\" berantonim dengan kata \"palsu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"lemah\" adalah \"kuat\"."
+  },
+  {
+   "id": "idn-0198",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lemah\" berantonim dengan kata \"fana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"lemah\" adalah \"kuat\"."
+  },
+  {
+   "id": "idn-0199",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"megah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sederhana",
+    "yakin",
+    "mewah",
+    "benderang"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"megah\" bersinonim dengan \"mewah\"."
+  },
+  {
+   "id": "idn-0200",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"megah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "semu",
+    "kasar",
+    "mewah",
+    "sederhana"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"megah\" berantonim dengan \"sederhana\"."
+  },
+  {
+   "id": "idn-0201",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"megah\" bersinonim dengan kata \"mewah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"megah\" sepadan dengan \"mewah\"."
+  },
+  {
+   "id": "idn-0202",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"megah\" berantonim dengan kata \"sederhana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"megah\" adalah \"sederhana\"."
+  },
+  {
+   "id": "idn-0203",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"megah\" bersinonim dengan kata \"terjangkau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"megah\" adalah \"mewah\"."
+  },
+  {
+   "id": "idn-0204",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"megah\" bersinonim dengan kata \"cerdas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"megah\" adalah \"mewah\"."
+  },
+  {
+   "id": "idn-0205",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"megah\" bersinonim dengan kata \"jangkung\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"megah\" adalah \"mewah\"."
+  },
+  {
+   "id": "idn-0206",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"megah\" berantonim dengan kata \"malas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"megah\" adalah \"sederhana\"."
+  },
+  {
+   "id": "idn-0207",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"megah\" berantonim dengan kata \"mudah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"megah\" adalah \"sederhana\"."
+  },
+  {
+   "id": "idn-0208",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"megah\" berantonim dengan kata \"sabar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"megah\" adalah \"sederhana\"."
+  },
+  {
+   "id": "idn-0209",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"nyaring\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "rumit",
+    "lantang",
+    "lirih",
+    "sombong"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"nyaring\" bersinonim dengan \"lantang\"."
+  },
+  {
+   "id": "idn-0210",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"nyaring\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lantang",
+    "mudah",
+    "lirih",
+    "mahal"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"nyaring\" berantonim dengan \"lirih\"."
+  },
+  {
+   "id": "idn-0211",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyaring\" bersinonim dengan kata \"lantang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"nyaring\" sepadan dengan \"lantang\"."
+  },
+  {
+   "id": "idn-0212",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyaring\" berantonim dengan kata \"lirih\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"nyaring\" adalah \"lirih\"."
+  },
+  {
+   "id": "idn-0213",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyaring\" bersinonim dengan kata \"teliti\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"nyaring\" adalah \"lantang\"."
+  },
+  {
+   "id": "idn-0214",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyaring\" bersinonim dengan kata \"tengah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"nyaring\" adalah \"lantang\"."
+  },
+  {
+   "id": "idn-0215",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyaring\" bersinonim dengan kata \"lurus hati\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"nyaring\" adalah \"lantang\"."
+  },
+  {
+   "id": "idn-0216",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyaring\" berantonim dengan kata \"banyak\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"nyaring\" adalah \"lirih\"."
+  },
+  {
+   "id": "idn-0217",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyaring\" berantonim dengan kata \"penakut\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"nyaring\" adalah \"lirih\"."
+  },
+  {
+   "id": "idn-0218",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyaring\" berantonim dengan kata \"pendek\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"nyaring\" adalah \"lirih\"."
+  },
+  {
+   "id": "idn-0219",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"optimis\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "pilu",
+    "pesimis",
+    "yakin",
+    "pelit"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"optimis\" bersinonim dengan \"yakin\"."
+  },
+  {
+   "id": "idn-0220",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"optimis\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "yakin",
+    "pesimis",
+    "mahal",
+    "gelap"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"optimis\" berantonim dengan \"pesimis\"."
+  },
+  {
+   "id": "idn-0221",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"optimis\" bersinonim dengan kata \"yakin\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"optimis\" sepadan dengan \"yakin\"."
+  },
+  {
+   "id": "idn-0222",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"optimis\" berantonim dengan kata \"pesimis\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"optimis\" adalah \"pesimis\"."
+  },
+  {
+   "id": "idn-0223",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"optimis\" bersinonim dengan kata \"lurus hati\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"optimis\" adalah \"yakin\"."
+  },
+  {
+   "id": "idn-0224",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"optimis\" bersinonim dengan kata \"berang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"optimis\" adalah \"yakin\"."
+  },
+  {
+   "id": "idn-0225",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"optimis\" bersinonim dengan kata \"terampil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"optimis\" adalah \"yakin\"."
+  },
+  {
+   "id": "idn-0226",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"optimis\" berantonim dengan kata \"fana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"optimis\" adalah \"pesimis\"."
+  },
+  {
+   "id": "idn-0227",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"optimis\" berantonim dengan kata \"malas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"optimis\" adalah \"pesimis\"."
+  },
+  {
+   "id": "idn-0228",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"optimis\" berantonim dengan kata \"ceroboh\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"optimis\" adalah \"pesimis\"."
+  },
+  {
+   "id": "idn-0229",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"pandai\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "bugar",
+    "cerdas",
+    "dungu",
+    "lapang"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"pandai\" bersinonim dengan \"cerdas\"."
+  },
+  {
+   "id": "idn-0230",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"pandai\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "akhir",
+    "palsu",
+    "dungu",
+    "cerdas"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"pandai\" berantonim dengan \"dungu\"."
+  },
+  {
+   "id": "idn-0231",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pandai\" bersinonim dengan kata \"cerdas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"pandai\" sepadan dengan \"cerdas\"."
+  },
+  {
+   "id": "idn-0232",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pandai\" berantonim dengan kata \"dungu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"pandai\" adalah \"dungu\"."
+  },
+  {
+   "id": "idn-0233",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pandai\" bersinonim dengan kata \"pelit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"pandai\" adalah \"cerdas\"."
+  },
+  {
+   "id": "idn-0234",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pandai\" bersinonim dengan kata \"terjangkau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"pandai\" adalah \"cerdas\"."
+  },
+  {
+   "id": "idn-0235",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pandai\" bersinonim dengan kata \"minim\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"pandai\" adalah \"cerdas\"."
+  },
+  {
+   "id": "idn-0236",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pandai\" berantonim dengan kata \"pesimis\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"pandai\" adalah \"dungu\"."
+  },
+  {
+   "id": "idn-0237",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pandai\" berantonim dengan kata \"kurang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"pandai\" adalah \"dungu\"."
+  },
+  {
+   "id": "idn-0238",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pandai\" berantonim dengan kata \"pamrih\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"pandai\" adalah \"dungu\"."
+  },
+  {
+   "id": "idn-0239",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"ramah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "santun",
+    "kasar",
+    "gesit",
+    "lazim"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"ramah\" bersinonim dengan \"santun\"."
+  },
+  {
+   "id": "idn-0240",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"ramah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "akhir",
+    "kasar",
+    "adil",
+    "santun"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"ramah\" berantonim dengan \"kasar\"."
+  },
+  {
+   "id": "idn-0241",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ramah\" bersinonim dengan kata \"santun\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"ramah\" sepadan dengan \"santun\"."
+  },
+  {
+   "id": "idn-0242",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ramah\" berantonim dengan kata \"kasar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"ramah\" adalah \"kasar\"."
+  },
+  {
+   "id": "idn-0243",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ramah\" bersinonim dengan kata \"lancar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"ramah\" adalah \"santun\"."
+  },
+  {
+   "id": "idn-0244",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ramah\" bersinonim dengan kata \"pilu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"ramah\" adalah \"santun\"."
+  },
+  {
+   "id": "idn-0245",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ramah\" bersinonim dengan kata \"jangkung\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"ramah\" adalah \"santun\"."
+  },
+  {
+   "id": "idn-0246",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ramah\" berantonim dengan kata \"miskin\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"ramah\" adalah \"kasar\"."
+  },
+  {
+   "id": "idn-0247",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ramah\" berantonim dengan kata \"canggung\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"ramah\" adalah \"kasar\"."
+  },
+  {
+   "id": "idn-0248",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ramah\" berantonim dengan kata \"mundur\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"ramah\" adalah \"kasar\"."
+  },
+  {
+   "id": "idn-0249",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"sedih\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "pilu",
+    "terbaik",
+    "konkret",
+    "gembira"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"sedih\" bersinonim dengan \"pilu\"."
+  },
+  {
+   "id": "idn-0250",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"sedih\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "pilu",
+    "sempit",
+    "gembira",
+    "gagap"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"sedih\" berantonim dengan \"gembira\"."
+  },
+  {
+   "id": "idn-0251",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedih\" bersinonim dengan kata \"pilu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"sedih\" sepadan dengan \"pilu\"."
+  },
+  {
+   "id": "idn-0252",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedih\" berantonim dengan kata \"gembira\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"sedih\" adalah \"gembira\"."
+  },
+  {
+   "id": "idn-0253",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedih\" bersinonim dengan kata \"benderang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sedih\" adalah \"pilu\"."
+  },
+  {
+   "id": "idn-0254",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedih\" bersinonim dengan kata \"suci\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sedih\" adalah \"pilu\"."
+  },
+  {
+   "id": "idn-0255",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedih\" bersinonim dengan kata \"santun\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sedih\" adalah \"pilu\"."
+  },
+  {
+   "id": "idn-0256",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedih\" berantonim dengan kata \"miskin\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sedih\" adalah \"gembira\"."
+  },
+  {
+   "id": "idn-0257",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedih\" berantonim dengan kata \"rendah hati\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sedih\" adalah \"gembira\"."
+  },
+  {
+   "id": "idn-0258",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedih\" berantonim dengan kata \"mudah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sedih\" adalah \"gembira\"."
+  },
+  {
+   "id": "idn-0259",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"tangkas\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "gesit",
+    "tekun",
+    "lamban",
+    "cerdas"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"tangkas\" bersinonim dengan \"gesit\"."
+  },
+  {
+   "id": "idn-0260",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"tangkas\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lamban",
+    "gesit",
+    "gagap",
+    "sabar"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"tangkas\" berantonim dengan \"lamban\"."
+  },
+  {
+   "id": "idn-0261",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tangkas\" bersinonim dengan kata \"gesit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"tangkas\" sepadan dengan \"gesit\"."
+  },
+  {
+   "id": "idn-0262",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tangkas\" berantonim dengan kata \"lamban\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"tangkas\" adalah \"lamban\"."
+  },
+  {
+   "id": "idn-0263",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tangkas\" bersinonim dengan kata \"lancar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"tangkas\" adalah \"gesit\"."
+  },
+  {
+   "id": "idn-0264",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tangkas\" bersinonim dengan kata \"berada\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"tangkas\" adalah \"gesit\"."
+  },
+  {
+   "id": "idn-0265",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tangkas\" bersinonim dengan kata \"lantang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"tangkas\" adalah \"gesit\"."
+  },
+  {
+   "id": "idn-0266",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tangkas\" berantonim dengan kata \"miskin\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"tangkas\" adalah \"lamban\"."
+  },
+  {
+   "id": "idn-0267",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tangkas\" berantonim dengan kata \"sakit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"tangkas\" adalah \"lamban\"."
+  },
+  {
+   "id": "idn-0268",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tangkas\" berantonim dengan kata \"curang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"tangkas\" adalah \"lamban\"."
+  },
+  {
+   "id": "idn-0269",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"unggul\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "mula",
+    "terbaik",
+    "elok",
+    "terburuk"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"unggul\" bersinonim dengan \"terbaik\"."
+  },
+  {
+   "id": "idn-0270",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"unggul\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "gelap",
+    "mahal",
+    "terburuk",
+    "terbaik"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"unggul\" berantonim dengan \"terburuk\"."
+  },
+  {
+   "id": "idn-0271",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"unggul\" bersinonim dengan kata \"terbaik\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"unggul\" sepadan dengan \"terbaik\"."
+  },
+  {
+   "id": "idn-0272",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"unggul\" berantonim dengan kata \"terburuk\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"unggul\" adalah \"terburuk\"."
+  },
+  {
+   "id": "idn-0273",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"unggul\" bersinonim dengan kata \"yakin\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"unggul\" adalah \"terbaik\"."
+  },
+  {
+   "id": "idn-0274",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"unggul\" bersinonim dengan kata \"berada\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"unggul\" adalah \"terbaik\"."
+  },
+  {
+   "id": "idn-0275",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"unggul\" bersinonim dengan kata \"berang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"unggul\" adalah \"terbaik\"."
+  },
+  {
+   "id": "idn-0276",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"unggul\" berantonim dengan kata \"palsu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"unggul\" adalah \"terburuk\"."
+  },
+  {
+   "id": "idn-0277",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"unggul\" berantonim dengan kata \"mudah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"unggul\" adalah \"terburuk\"."
+  },
+  {
+   "id": "idn-0278",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"unggul\" berantonim dengan kata \"kacau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"unggul\" adalah \"terburuk\"."
+  },
+  {
+   "id": "idn-0279",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"vital\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "penting",
+    "minim",
+    "lurus hati",
+    "remeh"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"vital\" bersinonim dengan \"penting\"."
+  },
+  {
+   "id": "idn-0280",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"vital\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "penting",
+    "remeh",
+    "gagap",
+    "pendek"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"vital\" berantonim dengan \"remeh\"."
+  },
+  {
+   "id": "idn-0281",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"vital\" bersinonim dengan kata \"penting\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"vital\" sepadan dengan \"penting\"."
+  },
+  {
+   "id": "idn-0282",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"vital\" berantonim dengan kata \"remeh\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"vital\" adalah \"remeh\"."
+  },
+  {
+   "id": "idn-0283",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"vital\" bersinonim dengan kata \"mewah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"vital\" adalah \"penting\"."
+  },
+  {
+   "id": "idn-0284",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"vital\" bersinonim dengan kata \"rumit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"vital\" adalah \"penting\"."
+  },
+  {
+   "id": "idn-0285",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"vital\" bersinonim dengan kata \"gesit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"vital\" adalah \"penting\"."
+  },
+  {
+   "id": "idn-0286",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"vital\" berantonim dengan kata \"rendah hati\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"vital\" adalah \"remeh\"."
+  },
+  {
+   "id": "idn-0287",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"vital\" berantonim dengan kata \"dermawan\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"vital\" adalah \"remeh\"."
+  },
+  {
+   "id": "idn-0288",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"vital\" berantonim dengan kata \"sederhana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"vital\" adalah \"remeh\"."
+  },
+  {
+   "id": "idn-0289",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"wajar\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "ganjil",
+    "berada",
+    "lazim",
+    "jangkung"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"wajar\" bersinonim dengan \"lazim\"."
+  },
+  {
+   "id": "idn-0290",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"wajar\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lazim",
+    "banyak",
+    "pesimis",
+    "ganjil"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"wajar\" berantonim dengan \"ganjil\"."
+  },
+  {
+   "id": "idn-0291",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"wajar\" bersinonim dengan kata \"lazim\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"wajar\" sepadan dengan \"lazim\"."
+  },
+  {
+   "id": "idn-0292",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"wajar\" berantonim dengan kata \"ganjil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"wajar\" adalah \"ganjil\"."
+  },
+  {
+   "id": "idn-0293",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"wajar\" bersinonim dengan kata \"penting\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"wajar\" adalah \"lazim\"."
+  },
+  {
+   "id": "idn-0294",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"wajar\" bersinonim dengan kata \"gagah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"wajar\" adalah \"lazim\"."
+  },
+  {
+   "id": "idn-0295",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"wajar\" bersinonim dengan kata \"rumit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"wajar\" adalah \"lazim\"."
+  },
+  {
+   "id": "idn-0296",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"wajar\" berantonim dengan kata \"dermawan\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"wajar\" adalah \"ganjil\"."
+  },
+  {
+   "id": "idn-0297",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"wajar\" berantonim dengan kata \"adil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"wajar\" adalah \"ganjil\"."
+  },
+  {
+   "id": "idn-0298",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"wajar\" berantonim dengan kata \"malas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"wajar\" adalah \"ganjil\"."
+  },
+  {
+   "id": "idn-0299",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"zalim\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "tenteram",
+    "penting",
+    "kejam",
+    "adil"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"zalim\" bersinonim dengan \"kejam\"."
+  },
+  {
+   "id": "idn-0300",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"zalim\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "adil",
+    "modern",
+    "kejam",
+    "terburuk"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"zalim\" berantonim dengan \"adil\"."
+  },
+  {
+   "id": "idn-0301",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"zalim\" bersinonim dengan kata \"kejam\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"zalim\" sepadan dengan \"kejam\"."
+  },
+  {
+   "id": "idn-0302",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"zalim\" berantonim dengan kata \"adil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"zalim\" adalah \"adil\"."
+  },
+  {
+   "id": "idn-0303",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"zalim\" bersinonim dengan kata \"terjangkau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"zalim\" adalah \"kejam\"."
+  },
+  {
+   "id": "idn-0304",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"zalim\" bersinonim dengan kata \"minim\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"zalim\" adalah \"kejam\"."
+  },
+  {
+   "id": "idn-0305",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"zalim\" bersinonim dengan kata \"tengah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"zalim\" adalah \"kejam\"."
+  },
+  {
+   "id": "idn-0306",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"zalim\" berantonim dengan kata \"banyak\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"zalim\" adalah \"adil\"."
+  },
+  {
+   "id": "idn-0307",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"zalim\" berantonim dengan kata \"ganjil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"zalim\" adalah \"adil\"."
+  },
+  {
+   "id": "idn-0308",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"zalim\" berantonim dengan kata \"sakit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"zalim\" adalah \"adil\"."
+  },
+  {
+   "id": "idn-0309",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"abadi\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "terbaik",
+    "konkret",
+    "fana",
+    "kekal"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"abadi\" bersinonim dengan \"kekal\"."
+  },
+  {
+   "id": "idn-0310",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"abadi\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "penakut",
+    "rendah hati",
+    "fana",
+    "kekal"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"abadi\" berantonim dengan \"fana\"."
+  },
+  {
+   "id": "idn-0311",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"abadi\" bersinonim dengan kata \"kekal\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"abadi\" sepadan dengan \"kekal\"."
+  },
+  {
+   "id": "idn-0312",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"abadi\" berantonim dengan kata \"fana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"abadi\" adalah \"fana\"."
+  },
+  {
+   "id": "idn-0313",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"abadi\" bersinonim dengan kata \"lunglai\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"abadi\" adalah \"kekal\"."
+  },
+  {
+   "id": "idn-0314",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"abadi\" bersinonim dengan kata \"rumit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"abadi\" adalah \"kekal\"."
+  },
+  {
+   "id": "idn-0315",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"abadi\" bersinonim dengan kata \"terjangkau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"abadi\" adalah \"kekal\"."
+  },
+  {
+   "id": "idn-0316",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"abadi\" berantonim dengan kata \"gelap\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"abadi\" adalah \"fana\"."
+  },
+  {
+   "id": "idn-0317",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"abadi\" berantonim dengan kata \"rendah hati\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"abadi\" adalah \"fana\"."
+  },
+  {
+   "id": "idn-0318",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"abadi\" berantonim dengan kata \"mahal\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"abadi\" adalah \"fana\"."
+  },
+  {
+   "id": "idn-0319",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"marah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "mewah",
+    "sabar",
+    "berang",
+    "kekal"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"marah\" bersinonim dengan \"berang\"."
+  },
+  {
+   "id": "idn-0320",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"marah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "ceroboh",
+    "sabar",
+    "kuat",
+    "berang"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"marah\" berantonim dengan \"sabar\"."
+  },
+  {
+   "id": "idn-0321",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"marah\" bersinonim dengan kata \"berang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"marah\" sepadan dengan \"berang\"."
+  },
+  {
+   "id": "idn-0322",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"marah\" berantonim dengan kata \"sabar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"marah\" adalah \"sabar\"."
+  },
+  {
+   "id": "idn-0323",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"marah\" bersinonim dengan kata \"ikhlas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"marah\" adalah \"berang\"."
+  },
+  {
+   "id": "idn-0324",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"marah\" bersinonim dengan kata \"gagah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"marah\" adalah \"berang\"."
+  },
+  {
+   "id": "idn-0325",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"marah\" bersinonim dengan kata \"teliti\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"marah\" adalah \"berang\"."
+  },
+  {
+   "id": "idn-0326",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"marah\" berantonim dengan kata \"terburuk\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"marah\" adalah \"sabar\"."
+  },
+  {
+   "id": "idn-0327",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"marah\" berantonim dengan kata \"lamban\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"marah\" adalah \"sabar\"."
+  },
+  {
+   "id": "idn-0328",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"marah\" berantonim dengan kata \"kotor\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"marah\" adalah \"sabar\"."
+  },
+  {
+   "id": "idn-0329",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"berani\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "penakut",
+    "benderang",
+    "gagah",
+    "rumit"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"berani\" bersinonim dengan \"gagah\"."
+  },
+  {
+   "id": "idn-0330",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"berani\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "penakut",
+    "adil",
+    "gagap",
+    "gagah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"berani\" berantonim dengan \"penakut\"."
+  },
+  {
+   "id": "idn-0331",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"berani\" bersinonim dengan kata \"gagah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"berani\" sepadan dengan \"gagah\"."
+  },
+  {
+   "id": "idn-0332",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"berani\" berantonim dengan kata \"penakut\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"berani\" adalah \"penakut\"."
+  },
+  {
+   "id": "idn-0333",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"berani\" bersinonim dengan kata \"terjangkau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"berani\" adalah \"gagah\"."
+  },
+  {
+   "id": "idn-0334",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"berani\" bersinonim dengan kata \"ikhlas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"berani\" adalah \"gagah\"."
+  },
+  {
+   "id": "idn-0335",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"berani\" bersinonim dengan kata \"jangkung\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"berani\" adalah \"gagah\"."
+  },
+  {
+   "id": "idn-0336",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"berani\" berantonim dengan kata \"dermawan\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"berani\" adalah \"penakut\"."
+  },
+  {
+   "id": "idn-0337",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"berani\" berantonim dengan kata \"curang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"berani\" adalah \"penakut\"."
+  },
+  {
+   "id": "idn-0338",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"berani\" berantonim dengan kata \"ceroboh\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"berani\" adalah \"penakut\"."
+  },
+  {
+   "id": "idn-0339",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"bersih\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "suci",
+    "lurus hati",
+    "kotor",
+    "ikhlas"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"bersih\" bersinonim dengan \"suci\"."
+  },
+  {
+   "id": "idn-0340",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"bersih\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "kotor",
+    "akhir",
+    "suci",
+    "mundur"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"bersih\" berantonim dengan \"kotor\"."
+  },
+  {
+   "id": "idn-0341",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bersih\" bersinonim dengan kata \"suci\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"bersih\" sepadan dengan \"suci\"."
+  },
+  {
+   "id": "idn-0342",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bersih\" berantonim dengan kata \"kotor\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"bersih\" adalah \"kotor\"."
+  },
+  {
+   "id": "idn-0343",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bersih\" bersinonim dengan kata \"benderang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"bersih\" adalah \"suci\"."
+  },
+  {
+   "id": "idn-0344",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bersih\" bersinonim dengan kata \"konkret\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"bersih\" adalah \"suci\"."
+  },
+  {
+   "id": "idn-0345",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bersih\" bersinonim dengan kata \"berkembang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"bersih\" adalah \"suci\"."
+  },
+  {
+   "id": "idn-0346",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bersih\" berantonim dengan kata \"ceroboh\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"bersih\" adalah \"kotor\"."
+  },
+  {
+   "id": "idn-0347",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bersih\" berantonim dengan kata \"curang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"bersih\" adalah \"kotor\"."
+  },
+  {
+   "id": "idn-0348",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bersih\" berantonim dengan kata \"mahal\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"bersih\" adalah \"kotor\"."
+  },
+  {
+   "id": "idn-0349",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"luas\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sempit",
+    "lurus hati",
+    "lapang",
+    "santun"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"luas\" bersinonim dengan \"lapang\"."
+  },
+  {
+   "id": "idn-0350",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"luas\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sempit",
+    "lapang",
+    "terburuk",
+    "pendek"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"luas\" berantonim dengan \"sempit\"."
+  },
+  {
+   "id": "idn-0351",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"luas\" bersinonim dengan kata \"lapang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"luas\" sepadan dengan \"lapang\"."
+  },
+  {
+   "id": "idn-0352",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"luas\" berantonim dengan kata \"sempit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"luas\" adalah \"sempit\"."
+  },
+  {
+   "id": "idn-0353",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"luas\" bersinonim dengan kata \"jangkung\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"luas\" adalah \"lapang\"."
+  },
+  {
+   "id": "idn-0354",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"luas\" bersinonim dengan kata \"ikhlas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"luas\" adalah \"lapang\"."
+  },
+  {
+   "id": "idn-0355",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"luas\" bersinonim dengan kata \"terbaik\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"luas\" adalah \"lapang\"."
+  },
+  {
+   "id": "idn-0356",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"luas\" berantonim dengan kata \"kacau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"luas\" adalah \"sempit\"."
+  },
+  {
+   "id": "idn-0357",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"luas\" berantonim dengan kata \"kurang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"luas\" adalah \"sempit\"."
+  },
+  {
+   "id": "idn-0358",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"luas\" berantonim dengan kata \"fana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"luas\" adalah \"sempit\"."
+  },
+  {
+   "id": "idn-0359",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"tinggi\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "gagah",
+    "pendek",
+    "lapang",
+    "jangkung"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"tinggi\" bersinonim dengan \"jangkung\"."
+  },
+  {
+   "id": "idn-0360",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"tinggi\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sakit",
+    "fana",
+    "pendek",
+    "jangkung"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"tinggi\" berantonim dengan \"pendek\"."
+  },
+  {
+   "id": "idn-0361",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tinggi\" bersinonim dengan kata \"jangkung\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"tinggi\" sepadan dengan \"jangkung\"."
+  },
+  {
+   "id": "idn-0362",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tinggi\" berantonim dengan kata \"pendek\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"tinggi\" adalah \"pendek\"."
+  },
+  {
+   "id": "idn-0363",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tinggi\" bersinonim dengan kata \"lapang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"tinggi\" adalah \"jangkung\"."
+  },
+  {
+   "id": "idn-0364",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tinggi\" bersinonim dengan kata \"minim\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"tinggi\" adalah \"jangkung\"."
+  },
+  {
+   "id": "idn-0365",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tinggi\" bersinonim dengan kata \"purba\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"tinggi\" adalah \"jangkung\"."
+  },
+  {
+   "id": "idn-0366",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tinggi\" berantonim dengan kata \"modern\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"tinggi\" adalah \"pendek\"."
+  },
+  {
+   "id": "idn-0367",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tinggi\" berantonim dengan kata \"kacau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"tinggi\" adalah \"pendek\"."
+  },
+  {
+   "id": "idn-0368",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tinggi\" berantonim dengan kata \"dungu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"tinggi\" adalah \"pendek\"."
+  },
+  {
+   "id": "idn-0369",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"sedikit\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "banyak",
+    "yakin",
+    "minim",
+    "berada"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"sedikit\" bersinonim dengan \"minim\"."
+  },
+  {
+   "id": "idn-0370",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"sedikit\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "semu",
+    "minim",
+    "banyak",
+    "remeh"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"sedikit\" berantonim dengan \"banyak\"."
+  },
+  {
+   "id": "idn-0371",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedikit\" bersinonim dengan kata \"minim\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"sedikit\" sepadan dengan \"minim\"."
+  },
+  {
+   "id": "idn-0372",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedikit\" berantonim dengan kata \"banyak\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"sedikit\" adalah \"banyak\"."
+  },
+  {
+   "id": "idn-0373",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedikit\" bersinonim dengan kata \"lantang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sedikit\" adalah \"minim\"."
+  },
+  {
+   "id": "idn-0374",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedikit\" bersinonim dengan kata \"bugar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sedikit\" adalah \"minim\"."
+  },
+  {
+   "id": "idn-0375",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedikit\" bersinonim dengan kata \"suci\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sedikit\" adalah \"minim\"."
+  },
+  {
+   "id": "idn-0376",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedikit\" berantonim dengan kata \"miskin\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sedikit\" adalah \"banyak\"."
+  },
+  {
+   "id": "idn-0377",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedikit\" berantonim dengan kata \"lirih\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sedikit\" adalah \"banyak\"."
+  },
+  {
+   "id": "idn-0378",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sedikit\" berantonim dengan kata \"lamban\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sedikit\" adalah \"banyak\"."
+  },
+  {
+   "id": "idn-0379",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"mahir\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "terampil",
+    "kekal",
+    "canggung",
+    "mula"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"mahir\" bersinonim dengan \"terampil\"."
+  },
+  {
+   "id": "idn-0380",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"mahir\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sakit",
+    "lamban",
+    "canggung",
+    "terampil"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"mahir\" berantonim dengan \"canggung\"."
+  },
+  {
+   "id": "idn-0381",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"mahir\" bersinonim dengan kata \"terampil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"mahir\" sepadan dengan \"terampil\"."
+  },
+  {
+   "id": "idn-0382",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"mahir\" berantonim dengan kata \"canggung\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"mahir\" adalah \"canggung\"."
+  },
+  {
+   "id": "idn-0383",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"mahir\" bersinonim dengan kata \"rumit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"mahir\" adalah \"terampil\"."
+  },
+  {
+   "id": "idn-0384",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"mahir\" bersinonim dengan kata \"purba\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"mahir\" adalah \"terampil\"."
+  },
+  {
+   "id": "idn-0385",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"mahir\" bersinonim dengan kata \"mula\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"mahir\" adalah \"terampil\"."
+  },
+  {
+   "id": "idn-0386",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"mahir\" berantonim dengan kata \"kacau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"mahir\" adalah \"canggung\"."
+  },
+  {
+   "id": "idn-0387",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"mahir\" berantonim dengan kata \"palsu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"mahir\" adalah \"canggung\"."
+  },
+  {
+   "id": "idn-0388",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"mahir\" berantonim dengan kata \"sempit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"mahir\" adalah \"canggung\"."
+  },
+  {
+   "id": "idn-0389",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"murah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "rumit",
+    "penting",
+    "terjangkau",
+    "mahal"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"murah\" bersinonim dengan \"terjangkau\"."
+  },
+  {
+   "id": "idn-0390",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"murah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "kotor",
+    "terjangkau",
+    "pinggir",
+    "mahal"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"murah\" berantonim dengan \"mahal\"."
+  },
+  {
+   "id": "idn-0391",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"murah\" bersinonim dengan kata \"terjangkau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"murah\" sepadan dengan \"terjangkau\"."
+  },
+  {
+   "id": "idn-0392",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"murah\" berantonim dengan kata \"mahal\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"murah\" adalah \"mahal\"."
+  },
+  {
+   "id": "idn-0393",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"murah\" bersinonim dengan kata \"suci\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"murah\" adalah \"terjangkau\"."
+  },
+  {
+   "id": "idn-0394",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"murah\" bersinonim dengan kata \"minim\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"murah\" adalah \"terjangkau\"."
+  },
+  {
+   "id": "idn-0395",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"murah\" bersinonim dengan kata \"jangkung\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"murah\" adalah \"terjangkau\"."
+  },
+  {
+   "id": "idn-0396",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"murah\" berantonim dengan kata \"dermawan\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"murah\" adalah \"mahal\"."
+  },
+  {
+   "id": "idn-0397",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"murah\" berantonim dengan kata \"akhir\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"murah\" adalah \"mahal\"."
+  },
+  {
+   "id": "idn-0398",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"murah\" berantonim dengan kata \"lamban\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"murah\" adalah \"mahal\"."
+  },
+  {
+   "id": "idn-0399",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"terang\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "benderang",
+    "mewah",
+    "gagah",
+    "gelap"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"terang\" bersinonim dengan \"benderang\"."
+  },
+  {
+   "id": "idn-0400",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"terang\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "gelap",
+    "pinggir",
+    "benderang",
+    "adil"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"terang\" berantonim dengan \"gelap\"."
+  },
+  {
+   "id": "idn-0401",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"terang\" bersinonim dengan kata \"benderang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"terang\" sepadan dengan \"benderang\"."
+  },
+  {
+   "id": "idn-0402",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"terang\" berantonim dengan kata \"gelap\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"terang\" adalah \"gelap\"."
+  },
+  {
+   "id": "idn-0403",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"terang\" bersinonim dengan kata \"penting\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"terang\" adalah \"benderang\"."
+  },
+  {
+   "id": "idn-0404",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"terang\" bersinonim dengan kata \"terjangkau\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"terang\" adalah \"benderang\"."
+  },
+  {
+   "id": "idn-0405",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"terang\" bersinonim dengan kata \"mewah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"terang\" adalah \"benderang\"."
+  },
+  {
+   "id": "idn-0406",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"terang\" berantonim dengan kata \"canggung\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"terang\" adalah \"gelap\"."
+  },
+  {
+   "id": "idn-0407",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"terang\" berantonim dengan kata \"kuat\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"terang\" adalah \"gelap\"."
+  },
+  {
+   "id": "idn-0408",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"terang\" berantonim dengan kata \"kasar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"terang\" adalah \"gelap\"."
+  },
+  {
+   "id": "idn-0409",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"kuno\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "tekun",
+    "modern",
+    "tenteram",
+    "purba"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"kuno\" bersinonim dengan \"purba\"."
+  },
+  {
+   "id": "idn-0410",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"kuno\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "modern",
+    "mahal",
+    "purba",
+    "dungu"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"kuno\" berantonim dengan \"modern\"."
+  },
+  {
+   "id": "idn-0411",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kuno\" bersinonim dengan kata \"purba\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"kuno\" sepadan dengan \"purba\"."
+  },
+  {
+   "id": "idn-0412",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kuno\" berantonim dengan kata \"modern\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"kuno\" adalah \"modern\"."
+  },
+  {
+   "id": "idn-0413",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kuno\" bersinonim dengan kata \"kejam\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"kuno\" adalah \"purba\"."
+  },
+  {
+   "id": "idn-0414",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kuno\" bersinonim dengan kata \"konkret\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"kuno\" adalah \"purba\"."
+  },
+  {
+   "id": "idn-0415",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kuno\" bersinonim dengan kata \"cerdas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"kuno\" adalah \"purba\"."
+  },
+  {
+   "id": "idn-0416",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kuno\" berantonim dengan kata \"remeh\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"kuno\" adalah \"modern\"."
+  },
+  {
+   "id": "idn-0417",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kuno\" berantonim dengan kata \"mundur\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"kuno\" adalah \"modern\"."
+  },
+  {
+   "id": "idn-0418",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kuno\" berantonim dengan kata \"kurang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"kuno\" adalah \"modern\"."
+  },
+  {
+   "id": "idn-0419",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"asli\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lapang",
+    "bugar",
+    "palsu",
+    "murni"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"asli\" bersinonim dengan \"murni\"."
+  },
+  {
+   "id": "idn-0420",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"asli\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "mundur",
+    "palsu",
+    "murni",
+    "kacau"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"asli\" berantonim dengan \"palsu\"."
+  },
+  {
+   "id": "idn-0421",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"asli\" bersinonim dengan kata \"murni\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"asli\" sepadan dengan \"murni\"."
+  },
+  {
+   "id": "idn-0422",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"asli\" berantonim dengan kata \"palsu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"asli\" adalah \"palsu\"."
+  },
+  {
+   "id": "idn-0423",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"asli\" bersinonim dengan kata \"suci\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"asli\" adalah \"murni\"."
+  },
+  {
+   "id": "idn-0424",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"asli\" bersinonim dengan kata \"gagah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"asli\" adalah \"murni\"."
+  },
+  {
+   "id": "idn-0425",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"asli\" bersinonim dengan kata \"tenteram\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"asli\" adalah \"murni\"."
+  },
+  {
+   "id": "idn-0426",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"asli\" berantonim dengan kata \"fana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"asli\" adalah \"palsu\"."
+  },
+  {
+   "id": "idn-0427",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"asli\" berantonim dengan kata \"pesimis\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"asli\" adalah \"palsu\"."
+  },
+  {
+   "id": "idn-0428",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"asli\" berantonim dengan kata \"banyak\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"asli\" adalah \"palsu\"."
+  },
+  {
+   "id": "idn-0429",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"nyata\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "semu",
+    "jangkung",
+    "lunglai",
+    "konkret"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"nyata\" bersinonim dengan \"konkret\"."
+  },
+  {
+   "id": "idn-0430",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"nyata\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "konkret",
+    "penakut",
+    "mahal",
+    "semu"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"nyata\" berantonim dengan \"semu\"."
+  },
+  {
+   "id": "idn-0431",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyata\" bersinonim dengan kata \"konkret\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"nyata\" sepadan dengan \"konkret\"."
+  },
+  {
+   "id": "idn-0432",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyata\" berantonim dengan kata \"semu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"nyata\" adalah \"semu\"."
+  },
+  {
+   "id": "idn-0433",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyata\" bersinonim dengan kata \"rumit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"nyata\" adalah \"konkret\"."
+  },
+  {
+   "id": "idn-0434",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyata\" bersinonim dengan kata \"benderang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"nyata\" adalah \"konkret\"."
+  },
+  {
+   "id": "idn-0435",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyata\" bersinonim dengan kata \"lazim\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"nyata\" adalah \"konkret\"."
+  },
+  {
+   "id": "idn-0436",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyata\" berantonim dengan kata \"lamban\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"nyata\" adalah \"semu\"."
+  },
+  {
+   "id": "idn-0437",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyata\" berantonim dengan kata \"terburuk\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"nyata\" adalah \"semu\"."
+  },
+  {
+   "id": "idn-0438",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nyata\" berantonim dengan kata \"akhir\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"nyata\" adalah \"semu\"."
+  },
+  {
+   "id": "idn-0439",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"sulit\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "terjangkau",
+    "lurus hati",
+    "rumit",
+    "mudah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"sulit\" bersinonim dengan \"rumit\"."
+  },
+  {
+   "id": "idn-0440",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"sulit\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "rendah hati",
+    "rumit",
+    "pendek",
+    "mudah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"sulit\" berantonim dengan \"mudah\"."
+  },
+  {
+   "id": "idn-0441",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sulit\" bersinonim dengan kata \"rumit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"sulit\" sepadan dengan \"rumit\"."
+  },
+  {
+   "id": "idn-0442",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sulit\" berantonim dengan kata \"mudah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"sulit\" adalah \"mudah\"."
+  },
+  {
+   "id": "idn-0443",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sulit\" bersinonim dengan kata \"tenteram\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sulit\" adalah \"rumit\"."
+  },
+  {
+   "id": "idn-0444",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sulit\" bersinonim dengan kata \"utuh\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sulit\" adalah \"rumit\"."
+  },
+  {
+   "id": "idn-0445",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sulit\" bersinonim dengan kata \"lazim\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sulit\" adalah \"rumit\"."
+  },
+  {
+   "id": "idn-0446",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sulit\" berantonim dengan kata \"lirih\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sulit\" adalah \"mudah\"."
+  },
+  {
+   "id": "idn-0447",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sulit\" berantonim dengan kata \"mahal\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sulit\" adalah \"mudah\"."
+  },
+  {
+   "id": "idn-0448",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sulit\" berantonim dengan kata \"fana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sulit\" adalah \"mudah\"."
+  },
+  {
+   "id": "idn-0449",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"sehat\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "pelit",
+    "yakin",
+    "sakit",
+    "bugar"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"sehat\" bersinonim dengan \"bugar\"."
+  },
+  {
+   "id": "idn-0450",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"sehat\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "modern",
+    "sakit",
+    "bugar",
+    "kotor"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"sehat\" berantonim dengan \"sakit\"."
+  },
+  {
+   "id": "idn-0451",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sehat\" bersinonim dengan kata \"bugar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"sehat\" sepadan dengan \"bugar\"."
+  },
+  {
+   "id": "idn-0452",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sehat\" berantonim dengan kata \"sakit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"sehat\" adalah \"sakit\"."
+  },
+  {
+   "id": "idn-0453",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sehat\" bersinonim dengan kata \"lunglai\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sehat\" adalah \"bugar\"."
+  },
+  {
+   "id": "idn-0454",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sehat\" bersinonim dengan kata \"murni\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sehat\" adalah \"bugar\"."
+  },
+  {
+   "id": "idn-0455",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sehat\" bersinonim dengan kata \"tengah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"sehat\" adalah \"bugar\"."
+  },
+  {
+   "id": "idn-0456",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sehat\" berantonim dengan kata \"pamrih\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sehat\" adalah \"sakit\"."
+  },
+  {
+   "id": "idn-0457",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sehat\" berantonim dengan kata \"gelap\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sehat\" adalah \"sakit\"."
+  },
+  {
+   "id": "idn-0458",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sehat\" berantonim dengan kata \"fana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"sehat\" adalah \"sakit\"."
+  },
+  {
+   "id": "idn-0459",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"awal\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "mula",
+    "pelit",
+    "akhir",
+    "lapang"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"awal\" bersinonim dengan \"mula\"."
+  },
+  {
+   "id": "idn-0460",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"awal\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "akhir",
+    "remeh",
+    "mula",
+    "mudah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"awal\" berantonim dengan \"akhir\"."
+  },
+  {
+   "id": "idn-0461",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"awal\" bersinonim dengan kata \"mula\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"awal\" sepadan dengan \"mula\"."
+  },
+  {
+   "id": "idn-0462",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"awal\" berantonim dengan kata \"akhir\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"awal\" adalah \"akhir\"."
+  },
+  {
+   "id": "idn-0463",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"awal\" bersinonim dengan kata \"ikhlas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"awal\" adalah \"mula\"."
+  },
+  {
+   "id": "idn-0464",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"awal\" bersinonim dengan kata \"murni\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"awal\" adalah \"mula\"."
+  },
+  {
+   "id": "idn-0465",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"awal\" bersinonim dengan kata \"lapang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"awal\" adalah \"mula\"."
+  },
+  {
+   "id": "idn-0466",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"awal\" berantonim dengan kata \"banyak\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"awal\" adalah \"akhir\"."
+  },
+  {
+   "id": "idn-0467",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"awal\" berantonim dengan kata \"sakit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"awal\" adalah \"akhir\"."
+  },
+  {
+   "id": "idn-0468",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"awal\" berantonim dengan kata \"adil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"awal\" adalah \"akhir\"."
+  },
+  {
+   "id": "idn-0469",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"pusat\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lancar",
+    "pinggir",
+    "tenteram",
+    "tengah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"pusat\" bersinonim dengan \"tengah\"."
+  },
+  {
+   "id": "idn-0470",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"pusat\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "tengah",
+    "buruk",
+    "gembira",
+    "pinggir"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"pusat\" berantonim dengan \"pinggir\"."
+  },
+  {
+   "id": "idn-0471",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pusat\" bersinonim dengan kata \"tengah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"pusat\" sepadan dengan \"tengah\"."
+  },
+  {
+   "id": "idn-0472",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pusat\" berantonim dengan kata \"pinggir\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"pusat\" adalah \"pinggir\"."
+  },
+  {
+   "id": "idn-0473",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pusat\" bersinonim dengan kata \"mewah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"pusat\" adalah \"tengah\"."
+  },
+  {
+   "id": "idn-0474",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pusat\" bersinonim dengan kata \"yakin\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"pusat\" adalah \"tengah\"."
+  },
+  {
+   "id": "idn-0475",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pusat\" bersinonim dengan kata \"penting\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"pusat\" adalah \"tengah\"."
+  },
+  {
+   "id": "idn-0476",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pusat\" berantonim dengan kata \"kurang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"pusat\" adalah \"pinggir\"."
+  },
+  {
+   "id": "idn-0477",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pusat\" berantonim dengan kata \"rendah hati\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"pusat\" adalah \"pinggir\"."
+  },
+  {
+   "id": "idn-0478",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"pusat\" berantonim dengan kata \"fana\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"pusat\" adalah \"pinggir\"."
+  },
+  {
+   "id": "idn-0479",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"maju\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "mundur",
+    "benderang",
+    "minim",
+    "berkembang"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"maju\" bersinonim dengan \"berkembang\"."
+  },
+  {
+   "id": "idn-0480",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"maju\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "mundur",
+    "berkembang",
+    "sakit",
+    "kacau"
+   ],
+   "jawaban": "A",
+   "pembahasan": "\"maju\" berantonim dengan \"mundur\"."
+  },
+  {
+   "id": "idn-0481",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"maju\" bersinonim dengan kata \"berkembang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"maju\" sepadan dengan \"berkembang\"."
+  },
+  {
+   "id": "idn-0482",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"maju\" berantonim dengan kata \"mundur\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"maju\" adalah \"mundur\"."
+  },
+  {
+   "id": "idn-0483",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"maju\" bersinonim dengan kata \"cerdas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"maju\" adalah \"berkembang\"."
+  },
+  {
+   "id": "idn-0484",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"maju\" bersinonim dengan kata \"gesit\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"maju\" adalah \"berkembang\"."
+  },
+  {
+   "id": "idn-0485",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"maju\" bersinonim dengan kata \"lapang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"maju\" adalah \"berkembang\"."
+  },
+  {
+   "id": "idn-0486",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"maju\" berantonim dengan kata \"gembira\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"maju\" adalah \"mundur\"."
+  },
+  {
+   "id": "idn-0487",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"maju\" berantonim dengan kata \"ceroboh\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"maju\" adalah \"mundur\"."
+  },
+  {
+   "id": "idn-0488",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"maju\" berantonim dengan kata \"kurang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"maju\" adalah \"mundur\"."
+  },
+  {
+   "id": "idn-0489",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"lengkap\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "kurang",
+    "mewah",
+    "pilu",
+    "utuh"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"lengkap\" bersinonim dengan \"utuh\"."
+  },
+  {
+   "id": "idn-0490",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"lengkap\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sederhana",
+    "utuh",
+    "lamban",
+    "kurang"
+   ],
+   "jawaban": "D",
+   "pembahasan": "\"lengkap\" berantonim dengan \"kurang\"."
+  },
+  {
+   "id": "idn-0491",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lengkap\" bersinonim dengan kata \"utuh\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"lengkap\" sepadan dengan \"utuh\"."
+  },
+  {
+   "id": "idn-0492",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lengkap\" berantonim dengan kata \"kurang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"lengkap\" adalah \"kurang\"."
+  },
+  {
+   "id": "idn-0493",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lengkap\" bersinonim dengan kata \"mewah\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"lengkap\" adalah \"utuh\"."
+  },
+  {
+   "id": "idn-0494",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lengkap\" bersinonim dengan kata \"terampil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"lengkap\" adalah \"utuh\"."
+  },
+  {
+   "id": "idn-0495",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lengkap\" bersinonim dengan kata \"penting\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"lengkap\" adalah \"utuh\"."
+  },
+  {
+   "id": "idn-0496",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lengkap\" berantonim dengan kata \"pendek\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"lengkap\" adalah \"kurang\"."
+  },
+  {
+   "id": "idn-0497",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lengkap\" berantonim dengan kata \"kotor\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"lengkap\" adalah \"kurang\"."
+  },
+  {
+   "id": "idn-0498",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lengkap\" berantonim dengan kata \"sabar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"lengkap\" adalah \"kurang\"."
+  },
+  {
+   "id": "idn-0499",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Sinonim kata \"tulus\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "murni",
+    "pilu",
+    "ikhlas",
+    "pamrih"
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"tulus\" bersinonim dengan \"ikhlas\"."
+  },
+  {
+   "id": "idn-0500",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Antonim kata \"tulus\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "ikhlas",
+    "pamrih",
+    "remeh",
+    "kasar"
+   ],
+   "jawaban": "B",
+   "pembahasan": "\"tulus\" berantonim dengan \"pamrih\"."
+  },
+  {
+   "id": "idn-0501",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tulus\" bersinonim dengan kata \"ikhlas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"tulus\" sepadan dengan \"ikhlas\"."
+  },
+  {
+   "id": "idn-0502",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tulus\" berantonim dengan kata \"pamrih\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, lawan kata \"tulus\" adalah \"pamrih\"."
+  },
+  {
+   "id": "idn-0503",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tulus\" bersinonim dengan kata \"benderang\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"tulus\" adalah \"ikhlas\"."
+  },
+  {
+   "id": "idn-0504",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tulus\" bersinonim dengan kata \"bugar\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"tulus\" adalah \"ikhlas\"."
+  },
+  {
+   "id": "idn-0505",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tulus\" bersinonim dengan kata \"murni\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, sinonim \"tulus\" adalah \"ikhlas\"."
+  },
+  {
+   "id": "idn-0506",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tulus\" berantonim dengan kata \"malas\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"tulus\" adalah \"pamrih\"."
+  },
+  {
+   "id": "idn-0507",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tulus\" berantonim dengan kata \"ganjil\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"tulus\" adalah \"pamrih\"."
+  },
+  {
+   "id": "idn-0508",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tulus\" berantonim dengan kata \"dungu\".",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, antonim \"tulus\" adalah \"pamrih\"."
+  },
+  {
+   "id": "idn-0509",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"apotik\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sangsi",
+    "hirarki",
+    "apotek",
+    "sistim"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"apotek\"."
+  },
+  {
+   "id": "idn-0510",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"apotek\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"apotek\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0511",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"apotik\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"apotek\"."
+  },
+  {
+   "id": "idn-0512",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"analisa\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sangsi",
+    "ijasah",
+    "analisis",
+    "nafas"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"analisis\"."
+  },
+  {
+   "id": "idn-0513",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"analisis\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"analisis\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0514",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"analisa\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"analisis\"."
+  },
+  {
+   "id": "idn-0515",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"resiko\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "risiko",
+    "hirarki",
+    "standard",
+    "subyek"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"risiko\"."
+  },
+  {
+   "id": "idn-0516",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"risiko\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"risiko\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0517",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"resiko\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"risiko\"."
+  },
+  {
+   "id": "idn-0518",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"obyek\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "hutang",
+    "objek",
+    "khutbah",
+    "analisa"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"objek\"."
+  },
+  {
+   "id": "idn-0519",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"objek\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"objek\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0520",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"obyek\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"objek\"."
+  },
+  {
+   "id": "idn-0521",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"kwalitas\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "kualitas",
+    "prosen",
+    "obyek",
+    "tehnik"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"kualitas\"."
+  },
+  {
+   "id": "idn-0522",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kualitas\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"kualitas\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0523",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kwalitas\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"kualitas\"."
+  },
+  {
+   "id": "idn-0524",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"tehnik\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "bis",
+    "kwitansi",
+    "prosen",
+    "teknik"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"teknik\"."
+  },
+  {
+   "id": "idn-0525",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"teknik\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"teknik\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0526",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tehnik\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"teknik\"."
+  },
+  {
+   "id": "idn-0527",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"praktek\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "praktik",
+    "obyek",
+    "komplek",
+    "sangsi"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"praktik\"."
+  },
+  {
+   "id": "idn-0528",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"praktik\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"praktik\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0529",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"praktek\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"praktik\"."
+  },
+  {
+   "id": "idn-0530",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"nasehat\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "atlit",
+    "Nopember",
+    "nasihat",
+    "jaman"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"nasihat\"."
+  },
+  {
+   "id": "idn-0531",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nasihat\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"nasihat\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0532",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nasehat\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"nasihat\"."
+  },
+  {
+   "id": "idn-0533",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"ijin\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "taubat",
+    "kwitansi",
+    "praktek",
+    "izin"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"izin\"."
+  },
+  {
+   "id": "idn-0534",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"izin\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"izin\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0535",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ijin\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"izin\"."
+  },
+  {
+   "id": "idn-0536",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"jadual\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sistim",
+    "jadwal",
+    "ijin",
+    "antri"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"jadwal\"."
+  },
+  {
+   "id": "idn-0537",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jadwal\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"jadwal\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0538",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jadual\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"jadwal\"."
+  },
+  {
+   "id": "idn-0539",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"sistim\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sistem",
+    "hutang",
+    "silahkan",
+    "atlit"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"sistem\"."
+  },
+  {
+   "id": "idn-0540",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sistem\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"sistem\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0541",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sistim\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"sistem\"."
+  },
+  {
+   "id": "idn-0542",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"silahkan\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "hakekat",
+    "hutang",
+    "silakan",
+    "aktip"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"silakan\"."
+  },
+  {
+   "id": "idn-0543",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"silakan\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"silakan\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0544",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"silahkan\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"silakan\"."
+  },
+  {
+   "id": "idn-0545",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"sekedar\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "kharisma",
+    "sekadar",
+    "metoda",
+    "faham"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"sekadar\"."
+  },
+  {
+   "id": "idn-0546",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sekadar\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"sekadar\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0547",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sekedar\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"sekadar\"."
+  },
+  {
+   "id": "idn-0548",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"kwitansi\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "kuitansi",
+    "prosen",
+    "praktek",
+    "sangsi"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"kuitansi\"."
+  },
+  {
+   "id": "idn-0549",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kuitansi\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"kuitansi\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0550",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kwitansi\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"kuitansi\"."
+  },
+  {
+   "id": "idn-0551",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"hakekat\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "standard",
+    "nasehat",
+    "hakikat",
+    "ijasah"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"hakikat\"."
+  },
+  {
+   "id": "idn-0552",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"hakikat\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"hakikat\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0553",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"hakekat\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"hakikat\"."
+  },
+  {
+   "id": "idn-0554",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"kharisma\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "praktek",
+    "karisma",
+    "kongkrit",
+    "subyek"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"karisma\"."
+  },
+  {
+   "id": "idn-0555",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"karisma\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"karisma\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0556",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kharisma\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"karisma\"."
+  },
+  {
+   "id": "idn-0557",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"khutbah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lembab",
+    "silahkan",
+    "praktek",
+    "khotbah"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"khotbah\"."
+  },
+  {
+   "id": "idn-0558",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"khotbah\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"khotbah\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0559",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"khutbah\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"khotbah\"."
+  },
+  {
+   "id": "idn-0560",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"kongkrit\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "silahkan",
+    "nafas",
+    "atlit",
+    "konkret"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"konkret\"."
+  },
+  {
+   "id": "idn-0561",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"konkret\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"konkret\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0562",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kongkrit\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"konkret\"."
+  },
+  {
+   "id": "idn-0563",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"metoda\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "subyek",
+    "hakekat",
+    "metode",
+    "obyek"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"metode\"."
+  },
+  {
+   "id": "idn-0564",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"metode\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"metode\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0565",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"metoda\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"metode\"."
+  },
+  {
+   "id": "idn-0566",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"Nopember\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "standard",
+    "praktek",
+    "November",
+    "adzan"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"November\"."
+  },
+  {
+   "id": "idn-0567",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"November\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"November\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0568",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"Nopember\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"November\"."
+  },
+  {
+   "id": "idn-0569",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"Pebruari\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "lembab",
+    "hakekat",
+    "silahkan",
+    "Februari"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"Februari\"."
+  },
+  {
+   "id": "idn-0570",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"Februari\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"Februari\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0571",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"Pebruari\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"Februari\"."
+  },
+  {
+   "id": "idn-0572",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"atlit\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "hutang",
+    "atlet",
+    "apotik",
+    "sangsi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"atlet\"."
+  },
+  {
+   "id": "idn-0573",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"atlet\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"atlet\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0574",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"atlit\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"atlet\"."
+  },
+  {
+   "id": "idn-0575",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"ijasah\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "standard",
+    "obyek",
+    "ijazah",
+    "atlit"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"ijazah\"."
+  },
+  {
+   "id": "idn-0576",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ijazah\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"ijazah\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0577",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"ijasah\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"ijazah\"."
+  },
+  {
+   "id": "idn-0578",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"aktip\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "aktif",
+    "praktek",
+    "silahkan",
+    "kharisma"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"aktif\"."
+  },
+  {
+   "id": "idn-0579",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"aktif\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"aktif\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0580",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"aktip\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"aktif\"."
+  },
+  {
+   "id": "idn-0581",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"bis\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "analisa",
+    "hakekat",
+    "bus",
+    "resiko"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"bus\"."
+  },
+  {
+   "id": "idn-0582",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bus\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"bus\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0583",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"bis\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"bus\"."
+  },
+  {
+   "id": "idn-0584",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"frase\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "frasa",
+    "jadual",
+    "obyek",
+    "ijin"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"frasa\"."
+  },
+  {
+   "id": "idn-0585",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"frasa\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"frasa\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0586",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"frase\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"frasa\"."
+  },
+  {
+   "id": "idn-0587",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"hirarki\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "hierarki",
+    "Pebruari",
+    "ijin",
+    "metoda"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"hierarki\"."
+  },
+  {
+   "id": "idn-0588",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"hierarki\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"hierarki\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0589",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"hirarki\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"hierarki\"."
+  },
+  {
+   "id": "idn-0590",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"komplek\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "standard",
+    "sekedar",
+    "kompleks",
+    "taubat"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"kompleks\"."
+  },
+  {
+   "id": "idn-0591",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"kompleks\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"kompleks\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0592",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"komplek\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"kompleks\"."
+  },
+  {
+   "id": "idn-0593",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"lembab\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "silahkan",
+    "lembap",
+    "antri",
+    "ijasah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"lembap\"."
+  },
+  {
+   "id": "idn-0594",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lembap\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"lembap\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0595",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"lembab\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"lembap\"."
+  },
+  {
+   "id": "idn-0596",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"nafas\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "kwitansi",
+    "napas",
+    "lembab",
+    "sangsi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"napas\"."
+  },
+  {
+   "id": "idn-0597",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"napas\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"napas\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0598",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"nafas\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"napas\"."
+  },
+  {
+   "id": "idn-0599",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"faham\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "paham",
+    "atlit",
+    "ijin",
+    "komplek"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"paham\"."
+  },
+  {
+   "id": "idn-0600",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"paham\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"paham\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0601",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"faham\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"paham\"."
+  },
+  {
+   "id": "idn-0602",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"prosen\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "persen",
+    "jadual",
+    "sekedar",
+    "atlit"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"persen\"."
+  },
+  {
+   "id": "idn-0603",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"persen\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"persen\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0604",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"prosen\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"persen\"."
+  },
+  {
+   "id": "idn-0605",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"sangsi\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "adzan",
+    "sanksi",
+    "ijin",
+    "hirarki"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"sanksi\"."
+  },
+  {
+   "id": "idn-0606",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sanksi\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"sanksi\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0607",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"sangsi\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"sanksi\"."
+  },
+  {
+   "id": "idn-0608",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"standard\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "adzan",
+    "standar",
+    "ijasah",
+    "hutang"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"standar\"."
+  },
+  {
+   "id": "idn-0609",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"standar\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"standar\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0610",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"standard\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"standar\"."
+  },
+  {
+   "id": "idn-0611",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"subyek\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "atlit",
+    "apotik",
+    "nasehat",
+    "subjek"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"subjek\"."
+  },
+  {
+   "id": "idn-0612",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"subjek\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"subjek\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0613",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"subyek\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"subjek\"."
+  },
+  {
+   "id": "idn-0614",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"taubat\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Nopember",
+    "kwitansi",
+    "jaman",
+    "tobat"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"tobat\"."
+  },
+  {
+   "id": "idn-0615",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"tobat\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"tobat\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0616",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"taubat\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"tobat\"."
+  },
+  {
+   "id": "idn-0617",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"hutang\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "prosen",
+    "hirarki",
+    "sangsi",
+    "utang"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"utang\"."
+  },
+  {
+   "id": "idn-0618",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"utang\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"utang\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0619",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"hutang\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"utang\"."
+  },
+  {
+   "id": "idn-0620",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"adzan\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "standard",
+    "azan",
+    "prosen",
+    "komplek"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"azan\"."
+  },
+  {
+   "id": "idn-0621",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"azan\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"azan\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0622",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"adzan\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"azan\"."
+  },
+  {
+   "id": "idn-0623",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"jaman\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "frase",
+    "ijasah",
+    "ijin",
+    "zaman"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"zaman\"."
+  },
+  {
+   "id": "idn-0624",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"zaman\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"zaman\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0625",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"jaman\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"zaman\"."
+  },
+  {
+   "id": "idn-0626",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "pilihan_ganda",
+   "soal": "Bentuk baku dari kata \"antri\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "antre",
+    "standard",
+    "ijin",
+    "nafas"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Menurut KBBI, bentuk bakunya \"antre\"."
+  },
+  {
+   "id": "idn-0627",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"antre\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, \"antre\" adalah bentuk baku."
+  },
+  {
+   "id": "idn-0628",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Makna dan Kosakata",
+   "jenis": "benar_salah",
+   "soal": "Kata \"antri\" merupakan bentuk baku.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, bentuk bakunya \"antre\"."
+  }
+ ]
+}

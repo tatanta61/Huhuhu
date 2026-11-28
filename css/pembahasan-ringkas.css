@@ -1,0 +1,77 @@
+/* Pembahasan: tampilan tenang, ringkas, tanpa animasi bertingkat dan aksen berlebihan. */
+.gz-ex {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  color: var(--ink);
+}
+
+.gz-ex .gz-exh {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+.gz-ex .st,
+.gz-ex .ans,
+.gz-ex .chk,
+.gz-ex .tip {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 8px 10px;
+  margin: 5px 0;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  border-left: 2px solid var(--line);
+  animation: none;
+}
+
+.gz-ex .no {
+  flex: 0 0 20px;
+  height: 20px;
+  border-radius: 6px;
+  background: var(--cream-200);
+  color: var(--ink-2);
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+.gz-ex .ans {
+  background: #f2f3f5;
+  border-left-color: #969daa;
+  font-weight: 600;
+}
+
+.gz-ex .ans .no {
+  background: #e2e4e8;
+  color: #3c4149;
+}
+
+.gz-ex .chk { border-left-color: rgb(var(--g-500)); }
+
+.gz-ex .chk .no {
+  background: var(--sky-100);
+  color: var(--sky-800);
+}
+
+.gz-ex .tip {
+  background: transparent;
+  border-left-color: var(--cream-300);
+}
+
+.gz-ex .tip .no {
+  background: var(--cream-200);
+  color: var(--ink-2);
+}

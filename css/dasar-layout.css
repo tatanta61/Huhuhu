@@ -1,0 +1,38 @@
+/* Cegah elemen grid/flex memaksa lebar & cegah teks menu terpecah jadi dua baris (numpuk) */
+header > div { min-width: 0; }
+header > div > * { min-width: 0; }
+header .flex.items-center.space-x-3.justify-self-start { flex-shrink: 0; }
+header .flex.items-center.space-x-3.justify-self-start span { white-space: nowrap; }
+
+header nav {
+  min-width: 0;
+  max-width: 100%;
+  flex-wrap: nowrap;
+}
+
+header nav > button {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+header nav > button > span { white-space: nowrap; }
+header .justify-self-end { flex-wrap: nowrap; }
+
+header #auth-nav-container button,
+header #auth-nav-container span {
+  white-space: nowrap;
+}
+
+/* Konten tidak boleh melebar melebihi layar */
+img,
+canvas,
+svg,
+video {
+  max-width: 100%;
+}
+
+#app-root {
+  min-width: 0;
+  max-width: 100vw;
+}
+    

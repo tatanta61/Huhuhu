@@ -1,0 +1,1432 @@
+{
+ "versi": 1,
+ "mapel": "bahasa-indonesia",
+ "tipe": "Struktur dan Ciri Teks",
+ "soal": [
+  {
+   "id": "idn-0031",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Struktur teks eksposisi yang benar adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Orientasi - komplikasi - resolusi",
+    "Tesis - argumentasi - penegasan ulang",
+    "Pernyataan umum - deret penjelas - interpretasi",
+    "Tujuan - bahan - langkah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Teks eksposisi tersusun atas tesis, rangkaian argumentasi, dan penegasan ulang."
+  },
+  {
+   "id": "idn-0032",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Ciri utama teks prosedur adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Berisi langkah-langkah berurutan untuk mencapai tujuan",
+    "Menceritakan kisah tokoh",
+    "Menyampaikan pendapat dan argumen",
+    "Menjelaskan proses terjadinya fenomena alam"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Teks prosedur memuat tujuan, bahan/alat, dan langkah-langkah yang berurutan."
+  },
+  {
+   "id": "idn-0033",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Bagian teks narasi yang berisi pengenalan tokoh, latar waktu, dan tempat disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "Komplikasi",
+    "Resolusi",
+    "Orientasi",
+    "Koda"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Orientasi memperkenalkan tokoh, waktu, tempat, dan suasana awal cerita."
+  },
+  {
+   "id": "idn-0034",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Pada teks laporan hasil observasi, bagian yang memuat gambaran umum objek yang diamati disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "Pernyataan umum",
+    "Deskripsi bagian",
+    "Interpretasi",
+    "Penegasan ulang"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Struktur laporan hasil observasi: pernyataan umum, deskripsi bagian, dan deskripsi manfaat."
+  },
+  {
+   "id": "idn-0035",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks berita yang baik memuat unsur ...",
+   "gambar": "",
+   "pilihan": [
+    "Apa, siapa, kapan, di mana, mengapa, dan bagaimana",
+    "Tokoh, alur, dan latar",
+    "Tujuan, bahan, dan langkah",
+    "Tesis, argumen, dan simpulan"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Unsur 5W+1H menjadi ciri kelengkapan informasi berita."
+  },
+  {
+   "id": "idn-0036",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Kalimat yang diawali \"Dengan demikian, ...\" pada akhir teks biasanya berfungsi sebagai ...",
+   "gambar": "",
+   "pilihan": [
+    "Pembuka",
+    "Contoh",
+    "Simpulan atau penegasan ulang",
+    "Pertanyaan retoris"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Frasa \"dengan demikian\" menandai simpulan dari uraian sebelumnya."
+  },
+  {
+   "id": "idn-0037",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Teks editorial atau opini hanya memuat fakta dan sama sekali tidak memuat pendapat penulis.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Teks opini/editorial justru memuat pendapat penulis yang didukung fakta."
+  },
+  {
+   "id": "idn-0038",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda_kompleks",
+   "soal": "Pilihlah SEMUA ciri teks argumentasi!",
+   "gambar": "",
+   "pilihan": [
+    "Memuat data atau fakta pendukung",
+    "Bertujuan meyakinkan pembaca",
+    "Berisi bahasa kiasan berlebihan tanpa bukti",
+    "Berisi langkah-langkah praktis"
+   ],
+   "jawaban": [
+    "A",
+    "B"
+   ],
+   "pembahasan": "Argumentasi bertujuan meyakinkan pembaca dengan alasan dan bukti yang kuat."
+  },
+  {
+   "id": "idn-0039",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nUntuk membuat teh manis, didihkan air terlebih dahulu. Selanjutnya, seduh teh celup dalam gelas selama tiga menit. Setelah itu, tambahkan gula secukupnya dan aduk hingga larut.\n\nJenis teks tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Eksposisi",
+    "Prosedur",
+    "Narasi",
+    "Deskripsi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Teks memuat langkah-langkah berurutan (terlebih dahulu, selanjutnya, setelah itu)."
+  },
+  {
+   "id": "idn-0040",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nJakarta kembali dilanda banjir pada Senin (4/3). Ketinggian air mencapai 80 sentimeter di sejumlah titik. Warga mengungsi ke masjid terdekat.\n\nJenis teks tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Cerpen",
+    "Berita",
+    "Eksposisi",
+    "Prosedur"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Teks melaporkan peristiwa aktual secara singkat, padat, dan faktual."
+  },
+  {
+   "id": "idn-0041",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Paragraf yang kalimat utamanya terletak di awal paragraf disebut paragraf ...",
+   "gambar": "",
+   "pilihan": [
+    "Induktif",
+    "Deduktif",
+    "Campuran",
+    "Naratif"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Deduktif: umum ke khusus (kalimat utama di awal). Induktif: kalimat utama di akhir."
+  },
+  {
+   "id": "idn-0042",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Ciri teks deskripsi adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Memaparkan langkah kerja",
+    "Melukiskan objek sehingga pembaca seolah melihat atau merasakannya",
+    "Menyampaikan peristiwa secara kronologis",
+    "Menyampaikan ajakan untuk bertindak"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Deskripsi menggambarkan objek secara rinci dengan melibatkan panca indra."
+  },
+  {
+   "id": "idn-0043",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Pada teks eksplanasi, bagian \"deret penjelas\" berisi ...",
+   "gambar": "",
+   "pilihan": [
+    "Pendapat penulis",
+    "Rangkaian sebab-akibat terjadinya suatu fenomena",
+    "Tokoh dan latar cerita",
+    "Ajakan kepada pembaca"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Deret penjelas menguraikan proses atau hubungan sebab-akibat secara berurutan."
+  },
+  {
+   "id": "idn-0044",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Kalimat \"Ayo, jaga kebersihan lingkungan demi masa depan anak cucu kita!\" merupakan ciri teks ...",
+   "gambar": "",
+   "pilihan": [
+    "Persuasi",
+    "Deskripsi",
+    "Prosedur",
+    "Eksplanasi"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Kalimat ajakan yang bertujuan memengaruhi pembaca merupakan ciri teks persuasi."
+  },
+  {
+   "id": "idn-0629",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang memaparkan gagasan disertai fakta dan data pendukung disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks pidato",
+    "teks eksposisi",
+    "teks eksplanasi",
+    "teks ulasan"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Ciri tersebut dimiliki teks eksposisi."
+  },
+  {
+   "id": "idn-0630",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan gagasan disertai fakta dan data pendukung\" dimiliki oleh teks eksposisi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks eksposisi."
+  },
+  {
+   "id": "idn-0631",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\" dimiliki oleh teks eksposisi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks eksposisi adalah \"memaparkan gagasan disertai fakta dan data pendukung\"."
+  },
+  {
+   "id": "idn-0632",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\" dimiliki oleh teks eksposisi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks eksposisi adalah \"memaparkan gagasan disertai fakta dan data pendukung\"."
+  },
+  {
+   "id": "idn-0633",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"bersifat resmi dan digunakan oleh instansi atau lembaga\" dimiliki oleh teks eksposisi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks eksposisi adalah \"memaparkan gagasan disertai fakta dan data pendukung\"."
+  },
+  {
+   "id": "idn-0634",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menilai kelebihan dan kekurangan suatu karya\" dimiliki oleh teks eksposisi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks eksposisi adalah \"memaparkan gagasan disertai fakta dan data pendukung\"."
+  },
+  {
+   "id": "idn-0635",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menyajikan peristiwa aktual dengan unsur 5W+1H\" dimiliki oleh teks eksposisi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks eksposisi adalah \"memaparkan gagasan disertai fakta dan data pendukung\"."
+  },
+  {
+   "id": "idn-0636",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks pidato",
+    "teks ulasan",
+    "teks laporan hasil observasi",
+    "teks narasi"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Ciri tersebut dimiliki teks narasi."
+  },
+  {
+   "id": "idn-0637",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\" dimiliki oleh teks narasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks narasi."
+  },
+  {
+   "id": "idn-0638",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan gagasan disertai fakta dan data pendukung\" dimiliki oleh teks narasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks narasi adalah \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\"."
+  },
+  {
+   "id": "idn-0639",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\" dimiliki oleh teks narasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks narasi adalah \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\"."
+  },
+  {
+   "id": "idn-0640",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\" dimiliki oleh teks narasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks narasi adalah \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\"."
+  },
+  {
+   "id": "idn-0641",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menilai kelebihan dan kekurangan suatu karya\" dimiliki oleh teks narasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks narasi adalah \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\"."
+  },
+  {
+   "id": "idn-0642",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menyajikan peristiwa aktual dengan unsur 5W+1H\" dimiliki oleh teks narasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks narasi adalah \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\"."
+  },
+  {
+   "id": "idn-0643",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang menggambarkan objek secara rinci agar pembaca seolah melihatnya disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks persuasi",
+    "teks argumentasi",
+    "teks deskripsi",
+    "teks prosedur"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Ciri tersebut dimiliki teks deskripsi."
+  },
+  {
+   "id": "idn-0644",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\" dimiliki oleh teks deskripsi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks deskripsi."
+  },
+  {
+   "id": "idn-0645",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"bertujuan mengajak atau membujuk pembaca melakukan sesuatu\" dimiliki oleh teks deskripsi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks deskripsi adalah \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\"."
+  },
+  {
+   "id": "idn-0646",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\" dimiliki oleh teks deskripsi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks deskripsi adalah \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\"."
+  },
+  {
+   "id": "idn-0647",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\" dimiliki oleh teks deskripsi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks deskripsi adalah \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\"."
+  },
+  {
+   "id": "idn-0648",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu\" dimiliki oleh teks deskripsi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks deskripsi adalah \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\"."
+  },
+  {
+   "id": "idn-0649",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\" dimiliki oleh teks deskripsi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks deskripsi adalah \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\"."
+  },
+  {
+   "id": "idn-0650",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks surat dinas",
+    "teks laporan hasil observasi",
+    "teks deskripsi",
+    "teks argumentasi"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Ciri tersebut dimiliki teks argumentasi."
+  },
+  {
+   "id": "idn-0651",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\" dimiliki oleh teks argumentasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks argumentasi."
+  },
+  {
+   "id": "idn-0652",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"bertujuan mengajak atau membujuk pembaca melakukan sesuatu\" dimiliki oleh teks argumentasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks argumentasi adalah \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\"."
+  },
+  {
+   "id": "idn-0653",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\" dimiliki oleh teks argumentasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks argumentasi adalah \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\"."
+  },
+  {
+   "id": "idn-0654",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\" dimiliki oleh teks argumentasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks argumentasi adalah \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\"."
+  },
+  {
+   "id": "idn-0655",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\" dimiliki oleh teks argumentasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks argumentasi adalah \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\"."
+  },
+  {
+   "id": "idn-0656",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\" dimiliki oleh teks argumentasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks argumentasi adalah \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\"."
+  },
+  {
+   "id": "idn-0657",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang bertujuan mengajak atau membujuk pembaca melakukan sesuatu disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks persuasi",
+    "teks eksplanasi",
+    "teks ulasan",
+    "teks berita"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Ciri tersebut dimiliki teks persuasi."
+  },
+  {
+   "id": "idn-0658",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"bertujuan mengajak atau membujuk pembaca melakukan sesuatu\" dimiliki oleh teks persuasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks persuasi."
+  },
+  {
+   "id": "idn-0659",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\" dimiliki oleh teks persuasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks persuasi adalah \"bertujuan mengajak atau membujuk pembaca melakukan sesuatu\"."
+  },
+  {
+   "id": "idn-0660",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\" dimiliki oleh teks persuasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks persuasi adalah \"bertujuan mengajak atau membujuk pembaca melakukan sesuatu\"."
+  },
+  {
+   "id": "idn-0661",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menyajikan peristiwa aktual dengan unsur 5W+1H\" dimiliki oleh teks persuasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks persuasi adalah \"bertujuan mengajak atau membujuk pembaca melakukan sesuatu\"."
+  },
+  {
+   "id": "idn-0662",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\" dimiliki oleh teks persuasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks persuasi adalah \"bertujuan mengajak atau membujuk pembaca melakukan sesuatu\"."
+  },
+  {
+   "id": "idn-0663",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\" dimiliki oleh teks persuasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks persuasi adalah \"bertujuan mengajak atau membujuk pembaca melakukan sesuatu\"."
+  },
+  {
+   "id": "idn-0664",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks eksposisi",
+    "teks argumentasi",
+    "teks pidato",
+    "teks prosedur"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Ciri tersebut dimiliki teks prosedur."
+  },
+  {
+   "id": "idn-0665",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu\" dimiliki oleh teks prosedur.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks prosedur."
+  },
+  {
+   "id": "idn-0666",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\" dimiliki oleh teks prosedur.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks prosedur adalah \"berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu\"."
+  },
+  {
+   "id": "idn-0667",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan gagasan disertai fakta dan data pendukung\" dimiliki oleh teks prosedur.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks prosedur adalah \"berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu\"."
+  },
+  {
+   "id": "idn-0668",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\" dimiliki oleh teks prosedur.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks prosedur adalah \"berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu\"."
+  },
+  {
+   "id": "idn-0669",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\" dimiliki oleh teks prosedur.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks prosedur adalah \"berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu\"."
+  },
+  {
+   "id": "idn-0670",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"bersifat resmi dan digunakan oleh instansi atau lembaga\" dimiliki oleh teks prosedur.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks prosedur adalah \"berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu\"."
+  },
+  {
+   "id": "idn-0671",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang menyajikan peristiwa aktual dengan unsur 5W+1H disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks ulasan",
+    "teks berita",
+    "teks laporan hasil observasi",
+    "teks argumentasi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Ciri tersebut dimiliki teks berita."
+  },
+  {
+   "id": "idn-0672",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menyajikan peristiwa aktual dengan unsur 5W+1H\" dimiliki oleh teks berita.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks berita."
+  },
+  {
+   "id": "idn-0673",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\" dimiliki oleh teks berita.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks berita adalah \"menyajikan peristiwa aktual dengan unsur 5W+1H\"."
+  },
+  {
+   "id": "idn-0674",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\" dimiliki oleh teks berita.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks berita adalah \"menyajikan peristiwa aktual dengan unsur 5W+1H\"."
+  },
+  {
+   "id": "idn-0675",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\" dimiliki oleh teks berita.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks berita adalah \"menyajikan peristiwa aktual dengan unsur 5W+1H\"."
+  },
+  {
+   "id": "idn-0676",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"bertujuan mengajak atau membujuk pembaca melakukan sesuatu\" dimiliki oleh teks berita.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks berita adalah \"menyajikan peristiwa aktual dengan unsur 5W+1H\"."
+  },
+  {
+   "id": "idn-0677",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menilai kelebihan dan kekurangan suatu karya\" dimiliki oleh teks berita.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks berita adalah \"menyajikan peristiwa aktual dengan unsur 5W+1H\"."
+  },
+  {
+   "id": "idn-0678",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang menjelaskan proses terjadinya suatu fenomena alam atau sosial disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks pidato",
+    "teks eksplanasi",
+    "teks ulasan",
+    "teks argumentasi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Ciri tersebut dimiliki teks eksplanasi."
+  },
+  {
+   "id": "idn-0679",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\" dimiliki oleh teks eksplanasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks eksplanasi."
+  },
+  {
+   "id": "idn-0680",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\" dimiliki oleh teks eksplanasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks eksplanasi adalah \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\"."
+  },
+  {
+   "id": "idn-0681",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu\" dimiliki oleh teks eksplanasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks eksplanasi adalah \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\"."
+  },
+  {
+   "id": "idn-0682",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menyajikan peristiwa aktual dengan unsur 5W+1H\" dimiliki oleh teks eksplanasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks eksplanasi adalah \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\"."
+  },
+  {
+   "id": "idn-0683",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menilai kelebihan dan kekurangan suatu karya\" dimiliki oleh teks eksplanasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks eksplanasi adalah \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\"."
+  },
+  {
+   "id": "idn-0684",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan gagasan disertai fakta dan data pendukung\" dimiliki oleh teks eksplanasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks eksplanasi adalah \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\"."
+  },
+  {
+   "id": "idn-0685",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang memaparkan hasil pengamatan terhadap suatu objek secara sistematis disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks prosedur",
+    "teks narasi",
+    "teks berita",
+    "teks laporan hasil observasi"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Ciri tersebut dimiliki teks laporan hasil observasi."
+  },
+  {
+   "id": "idn-0686",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\" dimiliki oleh teks laporan hasil observasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks laporan hasil observasi."
+  },
+  {
+   "id": "idn-0687",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\" dimiliki oleh teks laporan hasil observasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks laporan hasil observasi adalah \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\"."
+  },
+  {
+   "id": "idn-0688",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\" dimiliki oleh teks laporan hasil observasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks laporan hasil observasi adalah \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\"."
+  },
+  {
+   "id": "idn-0689",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan gagasan disertai fakta dan data pendukung\" dimiliki oleh teks laporan hasil observasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks laporan hasil observasi adalah \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\"."
+  },
+  {
+   "id": "idn-0690",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\" dimiliki oleh teks laporan hasil observasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks laporan hasil observasi adalah \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\"."
+  },
+  {
+   "id": "idn-0691",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu\" dimiliki oleh teks laporan hasil observasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks laporan hasil observasi adalah \"memaparkan hasil pengamatan terhadap suatu objek secara sistematis\"."
+  },
+  {
+   "id": "idn-0692",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang menilai kelebihan dan kekurangan suatu karya disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks eksposisi",
+    "teks narasi",
+    "teks deskripsi",
+    "teks ulasan"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Ciri tersebut dimiliki teks ulasan."
+  },
+  {
+   "id": "idn-0693",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menilai kelebihan dan kekurangan suatu karya\" dimiliki oleh teks ulasan.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks ulasan."
+  },
+  {
+   "id": "idn-0694",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\" dimiliki oleh teks ulasan.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks ulasan adalah \"menilai kelebihan dan kekurangan suatu karya\"."
+  },
+  {
+   "id": "idn-0695",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\" dimiliki oleh teks ulasan.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks ulasan adalah \"menilai kelebihan dan kekurangan suatu karya\"."
+  },
+  {
+   "id": "idn-0696",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan gagasan disertai fakta dan data pendukung\" dimiliki oleh teks ulasan.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks ulasan adalah \"menilai kelebihan dan kekurangan suatu karya\"."
+  },
+  {
+   "id": "idn-0697",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"bersifat resmi dan digunakan oleh instansi atau lembaga\" dimiliki oleh teks ulasan.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks ulasan adalah \"menilai kelebihan dan kekurangan suatu karya\"."
+  },
+  {
+   "id": "idn-0698",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\" dimiliki oleh teks ulasan.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks ulasan adalah \"menilai kelebihan dan kekurangan suatu karya\"."
+  },
+  {
+   "id": "idn-0699",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks pidato",
+    "teks prosedur",
+    "teks berita",
+    "teks argumentasi"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Ciri tersebut dimiliki teks pidato."
+  },
+  {
+   "id": "idn-0700",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\" dimiliki oleh teks pidato.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks pidato."
+  },
+  {
+   "id": "idn-0701",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\" dimiliki oleh teks pidato.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks pidato adalah \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\"."
+  },
+  {
+   "id": "idn-0702",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan gagasan disertai fakta dan data pendukung\" dimiliki oleh teks pidato.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks pidato adalah \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\"."
+  },
+  {
+   "id": "idn-0703",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menceritakan rangkaian peristiwa dengan tokoh, latar, dan alur\" dimiliki oleh teks pidato.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks pidato adalah \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\"."
+  },
+  {
+   "id": "idn-0704",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menggambarkan objek secara rinci agar pembaca seolah melihatnya\" dimiliki oleh teks pidato.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks pidato adalah \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\"."
+  },
+  {
+   "id": "idn-0705",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"bertujuan mengajak atau membujuk pembaca melakukan sesuatu\" dimiliki oleh teks pidato.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks pidato adalah \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\"."
+  },
+  {
+   "id": "idn-0706",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "pilihan_ganda",
+   "soal": "Teks yang bersifat resmi dan digunakan oleh instansi atau lembaga disebut ...",
+   "gambar": "",
+   "pilihan": [
+    "teks eksposisi",
+    "teks surat dinas",
+    "teks berita",
+    "teks pidato"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Ciri tersebut dimiliki teks surat dinas."
+  },
+  {
+   "id": "idn-0707",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"bersifat resmi dan digunakan oleh instansi atau lembaga\" dimiliki oleh teks surat dinas.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, itu ciri teks surat dinas."
+  },
+  {
+   "id": "idn-0708",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menjelaskan proses terjadinya suatu fenomena alam atau sosial\" dimiliki oleh teks surat dinas.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks surat dinas adalah \"bersifat resmi dan digunakan oleh instansi atau lembaga\"."
+  },
+  {
+   "id": "idn-0709",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"menyajikan peristiwa aktual dengan unsur 5W+1H\" dimiliki oleh teks surat dinas.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks surat dinas adalah \"bersifat resmi dan digunakan oleh instansi atau lembaga\"."
+  },
+  {
+   "id": "idn-0710",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"disampaikan secara lisan di depan khalayak untuk menyampaikan gagasan atau ajakan\" dimiliki oleh teks surat dinas.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks surat dinas adalah \"bersifat resmi dan digunakan oleh instansi atau lembaga\"."
+  },
+  {
+   "id": "idn-0711",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memuat pendapat yang diperkuat alasan dan bukti untuk meyakinkan pembaca\" dimiliki oleh teks surat dinas.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks surat dinas adalah \"bersifat resmi dan digunakan oleh instansi atau lembaga\"."
+  },
+  {
+   "id": "idn-0712",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Struktur dan Ciri Teks",
+   "jenis": "benar_salah",
+   "soal": "Ciri \"memaparkan gagasan disertai fakta dan data pendukung\" dimiliki oleh teks surat dinas.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, ciri teks surat dinas adalah \"bersifat resmi dan digunakan oleh instansi atau lembaga\"."
+  }
+ ]
+}

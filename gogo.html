@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+  <head>
+    <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("gealdo_theme")==="sketsa"?"sketsa":"awan")}catch(e){}</script>
+    <!--
+      GOGO · kerangka halaman. Isi dimuat dari file terpisah (urutan penting: file di bawah menimpa file di atas)
+        css/        desain (tema-*.css, beranda.css, header.css, kuis.css, ...)
+        js/kerangka kerangka JS (router, drawer, modal, gerak, logo)
+        js/fungsi   logika tiap fitur
+        js/tampilan markup tiap halaman
+        js/soal     bank soal (generator lama + pembaca data/*.json)
+        js/firebase konfigurasi dan backend Firebase
+        data/       soal JSON,  gambar/ gambar soal,  vendor/ pustaka lokal (diunduh jalankan.sh)
+    -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://unpkg.com https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.ipify.org https://api64.ipify.org https://api.nexray.eu.cc https://*.pockethost.io http://127.0.0.1:8090 http://localhost:8090 https://api.rewind.ai https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.gstatic.com https://cdnjs.cloudflare.com; frame-src https://*.firebaseapp.com https://accounts.google.com https://www.youtube-nocookie.com; media-src 'self' https: data: blob:; worker-src 'self' blob: https://cdnjs.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <script>try{if(top!==self)top.location=self.location}catch(e){document.documentElement.style.display="none"}</script>
+    <script>
+if (location.protocol !== "file:")
+    document.write('<base href="/">');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GEALDO</title>
+    <meta name="theme-color" content="#FBF4D8">
+    <!-- Font: Inter (dimuat dengan preconnect + display=swap agar tidak berkedip) -->
+    <link rel="stylesheet" href="vendor/fonts.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;icon_names=book"
+      />
+    <script src="js/kerangka/ikon.js"></script>
+    <!-- Tailwind CSS CDN -->
+    <!-- Tailwind: bila css/tailwind.css sudah dibangun (bash bangun-css.sh) dipakai CSS statis (jauh lebih mulus); bila belum, memakai Tailwind CDN seperti sebelumnya -->
+    <script src="css/tailwind-ada.js" onerror="void 0"></script>
+    <script>
+if (window.GZ_TW_STATIC) { document.write('<link rel="stylesheet" href="css/tailwind.css">'); window.tailwind = window.tailwind || {}; }
+else {
+    document.write('<script src="vendor/tailwind.js"><\/script>');
+    document.write('<script>if(!window.tailwind)document.write(\'<script src="https://cdn.tailwindcss.com"><\\/script>\');<\/script>');
+}
+    </script>
+    <!-- Three.js (lanyard 3D) -->
+    <script src="vendor/three.min.js"></script>
+    <script>if(!window.THREE)document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>');</script>
+    <!-- Lucide Icons (versi dipatok agar ikon stabil, tidak lagi @latest) -->
+    <script src="vendor/lucide.min.js"></script>
+    <script>if(!window.lucide)document.write('<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js" onerror="window.__lucideFail=1"><\/script>');</script>
+    <script>
+/* Cadangan: jika CDN utama gagal, coba unpkg lalu cdnjs */
+if (!window.lucide) {
+    document.write('<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"><\/script>');
+}
+    </script>
+    <script>
+if (!window.lucide) {
+    document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.460.0/umd/lucide.min.js"><\/script>');
+}
+    </script>
+    <!-- PDF.js (membaca teks PDF untuk Perangkum PDF) -->
+    <script src="vendor/pdf.min.js"></script>
+    <script>if(!window.pdfjsLib)document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"><\/script>');</script>
+    <script src="vendor/ada.js"></script>
+    <script src="js/kerangka/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/dasar.css">
+    <!-- TAMBAHAN: penyesuaian responsif navbar (laptop & layar lebar). Hanya menambah, tidak mengubah gaya lain. -->
+    <link rel="stylesheet" href="css/dasar-layout.css">
+    <script src="js/kerangka/header-tooltip.js"></script>
+    <meta name="theme-color" content="#FBF4D8" />
+    
+    <link rel="stylesheet" href="css/kuis.css">
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800;1,900&amp;display=swap"
+      />
+    <link rel="stylesheet" href="css/logo-loader.css">
+    <link rel="stylesheet" href="css/loader-animasi.css">
+    <link rel="stylesheet" href="css/mulus.css">
+    <link rel="stylesheet" href="css/sistem.css">
+    </head>
+  <body class="h-full flex flex-col pt-16">
+    <!-- Intro loading -->
+    <div id="gi" role="status" aria-label="Memuat Gealdo">
+      <div class="gi-particles" id="gi-particles" aria-hidden="true"></div>
+      <div class="gi-logo">
+        <div class="emblem-wrap">
+          <div class="aura" aria-hidden="true"></div>
+          <div class="ring" aria-hidden="true"></div>
+          <svg
+            class="emblem"
+            viewBox="150 140 1000 820"
+            role="img"
+            aria-label="Lambang Gealdo: huruf G heksagonal dengan dua garis orbit">
+            <defs>
+              <linearGradient id="gAi" gradientUnits="userSpaceOnUse" x1="300" y1="470" x2="900" y2="330">
+                <stop offset="0" stop-color="#0a49e4" />
+                <stop offset=".45" stop-color="#1b78ff" />
+                <stop offset="1" stop-color="#3dc8ff" />
+              </linearGradient>
+              <linearGradient id="gAsi" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="450" y2="0">
+                <stop offset="0" stop-color="#0a38c8" />
+                <stop offset="1" stop-color="#0c58f2" />
+              </linearGradient>
+              <linearGradient id="gAfi" gradientUnits="userSpaceOnUse" x1="640" y1="200" x2="820" y2="380">
+                <stop offset="0" stop-color="#4fd2ff" stop-opacity=".0" />
+                <stop offset="1" stop-color="#9ae8ff" stop-opacity=".75" />
+              </linearGradient>
+              <linearGradient id="gBi" gradientUnits="userSpaceOnUse" x1="560" y1="500" x2="980" y2="880">
+                <stop offset="0" stop-color="#2cbcff" />
+                <stop offset=".3" stop-color="#1773ff" />
+                <stop offset=".7" stop-color="#0a3bd6" />
+                <stop offset="1" stop-color="#0d57f0" />
+              </linearGradient>
+              <linearGradient id="gBti" gradientUnits="userSpaceOnUse" x1="560" y1="540" x2="995" y2="540">
+                <stop offset="0" stop-color="#3cc6ff" />
+                <stop offset="1" stop-color="#1a78ff" />
+              </linearGradient>
+              <linearGradient id="gS1i" gradientUnits="userSpaceOnUse" x1="480" y1="765" x2="480" y2="630">
+                <stop offset="0" stop-color="#46d0ff" />
+                <stop offset=".5" stop-color="#1e82ff" />
+                <stop offset="1" stop-color="#0a3fd6" />
+              </linearGradient>
+              <linearGradient id="gS2i" gradientUnits="userSpaceOnUse" x1="1125" y1="300" x2="990" y2="340">
+                <stop offset="0" stop-color="#52dcff" />
+                <stop offset=".5" stop-color="#1c7dff" />
+                <stop offset="1" stop-color="#0b3cd8" />
+              </linearGradient>
+              <linearGradient id="gShinei" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#fff" stop-opacity="0" />
+                <stop offset=".5" stop-color="#fff" stop-opacity=".8" />
+                <stop offset="1" stop-color="#fff" stop-opacity="0" />
+              </linearGradient>
+              <!-- shapes -->
+              <path
+                id="pAi"
+                d="M632,168 L910,318 L775,388 L632,312 L450,412 L450,698 L330,630 Q300,612 300,585 L300,430 Q300,375 352,326 Z"
+                />
+              <path
+                id="pBi"
+                d="M680,483 L995,483 L995,665 Q995,692 968,712 L632,930 L350,770 L532,730 L632,782 L820,672 L820,592 L560,592 Z"
+                />
+              <path
+                id="pS1i"
+                d="M285,545 C215,590 165,650 180,700 C200,755 330,760 470,728 C600,698 700,650 768,607 C690,632 590,664 470,690 C380,708 280,725 240,692 C215,668 235,600 285,545 Z"
+                />
+              <path
+                id="pS2i"
+                d="M820,247 C900,228 1020,222 1080,250 C1135,278 1135,330 1100,375 C1060,425 1000,455 925,470 C985,432 1030,392 1042,340 C1052,290 1010,262 960,250 C910,242 860,242 820,247 Z"
+                />
+              <clipPath id="clipAlli">
+                <use href="#pAi" />
+                <use href="#pBi" />
+                <use href="#pS1i" />
+                <use href="#pS2i" />
+              </clipPath>
+              <clipPath id="clipSwi">
+                <use href="#pS1i" />
+                <use href="#pS2i" />
+              </clipPath>
+              <mask id="mS1i" maskUnits="userSpaceOnUse" x="100" y="100" width="1100" height="900">
+                <path
+                  class="mk m1"
+                  pathLength="1"
+                  stroke-width="120"
+                  d="M262,562 C190,622 150,690 215,722 C300,752 450,714 560,682 C660,652 735,626 795,596"
+                  />
+              </mask>
+              <mask id="mS2i" maskUnits="userSpaceOnUse" x="100" y="100" width="1100" height="900">
+                <path
+                  class="mk m2"
+                  pathLength="1"
+                  stroke-width="100"
+                  d="M800,250 C910,222 1030,232 1085,280 C1120,315 1085,400 915,476"
+                  />
+              </mask>
+            </defs>
+            <!-- faint blueprint of the whole mark -->
+            <use class="ghost" href="#pAi" />
+            <use class="ghost" href="#pBi" />
+            <use class="ghost" href="#pS1i" />
+            <use class="ghost" href="#pS2i" />
+            <!-- G, lower-right piece -->
+            <g class="fb">
+              <use href="#pBi" fill="url(#gBi)" />
+              <path d="M680,483 L995,483 L820,592 L560,592 Z" fill="url(#gBti)" />
+            </g>
+            <!-- G, upper-left piece -->
+            <g class="fa">
+              <use href="#pAi" fill="url(#gAi)" />
+              <path
+                d="M300,430 L450,412 L450,698 L330,630 Q300,612 300,585 Z"
+                fill="url(#gAsi)"
+                opacity=".92"
+                />
+              <path
+                d="M305,600 C305,520 380,455 450,432 L450,472 C392,500 345,560 325,612 Z"
+                fill="#2a86ff"
+                opacity=".55"
+                />
+              <path d="M640,235 L870,322 L775,388 L632,312 Z" fill="url(#gAfi)" />
+            </g>
+            <!-- orbit swooshes -->
+            <use href="#pS1i" fill="url(#gS1i)" mask="url(#mS1i)" />
+            <use href="#pS2i" fill="url(#gS2i)" mask="url(#mS2i)" />
+            <!-- drawn outlines -->
+            <use class="tr" href="#pAi" />
+            <use class="tr" href="#pBi" />
+            <use class="tr" href="#pS1i" />
+            <use class="tr" href="#pS2i" />
+            <!-- light running along the orbits -->
+            <g clip-path="url(#clipSwi)">
+              <path
+                class="run r1"
+                pathLength="1"
+                stroke-width="30"
+                d="M262,562 C190,622 150,690 215,722 C300,752 450,714 560,682 C660,652 735,626 795,596"
+                />
+              <path
+                class="run r2"
+                pathLength="1"
+                stroke-width="26"
+                d="M800,250 C910,222 1030,232 1085,280 C1120,315 1085,400 915,476"
+                />
+            </g>
+            <!-- shine across the whole mark -->
+            <g clip-path="url(#clipAlli)">
+              <rect class="shine" x="-200" y="100" width="150" height="900" fill="url(#gShinei)" />
+            </g>
+            <!-- sparkles -->
+            <g transform="translate(1088,266) scale(26)">
+              <path class="sp s1" d="M0,-1 Q.08,-.08 1,0 Q.08,.08 0,1 Q-.08,.08 -1,0 Q-.08,-.08 0,-1Z" />
+            </g>
+            <g transform="translate(212,704) scale(22)">
+              <path class="sp s2" d="M0,-1 Q.08,-.08 1,0 Q.08,.08 0,1 Q-.08,.08 -1,0 Q-.08,-.08 0,-1Z" />
+            </g>
+            <g transform="translate(900,318) scale(18)">
+              <path class="sp s3" d="M0,-1 Q.08,-.08 1,0 Q.08,.08 0,1 Q-.08,.08 -1,0 Q-.08,-.08 0,-1Z" />
+            </g>
+          </svg>
+        </div>
+        <div class="wordmark" role="img" aria-label="Gealdo">
+          <span style="--i:0" aria-hidden="true">G</span>
+          <span style="--i:1" aria-hidden="true">e</span>
+          <span style="--i:2" aria-hidden="true">a</span>
+          <span style="--i:3" aria-hidden="true">l</span>
+          <span style="--i:4" aria-hidden="true">d</span>
+          <span style="--i:5" aria-hidden="true">o</span>
+        </div>
+      </div>
+    </div>
+    <div id="toast-root" aria-live="polite"></div>
+    <!-- Navigation Bar -->
+    <header class="bg-white/95 backdrop-blur border-b border-slate-200 fixed top-0 inset-x-0 z-40 shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 grid grid-cols-[auto_1fr_auto] items-center gap-3 relative">
+        <div class="flex items-center space-x-3 justify-self-start">
+          <button
+            onclick="toggleNavDrawer()"
+            class="p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100
+              smooth-trans focus:outline-none flex items-center space-x-1 border
+              border-slate-200"
+            title="Buka Bilah Navigasi Menu Fitur">
+            <i class="w-5 h-5" data-lucide="menu"></i>
+            <span class="text-xs font-semibold hidden 2xl:inline">Menu Fitur</span>
+          </button>
+          <div
+            class="flex items-center space-x-1 cursor-pointer"
+            onclick="router.navigate('landing')"
+            role="link"
+            tabindex="0"
+            aria-label="Gealdo, ke beranda"
+            onkeydown="if(event.key==='Enter')router.navigate('landing')">
+            <div id="gn-icon" aria-hidden="true">
+              <div class="aura"></div>
+              <div class="ring"></div>
+              <svg
+                class="emblem"
+                viewBox="150 140 1000 820"
+                role="img"
+                aria-label="Lambang Gealdo: huruf G heksagonal dengan dua garis orbit">
+                <defs>
+                  <linearGradient id="gAn" gradientUnits="userSpaceOnUse" x1="300" y1="470" x2="900" y2="330">
+                    <stop offset="0" stop-color="#0a49e4" />
+                    <stop offset=".45" stop-color="#1b78ff" />
+                    <stop offset="1" stop-color="#3dc8ff" />
+                  </linearGradient>
+                  <linearGradient id="gAsn" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="450" y2="0">
+                    <stop offset="0" stop-color="#0a38c8" />
+                    <stop offset="1" stop-color="#0c58f2" />
+                  </linearGradient>
+                  <linearGradient
+                    id="gAfn"
+                    gradientUnits="userSpaceOnUse"
+                    x1="640"
+                    y1="200"
+                    x2="820"
+                    y2="380">
+                    <stop offset="0" stop-color="#4fd2ff" stop-opacity=".0" />
+                    <stop offset="1" stop-color="#9ae8ff" stop-opacity=".75" />
+                  </linearGradient>
+                  <linearGradient id="gBn" gradientUnits="userSpaceOnUse" x1="560" y1="500" x2="980" y2="880">
+                    <stop offset="0" stop-color="#2cbcff" />
+                    <stop offset=".3" stop-color="#1773ff" />
+                    <stop offset=".7" stop-color="#0a3bd6" />
+                    <stop offset="1" stop-color="#0d57f0" />
+                  </linearGradient>
+                  <linearGradient
+                    id="gBtn"
+                    gradientUnits="userSpaceOnUse"
+                    x1="560"
+                    y1="540"
+                    x2="995"
+                    y2="540">
+                    <stop offset="0" stop-color="#3cc6ff" />
+                    <stop offset="1" stop-color="#1a78ff" />
+                  </linearGradient>
+                  <linearGradient
+                    id="gS1n"
+                    gradientUnits="userSpaceOnUse"
+                    x1="480"
+                    y1="765"
+                    x2="480"
+                    y2="630">
+                    <stop offset="0" stop-color="#46d0ff" />
+                    <stop offset=".5" stop-color="#1e82ff" />
+                    <stop offset="1" stop-color="#0a3fd6" />
+                  </linearGradient>
+                  <linearGradient
+                    id="gS2n"
+                    gradientUnits="userSpaceOnUse"
+                    x1="1125"
+                    y1="300"
+                    x2="990"
+                    y2="340">
+                    <stop offset="0" stop-color="#52dcff" />
+                    <stop offset=".5" stop-color="#1c7dff" />
+                    <stop offset="1" stop-color="#0b3cd8" />
+                  </linearGradient>
+                  <linearGradient id="gShinen" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#fff" stop-opacity="0" />
+                    <stop offset=".5" stop-color="#fff" stop-opacity=".8" />
+                    <stop offset="1" stop-color="#fff" stop-opacity="0" />
+                  </linearGradient>
+                  <!-- shapes -->
+                  <path
+                    id="pAn"
+                    d="M632,168 L910,318 L775,388 L632,312 L450,412 L450,698 L330,630 Q300,612 300,585 L300,430 Q300,375 352,326 Z"
+                    />
+                  <path
+                    id="pBn"
+                    d="M680,483 L995,483 L995,665 Q995,692 968,712 L632,930 L350,770 L532,730 L632,782 L820,672 L820,592 L560,592 Z"
+                    />
+                  <path
+                    id="pS1n"
+                    d="M285,545 C215,590 165,650 180,700 C200,755 330,760 470,728 C600,698 700,650 768,607 C690,632 590,664 470,690 C380,708 280,725 240,692 C215,668 235,600 285,545 Z"
+                    />
+                  <path
+                    id="pS2n"
+                    d="M820,247 C900,228 1020,222 1080,250 C1135,278 1135,330 1100,375 C1060,425 1000,455 925,470 C985,432 1030,392 1042,340 C1052,290 1010,262 960,250 C910,242 860,242 820,247 Z"
+                    />
+                  <clipPath id="clipAlln">
+                    <use href="#pAn" />
+                    <use href="#pBn" />
+                    <use href="#pS1n" />
+                    <use href="#pS2n" />
+                  </clipPath>
+                  <clipPath id="clipSwn">
+                    <use href="#pS1n" />
+                    <use href="#pS2n" />
+                  </clipPath>
+                  <mask id="mS1n" maskUnits="userSpaceOnUse" x="100" y="100" width="1100" height="900">
+                    <path
+                      class="mk m1"
+                      pathLength="1"
+                      stroke-width="120"
+                      d="M262,562 C190,622 150,690 215,722 C300,752 450,714 560,682 C660,652 735,626 795,596"
+                      />
+                  </mask>
+                  <mask id="mS2n" maskUnits="userSpaceOnUse" x="100" y="100" width="1100" height="900">
+                    <path
+                      class="mk m2"
+                      pathLength="1"
+                      stroke-width="100"
+                      d="M800,250 C910,222 1030,232 1085,280 C1120,315 1085,400 915,476"
+                      />
+                  </mask>
+                </defs>
+                <!-- faint blueprint of the whole mark -->
+                <use class="ghost" href="#pAn" />
+                <use class="ghost" href="#pBn" />
+                <use class="ghost" href="#pS1n" />
+                <use class="ghost" href="#pS2n" />
+                <!-- G, lower-right piece -->
+                <g class="fb">
+                  <use href="#pBn" fill="url(#gBn)" />
+                  <path d="M680,483 L995,483 L820,592 L560,592 Z" fill="url(#gBtn)" />
+                </g>
+                <!-- G, upper-left piece -->
+                <g class="fa">
+                  <use href="#pAn" fill="url(#gAn)" />
+                  <path
+                    d="M300,430 L450,412 L450,698 L330,630 Q300,612 300,585 Z"
+                    fill="url(#gAsn)"
+                    opacity=".92"
+                    />
+                  <path
+                    d="M305,600 C305,520 380,455 450,432 L450,472 C392,500 345,560 325,612 Z"
+                    fill="#2a86ff"
+                    opacity=".55"
+                    />
+                  <path d="M640,235 L870,322 L775,388 L632,312 Z" fill="url(#gAfn)" />
+                </g>
+                <!-- orbit swooshes -->
+                <use href="#pS1n" fill="url(#gS1n)" mask="url(#mS1n)" />
+                <use href="#pS2n" fill="url(#gS2n)" mask="url(#mS2n)" />
+                <!-- drawn outlines -->
+                <use class="tr" href="#pAn" />
+                <use class="tr" href="#pBn" />
+                <use class="tr" href="#pS1n" />
+                <use class="tr" href="#pS2n" />
+                <!-- light running along the orbits -->
+                <g clip-path="url(#clipSwn)">
+                  <path
+                    class="run r1"
+                    pathLength="1"
+                    stroke-width="30"
+                    d="M262,562 C190,622 150,690 215,722 C300,752 450,714 560,682 C660,652 735,626 795,596"
+                    />
+                  <path
+                    class="run r2"
+                    pathLength="1"
+                    stroke-width="26"
+                    d="M800,250 C910,222 1030,232 1085,280 C1120,315 1085,400 915,476"
+                    />
+                </g>
+                <!-- shine across the whole mark -->
+                <g clip-path="url(#clipAlln)">
+                  <rect class="shine" x="-200" y="100" width="150" height="900" fill="url(#gShinen)" />
+                </g>
+                <!-- sparkles -->
+                <g transform="translate(1088,266) scale(26)">
+                  <path class="sp s1" d="M0,-1 Q.08,-.08 1,0 Q.08,.08 0,1 Q-.08,.08 -1,0 Q-.08,-.08 0,-1Z" />
+                </g>
+                <g transform="translate(212,704) scale(22)">
+                  <path class="sp s2" d="M0,-1 Q.08,-.08 1,0 Q.08,.08 0,1 Q-.08,.08 -1,0 Q-.08,-.08 0,-1Z" />
+                </g>
+                <g transform="translate(900,318) scale(18)">
+                  <path class="sp s3" d="M0,-1 Q.08,-.08 1,0 Q.08,.08 0,1 Q-.08,.08 -1,0 Q-.08,-.08 0,-1Z" />
+                </g>
+              </svg>
+            </div>
+            <div id="gn-word" role="img" aria-label="Gealdo">
+              <div class="wordmark">
+                <span style="--i:0" aria-hidden="true">G</span>
+                <span style="--i:1" aria-hidden="true">e</span>
+                <span style="--i:2" aria-hidden="true">a</span>
+                <span style="--i:3" aria-hidden="true">l</span>
+                <span style="--i:4" aria-hidden="true">d</span>
+                <span style="--i:5" aria-hidden="true">o</span>
+              </div>
+              <canvas id="gn-fx" aria-hidden="true"></canvas>
+            </div>
+          </div>
+        </div>
+        <nav class="hidden xl:flex items-center justify-self-center gap-0.5 text-xs font-medium text-slate-600">
+          <button
+            data-nav="landing"
+            onclick="router.navigate('landing')"
+            class="px-2 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900 smooth-trans flex
+              items-center space-x-1">
+            <i class="w-3.5 h-3.5" data-lucide="home"></i>
+            <span>Beranda</span>
+          </button>
+          <button
+            data-nav="dashboard"
+            onclick="router.navigate('dashboard')"
+            class="px-2 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900 smooth-trans flex
+              items-center space-x-1">
+            <i class="w-3.5 h-3.5" data-lucide="layout-dashboard"></i>
+            <span>Dashboard</span>
+          </button>
+          <button
+            data-nav="modules"
+            onclick="router.navigate('modules')"
+            class="px-2 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900 smooth-trans flex
+              items-center space-x-1">
+            <i class="w-3.5 h-3.5" data-lucide="book-open"></i>
+            <span>Materi</span>
+          </button>
+          <button
+            data-nav="practice"
+            onclick="router.navigate('practice')"
+            class="px-2 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900 smooth-trans flex
+              items-center space-x-1">
+            <i class="w-3.5 h-3.5" data-lucide="pen-tool"></i>
+            <span>Latihan</span>
+          </button>
+          <button
+            data-nav="chat"
+            onclick="router.navigate('chat')"
+            class="px-2 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900 smooth-trans flex
+              items-center space-x-1">
+            <i class="w-3.5 h-3.5" data-lucide="message-square"></i>
+            <span>Forum</span>
+          </button>
+          <button
+            data-nav="pdfsummarizer"
+            onclick="router.navigate('pdfsummarizer')"
+            class="px-2 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900 smooth-trans flex
+              items-center space-x-1">
+            <i class="w-3.5 h-3.5" data-lucide="file-text"></i>
+            <span>PDF</span>
+          </button>
+          <button
+            data-nav="leaderboard"
+            onclick="router.navigate('leaderboard')"
+            class="px-2 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900 smooth-trans flex
+              items-center space-x-1">
+            <i class="w-3.5 h-3.5" data-lucide="trophy"></i>
+            <span>Papan Skor</span>
+          </button>
+          <button
+            data-nav="feedback"
+            onclick="router.navigate('feedback')"
+            class="px-2 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900 smooth-trans flex
+              items-center space-x-1"
+            title="Saran &amp; Kritik">
+            <i class="w-3.5 h-3.5" data-lucide="message-circle-heart"></i>
+            <span class="sr-only">Saran</span>
+          </button>
+          <button
+            data-nav="settings"
+            onclick="router.navigate('settings')"
+            class="px-2 py-1.5 rounded-md hover:bg-slate-100 hover:text-slate-900 smooth-trans flex items-center space-x-1"
+            title="Pengaturan">
+            <i class="w-3.5 h-3.5" data-lucide="settings"></i>
+            <span>Pengaturan</span>
+          </button>
+        </nav>
+        <div class="flex items-center space-x-2 justify-self-end col-start-3 shrink-0 whitespace-nowrap">
+          <div id="auth-nav-container"></div>
+        </div>
+      </div>
+    </header>
+    <!-- Slide-Out Navigation Drawer -->
+    <div id="nav-drawer" class="fixed inset-0 z-50 pointer-events-none">
+      <div
+        id="drawer-backdrop"
+        onclick="toggleNavDrawer()"
+        class="absolute inset-0 bg-slate-900/50 opacity-0 transition-opacity duration-300"></div>
+      <div
+        id="drawer-content"
+        class="absolute top-0 left-0 bottom-0 w-72 bg-white shadow-2xl p-6 flex flex-col
+          justify-between -translate-x-full drawer-slide pointer-events-auto border-r
+          border-slate-200 overflow-y-auto">
+        <div>
+          <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-6">
+            <div class="flex items-center space-x-2">
+              <div class="flex items-center">
+                <svg
+                  style="width:36px;height:auto;display:block"
+                  aria-hidden="true"
+                  viewBox="150 140 1000 820">
+                  <defs>
+                    <linearGradient
+                      id="gAd"
+                      gradientUnits="userSpaceOnUse"
+                      x1="300"
+                      y1="470"
+                      x2="900"
+                      y2="330">
+                      <stop offset="0" stop-color="#0a49e4" />
+                      <stop offset=".45" stop-color="#1b78ff" />
+                      <stop offset="1" stop-color="#3dc8ff" />
+                    </linearGradient>
+                    <linearGradient id="gAsd" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="450" y2="0">
+                      <stop offset="0" stop-color="#0a38c8" />
+                      <stop offset="1" stop-color="#0c58f2" />
+                    </linearGradient>
+                    <linearGradient
+                      id="gAfd"
+                      gradientUnits="userSpaceOnUse"
+                      x1="640"
+                      y1="200"
+                      x2="820"
+                      y2="380">
+                      <stop offset="0" stop-color="#4fd2ff" stop-opacity=".0" />
+                      <stop offset="1" stop-color="#9ae8ff" stop-opacity=".75" />
+                    </linearGradient>
+                    <linearGradient
+                      id="gBd"
+                      gradientUnits="userSpaceOnUse"
+                      x1="560"
+                      y1="500"
+                      x2="980"
+                      y2="880">
+                      <stop offset="0" stop-color="#2cbcff" />
+                      <stop offset=".3" stop-color="#1773ff" />
+                      <stop offset=".7" stop-color="#0a3bd6" />
+                      <stop offset="1" stop-color="#0d57f0" />
+                    </linearGradient>
+                    <linearGradient
+                      id="gBtd"
+                      gradientUnits="userSpaceOnUse"
+                      x1="560"
+                      y1="540"
+                      x2="995"
+                      y2="540">
+                      <stop offset="0" stop-color="#3cc6ff" />
+                      <stop offset="1" stop-color="#1a78ff" />
+                    </linearGradient>
+                    <linearGradient
+                      id="gS1d"
+                      gradientUnits="userSpaceOnUse"
+                      x1="480"
+                      y1="765"
+                      x2="480"
+                      y2="630">
+                      <stop offset="0" stop-color="#46d0ff" />
+                      <stop offset=".5" stop-color="#1e82ff" />
+                      <stop offset="1" stop-color="#0a3fd6" />
+                    </linearGradient>
+                    <linearGradient
+                      id="gS2d"
+                      gradientUnits="userSpaceOnUse"
+                      x1="1125"
+                      y1="300"
+                      x2="990"
+                      y2="340">
+                      <stop offset="0" stop-color="#52dcff" />
+                      <stop offset=".5" stop-color="#1c7dff" />
+                      <stop offset="1" stop-color="#0b3cd8" />
+                    </linearGradient>
+                    <linearGradient id="gShined" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#fff" stop-opacity="0" />
+                      <stop offset=".5" stop-color="#fff" stop-opacity=".8" />
+                      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+                    </linearGradient>
+                    <!-- shapes -->
+                    <path
+                      id="pAd"
+                      d="M632,168 L910,318 L775,388 L632,312 L450,412 L450,698 L330,630 Q300,612 300,585 L300,430 Q300,375 352,326 Z"
+                      />
+                    <path
+                      id="pBd"
+                      d="M680,483 L995,483 L995,665 Q995,692 968,712 L632,930 L350,770 L532,730 L632,782 L820,672 L820,592 L560,592 Z"
+                      />
+                    <path
+                      id="pS1d"
+                      d="M285,545 C215,590 165,650 180,700 C200,755 330,760 470,728 C600,698 700,650 768,607 C690,632 590,664 470,690 C380,708 280,725 240,692 C215,668 235,600 285,545 Z"
+                      />
+                    <path
+                      id="pS2d"
+                      d="M820,247 C900,228 1020,222 1080,250 C1135,278 1135,330 1100,375 C1060,425 1000,455 925,470 C985,432 1030,392 1042,340 C1052,290 1010,262 960,250 C910,242 860,242 820,247 Z"
+                      />
+                  </defs>
+                  <!-- faint blueprint of the whole mark -->
+                  <!-- G, lower-right piece -->
+                  <g class="fb">
+                    <use href="#pBd" fill="url(#gBd)" />
+                    <path d="M680,483 L995,483 L820,592 L560,592 Z" fill="url(#gBtd)" />
+                  </g>
+                  <!-- G, upper-left piece -->
+                  <g class="fa">
+                    <use href="#pAd" fill="url(#gAd)" />
+                    <path
+                      d="M300,430 L450,412 L450,698 L330,630 Q300,612 300,585 Z"
+                      fill="url(#gAsd)"
+                      opacity=".92"
+                      />
+                    <path
+                      d="M305,600 C305,520 380,455 450,432 L450,472 C392,500 345,560 325,612 Z"
+                      fill="#2a86ff"
+                      opacity=".55"
+                      />
+                    <path d="M640,235 L870,322 L775,388 L632,312 Z" fill="url(#gAfd)" />
+                  </g>
+                  <!-- orbit swooshes -->
+                  <use href="#pS1d" fill="url(#gS1d)" />
+                  <use href="#pS2d" fill="url(#gS2d)" />
+                  <!-- drawn outlines -->
+                  <!-- light running along the orbits -->
+                  <!-- shine across the whole mark -->
+                  <!-- sparkles -->
+                </svg>
+              </div>
+              <span class="font-bold text-slate-900 text-sm">Bilah Fitur Gealdo</span>
+            </div>
+            <button
+              onclick="toggleNavDrawer()"
+              class="p-1 rounded text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+              <i class="w-5 h-5" data-lucide="x"></i>
+            </button>
+          </div>
+          <div class="space-y-1">
+            <button
+              data-nav="landing"
+              onclick="drawerNavigate('landing')"
+              class="w-full text-left px-3 py-2.5 rounded-lg text-slate-700 hover:bg-blue-50
+                hover:text-blue-600 text-sm font-medium flex items-center space-x-3
+                transition-colors">
+              <i class="w-4 h-4" data-lucide="home"></i>
+              <span>Beranda Utama</span>
+            </button>
+            <button
+              data-nav="dashboard"
+              onclick="drawerNavigate('dashboard')"
+              class="w-full text-left px-3 py-2.5 rounded-lg text-slate-700 hover:bg-blue-50
+                hover:text-blue-600 text-sm font-medium flex items-center space-x-3
+                transition-colors">
+              <i class="w-4 h-4" data-lucide="layout-dashboard"></i>
+              <span>Analisis Belajar</span>
+            </button>
+            <button
+              data-nav="modules"
+              onclick="drawerNavigate('modules')"
+              class="w-full text-left px-3 py-2.5 rounded-lg text-slate-700 hover:bg-blue-50
+                hover:text-blue-600 text-sm font-medium flex items-center space-x-3
+                transition-colors">
+              <i class="w-4 h-4" data-lucide="book-open"></i>
+              <span>Modul Materi TKA</span>
+            </button>
+            <button
+              data-nav="practice"
+              onclick="drawerNavigate('practice')"
+              class="w-full text-left px-3 py-2.5 rounded-lg text-slate-700 hover:bg-blue-50
+                hover:text-blue-600 text-sm font-medium flex items-center space-x-3
+                transition-colors">
+              <i class="w-4 h-4" data-lucide="pen-tool"></i>
+              <span>Sesi Latihan Soal</span>
+            </button>
+            <button
+              data-nav="chat"
+              onclick="drawerNavigate('chat')"
+              class="w-full text-left px-3 py-2.5 rounded-lg text-slate-700 hover:bg-blue-50
+                hover:text-blue-600 text-sm font-medium flex items-center space-x-3
+                transition-colors">
+              <i class="w-4 h-4" data-lucide="message-square"></i>
+              <span>Komunitas Chat</span>
+            </button>
+            <button
+              data-nav="pdfsummarizer"
+              onclick="drawerNavigate('pdfsummarizer')"
+              class="w-full text-left px-3 py-2.5 rounded-lg text-slate-700 hover:bg-blue-50
+                hover:text-blue-600 text-sm font-medium flex items-center space-x-3
+                transition-colors">
+              <i class="w-4 h-4" data-lucide="file-text"></i>
+              <span>Perangkum PDF</span>
+            </button>
+            <button
+              data-nav="leaderboard"
+              onclick="drawerNavigate('leaderboard')"
+              class="w-full text-left px-3 py-2.5 rounded-lg text-slate-700 hover:bg-blue-50
+                hover:text-blue-600 text-sm font-medium flex items-center space-x-3
+                transition-colors">
+              <i class="w-4 h-4" data-lucide="trophy"></i>
+              <span>Papan Skor Performa</span>
+            </button>
+            <button
+              data-nav="developers"
+              onclick="drawerNavigate('developers')"
+              class="w-full text-left px-3 py-2.5 rounded-lg text-slate-700 hover:bg-blue-50
+                hover:text-blue-600 text-sm font-medium flex items-center space-x-3
+                transition-colors">
+              <i class="w-4 h-4" data-lucide="id-card"></i>
+              <span>Tim Developer</span>
+            </button>
+            <button
+              data-nav="feedback"
+              onclick="drawerNavigate('feedback')"
+              class="w-full text-left px-3 py-2.5 rounded-lg text-slate-700 hover:bg-blue-50
+                hover:text-blue-600 text-sm font-medium flex items-center space-x-3
+                transition-colors">
+              <i class="w-4 h-4" data-lucide="message-circle-heart"></i>
+              <span>Saran &amp; Kritik</span>
+              <span class="ml-auto text-[10px] font-bold px-1.5 py-0.5 rounded bg-blue-600 text-white">BARU</span>
+            </button>
+          </div>
+        </div>
+        <div class="pt-4 mt-6 border-t border-slate-200 text-xs text-slate-500">
+          <p class="font-semibold text-slate-700">GEALDO 1.0</p>
+          <p class="mt-0.5">Sistem Pembelajaran Adaptif</p>
+        </div>
+      </div>
+    </div>
+    <!-- Main Content Area -->
+    <main id="app-root" class="flex-1 flex flex-col"></main>
+    <!-- Footer -->
+    <footer class="gz-footer">
+      <div class="gz-footer-in">
+        <details class="gz-about" id="gz-about">
+          <summary>Tentang Web Ini</summary>
+          <div class="gz-about-grid" data-nolang>
+            <div>
+              <h4>Gambaran umum</h4>
+              <p>GEALDO membantu siswa SMP menyiapkan diri untuk TKA. Saat ini materi yang tersedia adalah Matematika, sedangkan Bahasa Indonesia sedang disiapkan. Data belajar disimpan secara lokal di browser ini.</p>
+            </div>
+            <div>
+              <h4>Cara kerja fitur</h4>
+              <dl>
+                <dt>Materi</dt><dd>Tiap topik berisi ringkasan konsep, contoh soal dengan pembahasan langkah demi langkah, dan tes uji coba.</dd>
+                <dt>Tes Diagnostik</dt><dd>Berdurasi 70 menit dan semua soal harus terjawab sebelum dikumpulkan. Setelah waktu habis, jawaban harus dikumpulkan dalam 1 menit 50 detik, lalu dikumpulkan otomatis. Berpindah tab atau meninggalkan halaman mengulang tes dengan soal baru.</dd>
+                <dt>Latihan</dt><dd>Pilih topik atau simulasi TKA 20 soal. Pembahasan muncul setelah menjawab, dan soal yang pernah salah diulang pada hari ke-1, 3, dan 7.</dd>
+                <dt>Analisis Belajar</dt><dd>Menampilkan akurasi per topik, sebaran kesalahan, dan rangkuman jawaban salah.</dd>
+                <dt>Perangkum PDF</dt><dd>Unggah dokumen PDF untuk diringkas, lalu jadikan latihan soal.</dd>
+                <dt>Komunitas, Papan Skor, Saran</dt><dd>Masuk dengan Google untuk memberi like dan mengirim saran.</dd>
+              </dl>
+            </div>
+            <div>
+              <h4>Pintasan keyboard saat tes</h4>
+              <dl class="gz-keys">
+                <dt><kbd>A</kbd>–<kbd>D</kbd> atau <kbd>1</kbd>–<kbd>4</kbd></dt><dd>Pilih jawaban</dd>
+                <dt><kbd>Enter</kbd> atau <kbd>Panah kanan</kbd></dt><dd>Soal berikutnya</dd>
+                <dt><kbd>Panah kiri</kbd></dt><dd>Soal sebelumnya</dd>
+                <dt><kbd>S</kbd></dt><dd>Lewati soal</dd>
+                <dt><kbd>Ctrl</kbd> + <kbd>Enter</kbd></dt><dd>Kumpulkan jawaban</dd>
+              </dl>
+            </div>
+            <div class="gz-about-wide">
+              <div class="gz-about-art" aria-hidden="true"><svg viewBox="0 0 440 380" class="gg-sheet">
+                                    <g class="gg-page"><rect x="20" y="24" width="388" height="330" rx="10"/><rect class="gg-page2" x="34" y="14" width="388" height="330" rx="10"/></g>
+                                    <path class="gg-grid" d="M34 70H408M34 116H408M34 162H408M34 208H408M34 254H408M34 300H408M80 24V354M126 24V354M172 24V354M218 24V354M264 24V354M310 24V354M356 24V354"/>
+                                    <path class="gg-tri" pathLength="1" d="M96 288V132L292 288Z"/>
+                                    <path class="gg-right" d="M96 266H118V288"/>
+                                    <path class="gg-arc" pathLength="1" d="M236 288A56 56 0 0 0 252 250"/>
+                                    <path class="gg-curve" pathLength="1" d="M200 120C240 118 262 98 290 84S352 62 392 50"/>
+                                    <circle class="gg-pt" cx="290" cy="84" r="5"/><circle class="gg-pt p2" cx="392" cy="50" r="5"/>
+                                    <text x="82" y="214" class="gg-lab">a</text><text x="176" y="316" class="gg-lab">b</text><text x="204" y="198" class="gg-lab">c</text>
+                                    <path class="gg-check" pathLength="1" d="M318 224l16 16 34-42"/>
+                                </svg></div>
+              <div>
+                <h4>Alur belajar</h4>
+                <ol class="gz-flow-list">
+                  <li><button type="button" onclick="router.navigate('onboarding')"><b>Tes Diagnostik</b><span>70 menit, semua soal harus terjawab.</span></button></li>
+                  <li><button type="button" onclick="router.navigate('modules')"><b>Materi</b><span>Ringkasan konsep, contoh soal, dan pembahasan langkah demi langkah.</span></button></li>
+                  <li><button type="button" onclick="router.navigate('practice')"><b>Latihan</b><span>Soal yang pernah salah diulang pada hari ke-1, 3, dan 7.</span></button></li>
+                  <li><button type="button" onclick="router.navigate('dashboard')"><b>Analisis Belajar</b><span>Akurasi per topik dan rangkuman jawaban salah.</span></button></li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </details>
+        <div class="gz-foot-bar">
+          <p>© 2026 GEALDO. Platform Pembelajaran Adaptif untuk SMP.</p>
+          <div class="gz-foot-links">
+            <button
+              type="button"
+              onclick="alertModal('Kebijakan Privasi', 'Progres belajar disimpan di perangkat ini. Forum, papan skor, dan saran tersimpan di Firebase (Google) bila kamu masuk dengan Google. Fitur ringkasan PDF dapat mengirim teks ke layanan AI pihak ketiga, jadi jangan unggah dokumen pribadi. Kamu dapat mengunduh atau menghapus datamu di Pengaturan.')">Privasi</button>
+            <a href="https://whatsapp.com/channel/0029Vb8ujqW5Ejy0OoSTxQ3y" target="_blank" rel="noopener">Info</a>
+            <button type="button" onclick="triggerThanksEasterEgg()">Tentang Developer</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Custom Modal Container -->
+    <div
+      id="custom-modal"
+      class="fixed inset-0 modal-backdrop hidden z-[100001] flex items-center justify-center
+        p-4">
+      <div class="bg-white rounded-xl max-w-md w-full p-6 shadow-2xl card-3d border border-slate-200 animate-pop-in">
+        <h3 id="modal-title" class="text-lg font-bold text-slate-900 mb-2">Informasi</h3>
+        <p id="modal-body" class="text-sm text-slate-600 mb-6">Pesan sistem.</p>
+        <div class="flex justify-end space-x-3">
+          <button
+            id="modal-cancel"
+            class="hidden px-4 py-2 text-sm font-medium text-slate-700 bg-slate-100
+              hover:bg-slate-200 rounded-lg smooth-trans">Batal</button>
+          <button
+            id="modal-ok"
+            class="px-4 py-2 text-sm font-medium text-white bg-blue-600 hover:bg-blue-700
+              rounded-lg smooth-trans">Mengerti</button>
+        </div>
+      </div>
+    </div>
+    <script src="js/firebase/firebase-config.js"></script>
+<script src="js/tampilan/data-developer.js"></script>
+    <script src="js/kerangka/utilitas.js"></script>
+<script src="js/kerangka/suara.js"></script>
+<script src="js/kerangka/drawer.js"></script>
+<script src="js/fungsi/state.js"></script>
+<script src="js/kerangka/modal.js"></script>
+<script src="js/kerangka/router.js"></script>
+<script src="js/sistem/mulus.js"></script>
+<script src="js/soal/soal-bawaan.js"></script>
+<script src="js/soal/bank-soal.js"></script>
+<script src="js/fungsi/ai.js"></script>
+<script src="js/firebase/backend-firebase.js"></script>
+<script src="js/firebase/backend-pocketbase.js"></script>
+<script src="js/firebase/backend-lokal.js"></script>
+<script src="js/firebase/backend-akun.js"></script>
+<script src="js/firebase/backend-sistem.js"></script>
+<script src="js/fungsi/pengingat.js"></script>
+    <script src="js/fungsi/render-view.js"></script>
+<script src="js/fungsi/onboarding.js"></script>
+<script src="js/fungsi/tes.js"></script>
+<script src="js/fungsi/latihan.js"></script>
+<script src="js/fungsi/kuis.js"></script>
+<script src="js/fungsi/forum.js"></script>
+<script src="js/fungsi/pdf.js"></script>
+<script src="js/fungsi/papan-skor.js"></script>
+<script src="js/fungsi/pdf-ai.js"></script>
+<script src="js/fungsi/saran.js"></script>
+<script src="js/fungsi/developer-lanyard.js"></script>
+<script src="js/fungsi/mulai.js"></script>
+<script src="js/tampilan/beranda.js"></script>
+<script src="js/tampilan/onboarding.js"></script>
+<script src="js/tampilan/tes.js"></script>
+<script src="js/tampilan/dashboard.js"></script>
+<script src="js/tampilan/modul.js"></script>
+<script src="js/tampilan/latihan.js"></script>
+<script src="js/tampilan/kuis.js"></script>
+<script src="js/tampilan/forum.js"></script>
+<script src="js/tampilan/pdf.js"></script>
+<script src="js/tampilan/papan-skor.js"></script>
+<script src="js/tampilan/saran.js"></script>
+<script src="js/tampilan/developer.js"></script>
+    <script src="js/kerangka/gerak.js"></script>
+    <script src="js/fungsi/dashboard-grafik.js"></script>
+    <script src="js/kerangka/logo-loader.js"></script>
+  <!-- GEALDO PATCH: tempel seluruh isi file ini tepat sebelum </body> (setelah script terakhir) -->
+<link rel="stylesheet" href="css/kartu-inset.css">
+
+<script src="js/soal/pembahasan-matematika.js"></script>
+<script src="js/kerangka/bahasa-inggris.js"></script>
+
+<!-- GEALDO PATCH v2 · Animasi pembahasan bertahap + profil (username & foto) -->
+<link rel="stylesheet" href="css/pembahasan-animasi.css">
+<script src="js/fungsi/pembahasan-animasi.js"></script>
+
+<!-- GEALDO PATCH v3 · materi, soal HOTS, URL, tes terkunci, diagram & pembahasan baru -->
+<link rel="stylesheet" href="css/pembahasan.css">
+<link rel="stylesheet" href="css/pembahasan-ringkas.css">
+<script src="js/fungsi/pembahasan-contoh.js"></script>
+
+<link rel="stylesheet" href="css/antarmuka-minimal.css">
+<script src="js/fungsi/pecahan-pangkat.js"></script>
+<script src="js/soal/soal-cerita-excel.js"></script>
+<script src="js/soal/soal-kustom-data.js"></script>
+<script src="js/soal/soal-kustom.js"></script>
+<script src="js/soal/soal-json.js"></script>
+<script src="js/kerangka/keamanan.js"></script>
+<link rel="stylesheet" href="css/dashboard-grafik.css">
+<script src="js/fungsi/analisis-belajar.js"></script>
+
+<link rel="stylesheet" href="css/header.css">
+<script src="js/firebase/admin-config.js"></script>
+<script src="js/fungsi/admin.js"></script>
+
+<script src="js/kerangka/header-fit.js"></script>
+
+<link rel="stylesheet" href="css/forum.css">
+<script src="js/firebase/username.js"></script>
+
+<!-- GEALDO PATCH v6 · ID seragam, admin ramah HP, pembahasan teks, lihat foto profil -->
+<link rel="stylesheet" href="css/admin.css">
+<script src="js/fungsi/admin-tambahan.js"></script>
+
+<!-- GEALDO · tema sketsa pensil -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="sk-rough" x="-3%" y="-10%" width="106%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3.8"/></filter></defs></svg>
+
+<script src="js/fungsi/papan-skor-tema.js"></script>
+
+<script src="js/fungsi/materi-extra.js"></script>
+
+
+<script src="js/fungsi/tema.js"></script>
+<link rel="stylesheet" href="css/penyempurnaan.css">
+<script src="js/fungsi/penyempurnaan.js"></script>
+<link rel="stylesheet" href="css/responsif.css">
+<script src="js/fungsi/responsif.js"></script>
+<link rel="stylesheet" href="css/pembahasan-tombol.css">
+<script src="js/fungsi/pembahasan-keyboard.js"></script>
+<link rel="stylesheet" href="css/koordinat-cetak.css">
+<script src="js/fungsi/koordinat.js"></script>
+<link rel="stylesheet" href="css/daftar-soal.css">
+
+<!-- GEALDO PATCH · Agent Cursor (tur otomatis): tempel seluruh isi file ini tepat sebelum </body> (setelah script terakhir) -->
+
+
+
+<link rel="stylesheet" href="css/game-belajar.css">
+<script src="js/fungsi/game-belajar.js"></script>
+
+<link rel="stylesheet" href="css/jelajah.css">
+
+<script src="js/fungsi/jelajah.js"></script>
+
+<script src="js/fungsi/fitur-baru.js"></script>
+
+<!-- GEALDO · sistem baru (dipisah per file): notifikasi, blokir, perlindungan, admin, pembaruan -->
+<script src="js/sistem/notifikasi.js"></script>
+<script src="js/sistem/blokir.js"></script>
+<script src="js/sistem/perlindungan.js"></script>
+<script src="js/sistem/admin-keamanan.js"></script>
+<script src="js/sistem/pembaruan.js"></script>
+
+<link rel="stylesheet" href="css/tema-dasar.css">
+<link rel="stylesheet" href="css/tema-header.css">
+<link rel="stylesheet" href="css/tema-forum.css">
+<link rel="stylesheet" href="css/tema-kuis.css">
+<link rel="stylesheet" href="css/tema-gerak.css">
+<link rel="stylesheet" href="css/beranda.css"><!-- GEALDO · animasi bervariasi (harus paling akhir) -->
+<link rel="stylesheet" href="css/animasi-variasi.css">
+<script src="js/kerangka/animasi-variasi.js"></script>
+</body>
+</html>

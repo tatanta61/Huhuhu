@@ -1,0 +1,6 @@
+@keyframes gzrise{from{height:0}}
+.gz4-bar{animation:gzrise .9s cubic-bezier(.22,1,.36,1) both;border-radius:14px 14px 0 0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:8px;font-weight:800;width:100%}
+.gz4-sw{width:40px;height:22px;border-radius:99px;background:#d2d5da;position:relative;flex-shrink:0;transition:background .2s}
+.gz4-sw:after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+input:checked+.gz4-sw{background:rgb(var(--g-800))}input:checked+.gz4-sw:after{transform:translateX(18px)}
+@media (prefers-reduced-motion:reduce){.gz4-bar{animation:none}}

@@ -1,0 +1,40 @@
+/* GEALDO v8 · ramah semua perangkat, tanpa elemen meluber */
+html{scroll-padding-top:4.5rem;-webkit-tap-highlight-color:transparent}
+body{overflow-x:hidden;overscroll-behavior-y:none}
+#app-root *{min-width:0}
+#app-root p,#app-root h1,#app-root h2,#app-root h3,#app-root h4,#app-root li,#app-root td,#app-root th,#app-root label,#app-root span,#app-root button{overflow-wrap:anywhere}
+pre,code,kbd{max-width:100%;overflow-x:auto;white-space:pre-wrap;word-break:break-word}
+.overflow-x-auto,table{-webkit-overflow-scrolling:touch}
+/* tinggi layar HP: 100vh memotong konten di bawah bilah alamat */
+@supports (height:100dvh){
+  body[data-view="landing"] #app-root section:first-child{min-height:clamp(520px,calc(100dvh - 4rem),820px)}
+  #test-shell{min-height:calc(100dvh - 4rem)!important}
+}
+/* modal & toast tidak keluar layar */
+#custom-modal>div{max-height:calc(100dvh - 2rem);overflow-y:auto;overscroll-behavior:contain}
+#custom-modal{padding:max(1rem,env(safe-area-inset-top)) max(1rem,env(safe-area-inset-right)) max(1rem,env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left))}
+/* input 16px di HP agar iOS tidak zoom sendiri */
+@media (max-width:640px){
+  input,select,textarea{font-size:16px!important}
+  #modal-body{font-size:14px}
+  #custom-modal .flex.justify-end{flex-wrap:wrap;gap:.5rem}
+  #custom-modal .flex.justify-end>button{flex:1 1 120px;margin:0!important}
+}
+/* layar pendek / HP landscape */
+@media (max-height:480px) and (orientation:landscape){
+  body[data-view="landing"] #app-root section:first-child{min-height:0;padding-top:72px;padding-bottom:32px}
+  #custom-modal>div{padding:1rem}
+}
+/* layar sangat kecil */
+@media (max-width:360px){
+  body{font-size:15px}
+  #app-root section{padding-left:.75rem!important;padding-right:.75rem!important}
+  #gz7-top{right:8px;width:38px;height:38px}
+}
+/* layar sangat lebar: konten tidak melebar tak terbatas */
+@media (min-width:1920px){#app-root{max-width:1760px;margin-left:auto;margin-right:auto}}
+/* hemat gerak bagi yang memintanya */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+/* area sentuh nyaman di layar sentuh */
+@media (pointer:coarse){button,[role=button],[role=radio],select,summary{min-height:44px}}
+.gz-clamp{max-width:100%!important;box-sizing:border-box}

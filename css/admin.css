@@ -1,0 +1,38 @@
+/* ---------- Admin: kartu pengguna, tab bisa digeser, nyaman di HP ---------- */
+.gz-adm { padding-bottom: 24px; }
+.gz-tabs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 6px; margin: 0 -2px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.gz-tabs::-webkit-scrollbar { display: none; }
+.gz-tab { flex: 0 0 auto; min-height: 40px; padding: 0 16px; border-radius: 9999px; border: 1px solid #d2d5da; background: #fff; color: #3d424b; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.gz-tab.on { background: rgb(var(--g-700)); border-color: rgb(var(--g-700)); color: #fff; }
+.gz-abtn { min-height: 40px; padding: 0 14px; border-radius: 12px; border: 1px solid #d2d5da; background: #fff; color: #282b31; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.gz-abtn.gz-red { color: #dc2626; border-color: #fecaca; background: #fff5f5; }
+.gz-link { color: rgb(var(--g-700)); font-size: 12px; font-weight: 600; text-decoration: underline; }
+.gz-ugrid { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .gz-ugrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1200px) { .gz-ugrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.gz-ucard { background: #fff; border: 1px solid #e7e8eb; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.gz-uhead { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.gz-uname { font-size: 15px; font-weight: 700; color: #1a1c1f; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gz-usub { font-size: 12px; color: #6c7483; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gz-upts { text-align: center; background: rgb(var(--g-50)); border-radius: 12px; padding: 6px 12px; flex: 0 0 auto; }
+.gz-upts b { display: block; font-size: 18px; line-height: 1.1; color: rgb(var(--g-700)); }
+.gz-upts span { font-size: 10px; color: #6c7483; }
+.gz-ukv { display: grid; gap: 8px; margin: 0; }
+.gz-ukv > div { min-width: 0; }
+.gz-ukv dt { font-size: 11px; color: #9da4af; text-transform: uppercase; letter-spacing: .04em; }
+.gz-ukv dd { margin: 0; font-size: 13px; color: #282b31; overflow-wrap: anywhere; }
+.gz-mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px !important; color: #6c7483 !important; }
+.gz-uact { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.gz-uact .gz-abtn { flex: 1 1 120px; }
+@media (max-width: 640px) {
+  .gz-adm input, .gz-adm select, .gz-adm textarea { font-size: 16px !important; }
+  .gz-adm .grid-cols-3 > div { padding: 10px !important; }
+}
+
+/* ---------- Foto profil bisa diperbesar ---------- */
+img.rounded-full[src^="data:image"], img.rounded-full[src^="https"] { cursor: zoom-in; }
+header img.rounded-full, #gz-lb img { cursor: default; }
+#gz-lb { position: fixed; inset: 0; z-index: 9999; background: rgba(26,28,31,.82); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 16px; }
+#gz-lb img { max-width: min(92vw, 520px); max-height: 74vh; border-radius: 24px; object-fit: contain; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,.4); }
+#gz-lb .gz-lbn { color: #fff; font-weight: 700; font-size: 16px; text-align: center; max-width: 90vw; overflow-wrap: anywhere; }
+#gz-lb button { min-height: 44px; padding: 0 22px; border-radius: 9999px; background: #fff; color: #1a1c1f; font-weight: 700; font-size: 14px; border: 0; }

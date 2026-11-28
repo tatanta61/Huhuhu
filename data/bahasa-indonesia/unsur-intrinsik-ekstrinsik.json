@@ -1,0 +1,1024 @@
+{
+ "versi": 1,
+ "mapel": "bahasa-indonesia",
+ "tipe": "Unsur Intrinsik/Ekstrinsik",
+ "soal": [
+  {
+   "id": "idn-0087",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah kutipan cerpen berikut!\n\nMalam itu hujan turun deras. Raka duduk termenung di teras rumah neneknya, menunggu ayahnya yang tak kunjung pulang dari kota.\n\nLatar waktu pada kutipan tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Pagi hari",
+    "Siang hari",
+    "Malam hari",
+    "Sore hari"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Kata \"malam itu\" menunjukkan latar waktu."
+  },
+  {
+   "id": "idn-0088",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah kutipan cerpen berikut!\n\nMalam itu hujan turun deras. Raka duduk termenung di teras rumah neneknya, menunggu ayahnya yang tak kunjung pulang dari kota.\n\nLatar suasana pada kutipan tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Riang",
+    "Cemas dan sendu",
+    "Tegang karena perkelahian",
+    "Meriah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Hujan deras, termenung, dan menunggu ayah yang tak kunjung pulang menciptakan suasana cemas dan sendu."
+  },
+  {
+   "id": "idn-0089",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah kutipan berikut!\n\nKini Pak Hasan sudah menjadi pengusaha sukses. Ia teringat saat sepuluh tahun lalu masih menjadi pedagang asongan di terminal.\n\nTeknik penceritaan yang digunakan adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Sorot balik (flashback)",
+    "Alur maju murni",
+    "Dialog batin",
+    "Pembayangan"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Tokoh mengenang peristiwa masa lalu dalam alur cerita."
+  },
+  {
+   "id": "idn-0090",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Lina membagi bekal makan siangnya kepada temannya yang tidak membawa bekal, meski dirinya masih lapar.\n\nWatak tokoh Lina adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Pelit",
+    "Peduli dan dermawan",
+    "Sombong",
+    "Pemarah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Tindakan berbagi walau lapar menunjukkan kepedulian dan kedermawanan."
+  },
+  {
+   "id": "idn-0091",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Aku menatap langit sore itu. Hatiku berdebar menanti pengumuman kelulusan.\n\nSudut pandang yang digunakan adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Orang ketiga serba tahu",
+    "Orang pertama pelaku utama",
+    "Orang ketiga pengamat",
+    "Orang kedua"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kata ganti \"aku\" menunjukkan tokoh utama bercerita sendiri."
+  },
+  {
+   "id": "idn-0092",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Anto selalu menunda tugasnya hingga menjelang tenggat. Akhirnya ia gagal dalam ujian akhir.\n\nAmanat yang tepat adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Jangan menunda-nunda pekerjaan",
+    "Ujian akhir itu sulit",
+    "Belajarlah hanya saat ujian",
+    "Tugas sebaiknya dikerjakan orang lain"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Akibat kegagalan Anto menjadi pesan bagi pembaca agar tidak menunda pekerjaan."
+  },
+  {
+   "id": "idn-0093",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Sebuah cerita mengisahkan anak penjual koran yang tetap bersekolah dengan semangat meskipun hidup serba kekurangan.\n\nTema cerita tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Persahabatan",
+    "Perjuangan meraih pendidikan",
+    "Kisah cinta remaja",
+    "Petualangan di hutan"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Gagasan pokok cerita adalah perjuangan anak untuk tetap bersekolah."
+  },
+  {
+   "id": "idn-0094",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Berikut yang termasuk unsur ekstrinsik karya sastra adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Tokoh",
+    "Alur",
+    "Latar belakang pengarang",
+    "Latar"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Unsur ekstrinsik berada di luar karya, misalnya biografi pengarang dan kondisi masyarakat."
+  },
+  {
+   "id": "idn-0095",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda_kompleks",
+   "soal": "Pilihlah SEMUA unsur intrinsik karya sastra!",
+   "gambar": "",
+   "pilihan": [
+    "Tema",
+    "Biografi pengarang",
+    "Alur",
+    "Nilai sosial masyarakat saat karya dibuat"
+   ],
+   "jawaban": [
+    "A",
+    "C"
+   ],
+   "pembahasan": "Biografi pengarang dan kondisi masyarakat termasuk unsur ekstrinsik."
+  },
+  {
+   "id": "idn-0096",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Meskipun kaya, ia tidak pernah sombong dan selalu menolong tetangga yang kesulitan.\n\nNilai yang terkandung dalam kutipan tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Kerendahan hati dan kepedulian sosial",
+    "Kerja keras",
+    "Keserakahan",
+    "Kesetiaan pada negara"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Tidak sombong dan suka menolong menunjukkan kerendahan hati dan kepedulian sosial."
+  },
+  {
+   "id": "idn-0097",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Klimaks merupakan puncak konflik dalam sebuah alur cerita.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Klimaks adalah titik ketegangan tertinggi sebelum penyelesaian."
+  },
+  {
+   "id": "idn-0098",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Matahari tersenyum menyambut pagi\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Hiperbola",
+    "Personifikasi",
+    "Metafora",
+    "Ironi"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Benda mati (matahari) digambarkan bertingkah laku seperti manusia."
+  },
+  {
+   "id": "idn-0099",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Hatinya bimbang antara mengakui kesalahan atau diam saja.\n\nJenis konflik yang dialami tokoh adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Konflik batin",
+    "Konflik antartokoh",
+    "Konflik dengan alam",
+    "Konflik dengan masyarakat"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Pertentangan terjadi dalam diri tokoh sendiri."
+  },
+  {
+   "id": "idn-0100",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Sebuah novel menggambarkan tradisi sedekah bumi yang hidup dalam masyarakat Jawa. Gambaran tradisi tersebut termasuk ...",
+   "gambar": "",
+   "pilihan": [
+    "Unsur intrinsik berupa alur",
+    "Unsur intrinsik berupa tema",
+    "Unsur ekstrinsik berupa nilai budaya",
+    "Unsur intrinsik berupa amanat"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Nilai budaya masyarakat termasuk unsur ekstrinsik yang memengaruhi karya."
+  },
+  {
+   "id": "idn-0713",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Angin berbisik di telingaku.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "metafora",
+    "ironi",
+    "personifikasi",
+    "repetisi"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Kalimat tersebut menggunakan majas personifikasi."
+  },
+  {
+   "id": "idn-0714",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Angin berbisik di telingaku.\" menggunakan majas personifikasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas personifikasi."
+  },
+  {
+   "id": "idn-0715",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Angin berbisik di telingaku.\" menggunakan majas simile.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat personifikasi."
+  },
+  {
+   "id": "idn-0716",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Angin berbisik di telingaku.\" menggunakan majas sinekdoke pars pro toto.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat personifikasi."
+  },
+  {
+   "id": "idn-0717",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Angin berbisik di telingaku.\" menggunakan majas hiperbola.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat personifikasi."
+  },
+  {
+   "id": "idn-0718",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Tangisnya membanjiri seluruh kota.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sinekdoke pars pro toto",
+    "metafora",
+    "personifikasi",
+    "hiperbola"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Kalimat tersebut menggunakan majas hiperbola."
+  },
+  {
+   "id": "idn-0719",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Tangisnya membanjiri seluruh kota.\" menggunakan majas hiperbola.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas hiperbola."
+  },
+  {
+   "id": "idn-0720",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Tangisnya membanjiri seluruh kota.\" menggunakan majas simile.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat hiperbola."
+  },
+  {
+   "id": "idn-0721",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Tangisnya membanjiri seluruh kota.\" menggunakan majas litotes.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat hiperbola."
+  },
+  {
+   "id": "idn-0722",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Tangisnya membanjiri seluruh kota.\" menggunakan majas personifikasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat hiperbola."
+  },
+  {
+   "id": "idn-0723",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Dia adalah singa di arena debat.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "eufemisme",
+    "paradoks",
+    "metafora",
+    "hiperbola"
+   ],
+   "jawaban": "C",
+   "pembahasan": "Kalimat tersebut menggunakan majas metafora."
+  },
+  {
+   "id": "idn-0724",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Dia adalah singa di arena debat.\" menggunakan majas metafora.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas metafora."
+  },
+  {
+   "id": "idn-0725",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Dia adalah singa di arena debat.\" menggunakan majas hiperbola.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat metafora."
+  },
+  {
+   "id": "idn-0726",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Dia adalah singa di arena debat.\" menggunakan majas personifikasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat metafora."
+  },
+  {
+   "id": "idn-0727",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Dia adalah singa di arena debat.\" menggunakan majas simile.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat metafora."
+  },
+  {
+   "id": "idn-0728",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Wajahnya secerah bulan purnama.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "ironi",
+    "simile",
+    "paradoks",
+    "hiperbola"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kalimat tersebut menggunakan majas simile."
+  },
+  {
+   "id": "idn-0729",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Wajahnya secerah bulan purnama.\" menggunakan majas simile.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas simile."
+  },
+  {
+   "id": "idn-0730",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Wajahnya secerah bulan purnama.\" menggunakan majas litotes.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat simile."
+  },
+  {
+   "id": "idn-0731",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Wajahnya secerah bulan purnama.\" menggunakan majas hiperbola.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat simile."
+  },
+  {
+   "id": "idn-0732",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Wajahnya secerah bulan purnama.\" menggunakan majas antitesis.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat simile."
+  },
+  {
+   "id": "idn-0733",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Rapi sekali kamarmu, bajunya berserakan di lantai.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "personifikasi",
+    "hiperbola",
+    "litotes",
+    "ironi"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Kalimat tersebut menggunakan majas ironi."
+  },
+  {
+   "id": "idn-0734",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Rapi sekali kamarmu, bajunya berserakan di lantai.\" menggunakan majas ironi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas ironi."
+  },
+  {
+   "id": "idn-0735",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Rapi sekali kamarmu, bajunya berserakan di lantai.\" menggunakan majas antitesis.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat ironi."
+  },
+  {
+   "id": "idn-0736",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Rapi sekali kamarmu, bajunya berserakan di lantai.\" menggunakan majas simile.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat ironi."
+  },
+  {
+   "id": "idn-0737",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Rapi sekali kamarmu, bajunya berserakan di lantai.\" menggunakan majas personifikasi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat ironi."
+  },
+  {
+   "id": "idn-0738",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Mampirlah ke gubuk kami yang sederhana.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "litotes",
+    "paradoks",
+    "antitesis",
+    "ironi"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Kalimat tersebut menggunakan majas litotes."
+  },
+  {
+   "id": "idn-0739",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Mampirlah ke gubuk kami yang sederhana.\" menggunakan majas litotes.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas litotes."
+  },
+  {
+   "id": "idn-0740",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Mampirlah ke gubuk kami yang sederhana.\" menggunakan majas paradoks.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat litotes."
+  },
+  {
+   "id": "idn-0741",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Mampirlah ke gubuk kami yang sederhana.\" menggunakan majas simile.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat litotes."
+  },
+  {
+   "id": "idn-0742",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Mampirlah ke gubuk kami yang sederhana.\" menggunakan majas hiperbola.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat litotes."
+  },
+  {
+   "id": "idn-0743",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Ia merasa kesepian di tengah keramaian.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "paradoks",
+    "eufemisme",
+    "metafora",
+    "antitesis"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Kalimat tersebut menggunakan majas paradoks."
+  },
+  {
+   "id": "idn-0744",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Ia merasa kesepian di tengah keramaian.\" menggunakan majas paradoks.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas paradoks."
+  },
+  {
+   "id": "idn-0745",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Ia merasa kesepian di tengah keramaian.\" menggunakan majas eufemisme.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat paradoks."
+  },
+  {
+   "id": "idn-0746",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Ia merasa kesepian di tengah keramaian.\" menggunakan majas antitesis.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat paradoks."
+  },
+  {
+   "id": "idn-0747",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Ia merasa kesepian di tengah keramaian.\" menggunakan majas simile.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat paradoks."
+  },
+  {
+   "id": "idn-0748",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Aku rindu, aku rindu, aku sangat rindu padamu.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "eufemisme",
+    "litotes",
+    "simile",
+    "repetisi"
+   ],
+   "jawaban": "D",
+   "pembahasan": "Kalimat tersebut menggunakan majas repetisi."
+  },
+  {
+   "id": "idn-0749",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Aku rindu, aku rindu, aku sangat rindu padamu.\" menggunakan majas repetisi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas repetisi."
+  },
+  {
+   "id": "idn-0750",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Aku rindu, aku rindu, aku sangat rindu padamu.\" menggunakan majas litotes.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat repetisi."
+  },
+  {
+   "id": "idn-0751",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Aku rindu, aku rindu, aku sangat rindu padamu.\" menggunakan majas metafora.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat repetisi."
+  },
+  {
+   "id": "idn-0752",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Aku rindu, aku rindu, aku sangat rindu padamu.\" menggunakan majas eufemisme.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat repetisi."
+  },
+  {
+   "id": "idn-0753",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Sudah seminggu batang hidungnya tidak terlihat.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "sinekdoke pars pro toto",
+    "hiperbola",
+    "eufemisme",
+    "metafora"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Kalimat tersebut menggunakan majas sinekdoke pars pro toto."
+  },
+  {
+   "id": "idn-0754",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Sudah seminggu batang hidungnya tidak terlihat.\" menggunakan majas sinekdoke pars pro toto.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas sinekdoke pars pro toto."
+  },
+  {
+   "id": "idn-0755",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Sudah seminggu batang hidungnya tidak terlihat.\" menggunakan majas repetisi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat sinekdoke pars pro toto."
+  },
+  {
+   "id": "idn-0756",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Sudah seminggu batang hidungnya tidak terlihat.\" menggunakan majas paradoks.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat sinekdoke pars pro toto."
+  },
+  {
+   "id": "idn-0757",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Sudah seminggu batang hidungnya tidak terlihat.\" menggunakan majas metafora.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat sinekdoke pars pro toto."
+  },
+  {
+   "id": "idn-0758",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Tua muda, kaya miskin berkumpul di balai desa.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "simile",
+    "antitesis",
+    "hiperbola",
+    "metafora"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kalimat tersebut menggunakan majas antitesis."
+  },
+  {
+   "id": "idn-0759",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Tua muda, kaya miskin berkumpul di balai desa.\" menggunakan majas antitesis.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas antitesis."
+  },
+  {
+   "id": "idn-0760",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Tua muda, kaya miskin berkumpul di balai desa.\" menggunakan majas eufemisme.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat antitesis."
+  },
+  {
+   "id": "idn-0761",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Tua muda, kaya miskin berkumpul di balai desa.\" menggunakan majas simile.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat antitesis."
+  },
+  {
+   "id": "idn-0762",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Tua muda, kaya miskin berkumpul di balai desa.\" menggunakan majas litotes.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat antitesis."
+  },
+  {
+   "id": "idn-0763",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "pilihan_ganda",
+   "soal": "Majas yang terdapat pada kalimat \"Ayahnya telah berpulang ke rahmatullah.\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "eufemisme",
+    "personifikasi",
+    "antitesis",
+    "metafora"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Kalimat tersebut menggunakan majas eufemisme."
+  },
+  {
+   "id": "idn-0764",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Ayahnya telah berpulang ke rahmatullah.\" menggunakan majas eufemisme.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Benar, majas eufemisme."
+  },
+  {
+   "id": "idn-0765",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Ayahnya telah berpulang ke rahmatullah.\" menggunakan majas metafora.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat eufemisme."
+  },
+  {
+   "id": "idn-0766",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Ayahnya telah berpulang ke rahmatullah.\" menggunakan majas hiperbola.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat eufemisme."
+  },
+  {
+   "id": "idn-0767",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Unsur Intrinsik/Ekstrinsik",
+   "jenis": "benar_salah",
+   "soal": "Kalimat \"Ayahnya telah berpulang ke rahmatullah.\" menggunakan majas ironi.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Salah, majas yang tepat eufemisme."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+/* ---- header: papan nama dengan penggaris ---- */
+body header.fixed{background:rgb(var(--s))!important;border-bottom:2px solid var(--ink)!important;box-shadow:none!important}
+body header.fixed::after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:7px;pointer-events:none;
+  background:repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 10px),repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 50px);
+  background-size:100% 4px,100% 7px;background-repeat:no-repeat;opacity:.55}
+body header nav [data-nav]{border-radius:4px!important;font-weight:600;position:relative;color:var(--ink-2)}
+body header nav [data-nav]:hover{background:rgb(var(--g-50))!important;color:var(--ink)!important}
+body [data-nav][aria-current="page"]{background:transparent!important;color:var(--ink)!important}
+body header nav [data-nav][aria-current="page"]::after{content:"";position:absolute;left:8px;right:8px;bottom:-1px;height:3px;border-radius:2px;background:rgb(var(--hot));
+  animation:ggUnder .35s var(--ease-out) both;transform-origin:left}
+@keyframes ggUnder{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+#drawer-content{background:rgb(var(--s))!important;border-right:2px solid var(--ink)}
+#drawer-content [data-nav][aria-current="page"]{box-shadow:inset 3px 0 0 rgb(var(--hot));background:rgb(var(--g-50))!important;border-radius:0 6px 6px 0!important}
+#custom-modal>div{border:2px solid var(--ink)!important;box-shadow:6px 6px 0 rgba(27,42,74,.9)!important;border-radius:var(--r-md)!important;transform:none!important}
+.modal-backdrop{background-color:rgba(27,42,74,.55)!important;backdrop-filter:none!important}
+body footer,.gz-footer{background:rgb(var(--s))!important;border-top:2px solid var(--ink)!important}
+body footer summary{font-family:var(--f-display);font-weight:600}

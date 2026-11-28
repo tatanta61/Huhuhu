@@ -1,0 +1,183 @@
+/* ===== GEALDO · Minimal + Inset v3: palet asli krem + biru langit, kotak besar bergaya inset ===== */
+:root {
+  --ink: #2d3138;
+  --ink-2: rgb(var(--g-900));
+  --ink-3: #5a616e;
+  --cream-50: #FFFBEA;
+  --cream-100: #FBF4D8;
+  --cream-200: #F4E8BC;
+  --cream-300: #EBD79A;
+  --peach: #EBCB9A;
+  --card: #FFFBEA;
+  --line: rgb(var(--g-800) / .2);
+  --sky-50: rgb(var(--g-50));
+  --sky-100: rgb(var(--g-100));
+  --sky-300: rgb(var(--g-500));
+  --sky-500: rgb(var(--g-700));
+  --sky-600: rgb(var(--g-800));
+  --sky-700: rgb(var(--g-800));
+  --sky-800: rgb(var(--g-900));
+  --sky-900: #2d3138;
+  --well: #FBF4D8;
+  --inset: inset 6px 6px 14px rgba(21,28,25,.2), inset -6px -6px 14px rgba(255,255,255,.85);
+  --inset-sm: inset 3px 3px 7px rgba(21,28,25,.18), inset -3px -3px 7px rgba(255,255,255,.85);
+  --raise: 5px 5px 12px rgba(21,28,25,.16), -5px -5px 12px rgba(255,255,255,.8);
+  --raise-sm: 3px 3px 7px rgba(21,28,25,.14), -3px -3px 7px rgba(255,255,255,.8);
+  --shadow-1: none;
+  --shadow-2: var(--raise);
+}
+
+html,
+body {
+  background: var(--cream-100)!important;
+  color: var(--ink);
+}
+
+#gi { background: var(--cream-100)!important; }
+
+body header.fixed {
+  background: var(--cream-100)!important;
+  border-bottom: 0!important;
+  box-shadow: 0 8px 16px -10px rgba(21,28,25,.3)!important;
+}
+
+body footer {
+  background: var(--cream-100)!important;
+  border: 0!important;
+  box-shadow: inset 0 8px 14px -10px rgba(21,28,25,.25);
+}
+
+#drawer-content { background: var(--cream-100)!important; }
+
+body .shadow-sm,
+body .shadow-md,
+body .shadow-xl,
+body .shadow-2xl {
+  box-shadow: none!important;
+}
+
+.card-3d:hover { transform: none!important; }
+.hover-lift:hover { transform: translateY(-1px)!important; }
+
+/* --- KOTAK BESAR: efek masuk ke dalam (inset) --- */
+body #app-root .bg-white:is(.rounded-xl,.rounded-2xl,.rounded-3xl) {
+  background: var(--cream-100)!important;
+  border-color: transparent!important;
+  box-shadow: var(--inset)!important;
+}
+
+#custom-modal > div {
+  background: var(--cream-100)!important;
+  border: 0!important;
+  box-shadow: var(--raise)!important;
+}
+
+#results-overlay #res-panel {
+  background: var(--cream-100)!important;
+  box-shadow: var(--raise)!important;
+}
+
+#results-overlay #res-panel > div:first-child {
+  background: transparent!important;
+  border-bottom: 0!important;
+}
+
+#results-overlay .rounded-2xl.bg-white {
+  background: var(--cream-100)!important;
+  border-color: transparent!important;
+  box-shadow: var(--inset-sm)!important;
+}
+
+[style*="F4E8BC"] {
+  background: var(--cream-100)!important;
+  box-shadow: var(--inset-sm);
+}
+
+/* --- Elemen di dalam kotak besar: timbul (raised) --- */
+body #app-root .bg-slate-50.border:is(.rounded-xl,.rounded-2xl) {
+  background: var(--card)!important;
+  border-color: transparent!important;
+  box-shadow: var(--raise-sm)!important;
+}
+
+body input:not([type=checkbox]):not([type=file]):not([type=range]),
+body textarea,
+body select {
+  background: var(--card)!important;
+  border: 1px solid rgba(21,28,25,.08)!important;
+  border-radius: 12px;
+  box-shadow: none!important;
+}
+
+body input:focus,
+body textarea:focus,
+body select:focus {
+  box-shadow: 0 0 0 2px var(--sky-600)!important;
+}
+
+#question-text-box,
+#pdf-summary-output,
+#chat-messages-list {
+  background: transparent!important;
+  box-shadow: none!important;
+  padding: 0;
+}
+
+#pdf-summary-output {
+  padding: 16px;
+  background: var(--card)!important;
+  box-shadow: var(--raise-sm)!important;
+  border-radius: 16px;
+}
+
+#answer-options-container {
+  background: transparent!important;
+  box-shadow: none!important;
+  padding: 0;
+}
+
+#answer-options-container button {
+  background: var(--card)!important;
+  border-color: transparent!important;
+  box-shadow: var(--raise-sm)!important;
+}
+
+#answer-options-container button.border-blue-600 {
+  background: var(--sky-50)!important;
+  border-color: var(--sky-600)!important;
+  box-shadow: var(--inset-sm)!important;
+}
+
+#quiz-sheet [role=radio]:not(:disabled) {
+  background: var(--card)!important;
+  border-color: transparent!important;
+  box-shadow: var(--raise-sm)!important;
+}
+
+#quiz-sheet [role=radio]:not(:disabled):active {
+  box-shadow: var(--inset-sm)!important;
+}
+
+.bubble-other {
+  background: var(--card)!important;
+  border-color: transparent!important;
+  box-shadow: var(--raise-sm);
+}
+
+.toast {
+  background: var(--card)!important;
+  box-shadow: var(--raise)!important;
+}
+
+body #app-root .h-2.rounded-full.overflow-hidden,
+[style*="rgba(235,215,154"] {
+  background: var(--cream-200)!important;
+  box-shadow: var(--inset-sm);
+}
+
+/* --- Pembahasan bertingkat: hormati baris baru --- */
+#quiz-sheet article p.mt-1.text-slate-700,
+[style*="F4E8BC"] {
+  white-space: pre-line;
+  line-height: 1.7;
+}

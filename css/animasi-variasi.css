@@ -1,0 +1,181 @@
+/* =====================================================================
+   GEALDO · Animasi bervariasi. Muat PALING AKHIR (setelah tema-gerak.css & logo-loader.css).
+   Prinsip: tiap jenis elemen punya gerakan sendiri, dan elemen bersebelahan
+   tidak pernah memakai gerakan yang sama. Hanya transform/opacity/clip-path
+   (ringan, mulus). Dikendalikan js/kerangka/animasi-variasi.js
+   ===================================================================== */
+
+/* gerak lama yang seragam (semua kartu sama) dimatikan; digantikan sistem baru */
+.rv, .rv.rv-in { opacity: 1 !important; transform: none !important; transition: none !important; }
+
+/* ---------- sebelum tampil / saat tampil ---------- */
+.gzv-pre { opacity: 0 !important; }
+.gzv-go { animation-duration: var(--gzv-t, .75s); animation-delay: var(--gzv-d, 0ms); animation-timing-function: cubic-bezier(.2, .85, .25, 1); animation-fill-mode: both; }
+.gzv-go[data-gzv="slide-l"] { animation-name: gzv-slide-l; }
+.gzv-go[data-gzv="slide-r"] { animation-name: gzv-slide-r; }
+.gzv-go[data-gzv="flip-x"] { animation-name: gzv-flip-x; transform-origin: 50% 0; }
+.gzv-go[data-gzv="flip-y"] { animation-name: gzv-flip-y; }
+.gzv-go[data-gzv="zoom"] { animation-name: gzv-zoom; }
+.gzv-go[data-gzv="drop"] { animation-name: gzv-drop; }
+.gzv-go[data-gzv="tilt"] { animation-name: gzv-tilt; }
+.gzv-go[data-gzv="swing"] { animation-name: gzv-swing; transform-origin: 0 0; }
+.gzv-go[data-gzv="clip"] { animation-name: gzv-clip; }
+.gzv-go[data-gzv="blurup"] { animation-name: gzv-blurup; }
+.gzv-go[data-gzv="skew"] { animation-name: gzv-skew; }
+.gzv-go[data-gzv="risescale"] { animation-name: gzv-risescale; transform-origin: 0 100%; }
+.gzv-go[data-gzv="pop"] { animation-name: gzv-pop; }
+.gzv-go[data-gzv="bounce"] { animation-name: gzv-bounce; }
+.gzv-go[data-gzv="spinpop"] { animation-name: gzv-spinpop; }
+.gzv-go[data-gzv="stretch"] { animation-name: gzv-stretch; }
+.gzv-go[data-gzv="spin"] { animation-name: gzv-spin; }
+.gzv-go[data-gzv="roll"] { animation-name: gzv-roll; }
+.gzv-go[data-gzv="wobble"] { animation-name: gzv-wobble; }
+.gzv-go[data-gzv="zoomblur"] { animation-name: gzv-zoomblur; }
+.gzv-go[data-gzv="chip-pop"] { animation-name: gzv-chip-pop; }
+.gzv-go[data-gzv="chip-drop"] { animation-name: gzv-chip-drop; }
+.gzv-go[data-gzv="chip-swing"] { animation-name: gzv-chip-swing; transform-origin: 50% 0; }
+.gzv-go[data-gzv="row-l"] { animation-name: gzv-row-l; }
+.gzv-go[data-gzv="row-r"] { animation-name: gzv-row-r; }
+.gzv-go[data-gzv="bar"] { animation-name: gzv-bar; }
+.gzv-go[data-gzv="field-a"] { animation-name: gzv-field-a; }
+.gzv-go[data-gzv="field-b"] { animation-name: gzv-field-b; transform-origin: 0 50%; }
+
+/* kartu & blok besar */
+@keyframes gzv-slide-l { from { opacity: 0; transform: translateX(-56px); } to { opacity: 1; transform: none; } }
+@keyframes gzv-slide-r { from { opacity: 0; transform: translateX(56px); } to { opacity: 1; transform: none; } }
+@keyframes gzv-flip-x { from { opacity: 0; transform: perspective(720px) rotateX(-72deg) translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes gzv-flip-y { from { opacity: 0; transform: perspective(720px) rotateY(-64deg) scale(.94); } to { opacity: 1; transform: none; } }
+@keyframes gzv-zoom { 0% { opacity: 0; transform: scale(.72); } 62% { opacity: 1; transform: scale(1.045); } 100% { opacity: 1; transform: none; } }
+@keyframes gzv-drop { 0% { opacity: 0; transform: translateY(-46px); } 55% { opacity: 1; transform: translateY(9px); } 78% { transform: translateY(-4px); } 100% { opacity: 1; transform: none; } }
+@keyframes gzv-tilt { from { opacity: 0; transform: translateY(26px) rotate(-7deg); } to { opacity: 1; transform: none; } }
+@keyframes gzv-swing { 0% { opacity: 0; transform: rotate(-14deg) translateY(-16px); } 65% { opacity: 1; transform: rotate(3deg); } 100% { opacity: 1; transform: none; } }
+
+/* judul */
+@keyframes gzv-clip { from { opacity: .2; clip-path: inset(0 100% 0 0); } to { opacity: 1; clip-path: inset(0 0 0 0); } }
+@keyframes gzv-blurup { from { opacity: 0; filter: blur(9px); transform: translateY(20px); } to { opacity: 1; filter: blur(0); transform: none; } }
+@keyframes gzv-skew { from { opacity: 0; transform: translateX(-38px) skewX(-18deg); } to { opacity: 1; transform: none; } }
+@keyframes gzv-risescale { from { opacity: 0; transform: translateY(34px) scale(.9); } to { opacity: 1; transform: none; } }
+
+/* tombol */
+@keyframes gzv-pop { 0% { opacity: 0; transform: scale(.4); } 70% { opacity: 1; transform: scale(1.1); } 100% { opacity: 1; transform: none; } }
+@keyframes gzv-bounce { 0% { opacity: 0; transform: translateY(26px); } 55% { opacity: 1; transform: translateY(-9px); } 78% { transform: translateY(3px); } 100% { opacity: 1; transform: none; } }
+@keyframes gzv-spinpop { from { opacity: 0; transform: rotate(-24deg) scale(.6); } to { opacity: 1; transform: none; } }
+@keyframes gzv-stretch { 0% { opacity: 0; transform: scaleX(.45); } 65% { opacity: 1; transform: scaleX(1.08); } 100% { opacity: 1; transform: none; } }
+
+/* ikon & gambar */
+@keyframes gzv-spin { from { opacity: 0; transform: rotate(-200deg) scale(.3); } to { opacity: 1; transform: none; } }
+@keyframes gzv-roll { from { opacity: 0; transform: translateX(-28px) rotate(-140deg); } to { opacity: 1; transform: none; } }
+@keyframes gzv-wobble { 0% { opacity: 0; transform: scale(.5) rotate(14deg); } 45% { opacity: 1; transform: scale(1.08) rotate(-9deg); } 75% { transform: rotate(4deg); } 100% { opacity: 1; transform: none; } }
+@keyframes gzv-zoomblur { from { opacity: 0; filter: blur(6px); transform: scale(1.8); } to { opacity: 1; filter: blur(0); transform: none; } }
+
+/* lencana / chip */
+@keyframes gzv-chip-pop { from { opacity: 0; transform: scale(0) rotate(12deg); } to { opacity: 1; transform: none; } }
+@keyframes gzv-chip-drop { 0% { opacity: 0; transform: translateY(-16px); } 60% { opacity: 1; transform: translateY(3px); } 100% { opacity: 1; transform: none; } }
+@keyframes gzv-chip-swing { 0% { opacity: 0; transform: rotate(-35deg); } 60% { opacity: 1; transform: rotate(8deg); } 100% { opacity: 1; transform: none; } }
+
+/* baris daftar, bilah progres, kolom isian */
+@keyframes gzv-row-l { from { opacity: 0; transform: translateX(-26px) skewX(-6deg); } to { opacity: 1; transform: none; } }
+@keyframes gzv-row-r { from { opacity: 0; transform: translateX(26px) skewX(6deg); } to { opacity: 1; transform: none; } }
+@keyframes gzv-bar { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes gzv-field-a { from { opacity: 0; clip-path: inset(100% 0 0 0); } to { opacity: 1; clip-path: inset(0 0 0 0); } }
+@keyframes gzv-field-b { from { opacity: 0; transform: scaleX(.6); } to { opacity: 1; transform: none; } }
+
+/* ---------- transisi halaman: tiap halaman punya gaya sendiri ---------- */
+body[data-view] #app-root.view-in { animation: ggView .38s cubic-bezier(.2, .85, .25, 1) both; }
+body[data-view="landing"] #app-root.view-in { animation: gzv-pg-zoom .7s cubic-bezier(.2, .85, .25, 1) both; }
+body[data-view="dashboard"] #app-root.view-in { animation: gzv-pg-up .6s cubic-bezier(.2, .85, .25, 1) both; }
+body[data-view="quiz"] #app-root.view-in, body[data-view="practice"] #app-root.view-in { animation: gzv-pg-right .5s cubic-bezier(.2, .85, .25, 1) both; }
+body[data-view="test"] #app-root.view-in { animation: gzv-pg-flip .6s cubic-bezier(.2, .85, .25, 1) both; transform-origin: 50% 0; }
+body[data-view="modules"] #app-root.view-in, body[data-view="lesson"] #app-root.view-in { animation: gzv-pg-left .5s cubic-bezier(.2, .85, .25, 1) both; }
+body[data-view="leaderboard"] #app-root.view-in { animation: gzv-pg-drop .7s cubic-bezier(.2, .85, .25, 1) both; }
+body[data-view="chat"] #app-root.view-in, body[data-view="duel"] #app-root.view-in { animation: gzv-pg-swing .6s cubic-bezier(.2, .85, .25, 1) both; transform-origin: 50% 0; }
+body[data-view="settings"] #app-root.view-in, body[data-view="admin"] #app-root.view-in, body[data-view="feedback"] #app-root.view-in { animation: gzv-pg-blur .55s ease-out both; }
+@keyframes gzv-pg-zoom { from { opacity: 0; transform: scale(.965); } to { opacity: 1; transform: none; } }
+@keyframes gzv-pg-up { from { opacity: 0; transform: translateY(34px); } to { opacity: 1; transform: none; } }
+@keyframes gzv-pg-right { from { opacity: 0; transform: translateX(46px); } to { opacity: 1; transform: none; } }
+@keyframes gzv-pg-left { from { opacity: 0; transform: translateX(-46px); } to { opacity: 1; transform: none; } }
+@keyframes gzv-pg-flip { from { opacity: 0; transform: perspective(900px) rotateX(-9deg) translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes gzv-pg-drop { 0% { opacity: 0; transform: translateY(-40px); } 60% { opacity: 1; transform: translateY(6px); } 100% { transform: none; } }
+@keyframes gzv-pg-swing { from { opacity: 0; transform: rotate(-2.5deg) translateY(-14px); } to { opacity: 1; transform: none; } }
+@keyframes gzv-pg-blur { from { opacity: 0; filter: blur(7px); } to { opacity: 1; filter: blur(0); } }
+
+/* ---------- gerak diam (idle): tiap ikon beda jenis & tempo ---------- */
+[data-gzv-idle="float"] { animation: gzv-i-float var(--gzv-it, 5s) ease-in-out var(--gzv-id, 0s) infinite; }
+[data-gzv-idle="breathe"] { animation: gzv-i-breathe var(--gzv-it, 4s) ease-in-out var(--gzv-id, 0s) infinite; }
+[data-gzv-idle="sway"] { animation: gzv-i-sway var(--gzv-it, 6s) ease-in-out var(--gzv-id, 0s) infinite; }
+[data-gzv-idle="blink"] { animation: gzv-i-blink var(--gzv-it, 3.6s) ease-in-out var(--gzv-id, 0s) infinite; }
+[data-gzv-idle="tilt"] { animation: gzv-i-tilt var(--gzv-it, 5.5s) ease-in-out var(--gzv-id, 0s) infinite; }
+@keyframes gzv-i-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -5px; } }
+@keyframes gzv-i-breathe { 0%, 100% { scale: 1; } 50% { scale: 1.12; } }
+@keyframes gzv-i-sway { 0%, 100% { rotate: -6deg; } 50% { rotate: 6deg; } }
+@keyframes gzv-i-blink { 0%, 100% { opacity: 1; } 45% { opacity: .45; scale: .92; } }
+@keyframes gzv-i-tilt { 0%, 100% { rotate: 0deg; translate: 0 0; } 33% { rotate: -8deg; translate: -2px 1px; } 66% { rotate: 7deg; translate: 2px -2px; } }
+html.gz-lite [data-gzv-idle] { animation: none !important; }
+
+/* ---------- hover: tiap jenis elemen punya reaksi sendiri ---------- */
+#app-root button:hover > svg:first-child, header nav button:hover > svg:first-child { animation: gzv-h-wiggle .5s ease-in-out; }
+#app-root button:nth-child(3n+2):hover > svg:first-child, header nav button:nth-child(3n+2):hover > svg:first-child { animation: gzv-h-hop .5s cubic-bezier(.3, 1.6, .5, 1); }
+#app-root button:nth-child(3n):hover > svg:first-child, header nav button:nth-child(3n):hover > svg:first-child { animation: gzv-h-spin .6s cubic-bezier(.3, 1.3, .5, 1); }
+#app-root span.rounded-full:hover { animation: gzv-h-chip .4s cubic-bezier(.3, 1.6, .5, 1); }
+#app-root img.rounded-full:hover, header img.rounded-full:hover { animation: gzv-h-spin .7s cubic-bezier(.3, 1.3, .5, 1); }
+@keyframes gzv-h-wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-14deg); } 75% { transform: rotate(12deg); } }
+@keyframes gzv-h-hop { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-5px) scale(1.12); } }
+@keyframes gzv-h-spin { to { transform: rotate(360deg); } }
+@keyframes gzv-h-chip { 0%, 100% { transform: scale(1); } 45% { transform: scale(1.14) rotate(-3deg); } }
+
+/* ---------- LOGO: tiap bagian punya gerakan sendiri ---------- */
+/* huruf wordmark: masuk berbeda-beda + gerak diam berbeda-beda */
+#gi .wordmark span:nth-child(1), #gn-word .wordmark span:nth-child(1) { --ent: gzv-L-drop; --idl: gzv-i-breathe; --idt: 4.1s; }
+#gi .wordmark span:nth-child(2), #gn-word .wordmark span:nth-child(2) { --ent: gzv-L-spin; --idl: gzv-i-wobble; --idt: 3.3s; }
+#gi .wordmark span:nth-child(3), #gn-word .wordmark span:nth-child(3) { --ent: gzv-L-slide; --idl: gzv-i-bob; --idt: 2.9s; }
+#gi .wordmark span:nth-child(4), #gn-word .wordmark span:nth-child(4) { --ent: gzv-L-grow; --idl: gzv-i-sway2; --idt: 4.7s; transform-origin: 50% 100%; }
+#gi .wordmark span:nth-child(5), #gn-word .wordmark span:nth-child(5) { --ent: gzv-L-swing; --idl: gzv-i-hang; --idt: 3.7s; transform-origin: 0 100%; }
+#gi .wordmark span:nth-child(6), #gn-word .wordmark span:nth-child(6) { --ent: gzv-L-zoom; --idl: gzv-i-pulse; --idt: 3.1s; }
+#gi .wordmark span {
+  animation: var(--ent) 1s cubic-bezier(.2, .9, .25, 1) calc(1.9s + var(--i) * .11s) both,
+             gz-sheenA 6s ease-in-out calc(3.4s + var(--i) * .1s) infinite both,
+             var(--idl) var(--idt) ease-in-out calc(3.2s + var(--i) * .37s) infinite;
+}
+#gn-word.play .wordmark span {
+  animation: var(--ent) .95s cubic-bezier(.2, .9, .25, 1) calc(.1s + var(--i) * .11s) both,
+             gz-sheenB 9s ease-in-out calc(2.4s + var(--i) * .1s) infinite both,
+             var(--idl) var(--idt) ease-in-out calc(1.6s + var(--i) * .37s) infinite;
+}
+html.gz-lite #gn-word .wordmark span, html.gz-lite #gi .wordmark span { --idl: none !important; }
+@keyframes gzv-L-drop { 0% { opacity: 0; transform: translateY(-1.7em) scale(1.2); } 55% { opacity: 1; transform: translateY(.12em) scale(.96, 1.07); } 78% { transform: translateY(-.05em); } 100% { opacity: 1; transform: none; } }
+@keyframes gzv-L-spin { from { opacity: 0; transform: perspective(500px) rotateY(-540deg) scale(.4); } to { opacity: 1; transform: none; } }
+@keyframes gzv-L-slide { 0% { opacity: 0; transform: translateX(-1.5em) skewX(-30deg); } 70% { opacity: 1; transform: translateX(.08em) skewX(6deg); } 100% { opacity: 1; transform: none; } }
+@keyframes gzv-L-grow { 0% { opacity: 0; transform: scaleY(0); } 60% { opacity: 1; transform: scaleY(1.2); } 100% { opacity: 1; transform: none; } }
+@keyframes gzv-L-swing { 0% { opacity: 0; transform: rotate(-100deg) translateY(.3em); } 70% { opacity: 1; transform: rotate(8deg); } 100% { opacity: 1; transform: none; } }
+@keyframes gzv-L-zoom { from { opacity: 0; transform: scale(3.2) rotate(25deg); filter: blur(10px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes gzv-i-wobble { 0%, 100% { rotate: 0deg; } 25% { rotate: -4deg; } 75% { rotate: 4deg; } }
+@keyframes gzv-i-bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -.07em; } }
+@keyframes gzv-i-sway2 { 0%, 100% { translate: 0 0; rotate: 0deg; } 50% { translate: .03em 0; rotate: 2.5deg; } }
+@keyframes gzv-i-hang { 0%, 100% { rotate: 0deg; } 50% { rotate: -3.5deg; } }
+@keyframes gzv-i-pulse { 0%, 100% { scale: 1; rotate: 0deg; } 40% { scale: 1.1; rotate: 3deg; } }
+
+/* dua bagian huruf G heksagonal masuk dari arah & gaya berbeda */
+#gi .fa, #gn-icon.play .fa, #gi .fb, #gn-icon.play .fb { transform-box: fill-box; transform-origin: 50% 50%; }
+#gi .fa, #gn-icon.play .fa { animation: gzv-fa 1.15s cubic-bezier(.2, .9, .25, 1.12) .7s both; }
+#gi .fb, #gn-icon.play .fb { animation: gzv-fb 1.15s cubic-bezier(.2, .9, .25, 1.12) .9s both; }
+@keyframes gzv-fa { from { opacity: 0; transform: translate(-70px, -46px) rotate(-95deg) scale(.4); } to { opacity: 1; transform: none; } }
+@keyframes gzv-fb { from { opacity: 0; transform: translate(0, 80px) rotate(75deg) scale(.55); } to { opacity: 1; transform: none; } }
+
+/* kilau bintang: tiap titik beda gerak */
+#gi .sp, #gn-icon.play .sp { transform-box: fill-box; transform-origin: 50% 50%; }
+#gi .s1, #gn-icon.play .s1 { animation: gzv-sp-spin 4.2s ease-in-out 2.2s infinite both; }
+#gi .s2, #gn-icon.play .s2 { animation: gzv-sp-pop 2.7s ease-in-out 3.1s infinite both; }
+#gi .s3, #gn-icon.play .s3 { animation: gzv-sp-blink 3.3s steps(1, end) 3.9s infinite both; }
+@keyframes gzv-sp-spin { 0%, 100% { opacity: 0; scale: .2; rotate: 0deg; } 35% { opacity: 1; scale: 1.1; rotate: 180deg; } 70% { opacity: .9; scale: .8; rotate: 360deg; } }
+@keyframes gzv-sp-pop { 0%, 100% { opacity: 0; scale: 0; } 25% { opacity: 1; scale: 1.5; } 55% { opacity: .85; scale: .7; } }
+@keyframes gzv-sp-blink { 0%, 100% { opacity: 0; scale: .6; } 15%, 30% { opacity: 1; scale: 1.2; } 45% { opacity: 0; } 60% { opacity: 1; scale: .9; } 75% { opacity: 0; } }
+
+/* riak lingkar logo berulang tiap beberapa detik */
+#gi .ring, #gn-icon.play .ring { animation: gzv-ripple-loop 5.5s ease-out 2.1s infinite both; }
+@keyframes gzv-ripple-loop { 0% { scale: .6; opacity: 0; } 8% { opacity: .55; } 40%, 100% { scale: 1.55; opacity: 0; } }
+
+/* ikon navbar: lentur saat disentuh/diklik */
+#gn-icon:hover .emblem { animation: gzv-jelly .85s cubic-bezier(.3, 1, .4, 1); }
+#gn-icon.gzv-klik .emblem { animation: gzv-spin360 .9s cubic-bezier(.3, 1.4, .4, 1); }
+@keyframes gzv-jelly { 0%, 100% { transform: scale(1); } 28% { transform: scale(1.26, .8) rotate(-3deg); } 50% { transform: scale(.88, 1.16) rotate(3deg); } 72% { transform: scale(1.07, .94); } }
+@keyframes gzv-spin360 { from { transform: rotate(0) scale(1); } 50% { transform: rotate(200deg) scale(1.2); } to { transform: rotate(360deg) scale(1); } }

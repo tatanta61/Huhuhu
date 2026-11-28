@@ -1,0 +1,8 @@
+/* GEALDO v11 · warna teks hover Sketsa tetap gelap; bidang koordinat dengan titik berpindah */
+html[data-theme="sketsa"] :is(button,a,[role=button],summary,label)[class*="hover:text-"]:not(:is([class^="text-white"],[class*=" text-white"])):hover{color:#212429!important}
+html[data-theme="sketsa"] .group:hover [class*="group-hover:text-"]:not(:is([class^="text-white"],[class*=" text-white"])){color:#212429!important}
+.gz-anim .gzel.gz-static{opacity:1!important;animation:none!important;stroke-dasharray:none!important}
+@keyframes gzMvDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.gz-anim .gz-seg.new{stroke-dasharray:1;animation:gzMvDraw .9s ease both}
+.gz-anim .gz-dot{transition:transform .9s cubic-bezier(.22,1,.36,1)}
+@media (prefers-reduced-motion:reduce){.gz-anim .gz-dot{transition:none}.gz-anim .gz-seg.new{animation:none}}

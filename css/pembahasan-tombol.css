@@ -1,0 +1,19 @@
+/* GEALDO v9 · tombol animasi pembahasan diperkecil, kartu pembahasan dirapikan */
+.gz-anim button,.gz-anim .gz-head button,.gz-anim .gz-ctl button{
+  min-height:0!important;height:24px!important;min-width:24px!important;
+  padding:0 9px!important;font-size:11px!important;line-height:1!important;
+  gap:4px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+.gz-anim .gz-ctl button{height:26px!important;width:26px;padding:0!important}
+.gz-anim button svg,.gz-anim button .gz-i{width:12px!important;height:12px!important}
+.gz-anim .gz-ctl button svg{width:13px!important;height:13px!important}
+.gz-anim .gz-head,.gz-anim .gz-ctl{gap:6px}
+.gz-anim .gz-title{font-size:10px}
+.gz-anim .gz-cap{font-size:13px;line-height:1.55}
+.gz-anim .gz-dots{flex:1;justify-content:center;flex-wrap:wrap;gap:4px}
+@media (pointer:coarse){
+  .gz-anim button{height:30px!important;min-height:0!important}
+  .gz-anim .gz-ctl button{height:30px!important;width:30px}
+}
+@media (max-width:360px){.gz-anim .gz-head button{padding:0 7px!important}}
+.gz-anim:focus-within{outline:2px solid rgb(var(--g-700) / .25);outline-offset:3px;border-radius:12px}
+html[data-theme="sketsa"] .gz-anim:focus-within{outline-color:rgba(31,33,37,.35)}

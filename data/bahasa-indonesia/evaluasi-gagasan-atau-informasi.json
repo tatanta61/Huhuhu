@@ -1,0 +1,230 @@
+{
+ "versi": 1,
+ "mapel": "bahasa-indonesia",
+ "tipe": "Evaluasi Gagasan atau Informasi",
+ "soal": [
+  {
+   "id": "idn-0073",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Pernyataan: \"Pelajaran olahraga dihapus saja karena tidak penting.\"\n\nKelemahan argumen tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Alasannya tidak didukung bukti atau data yang kuat",
+    "Menggunakan data statistik lengkap",
+    "Memiliki sumber ilmiah",
+    "Menyertakan contoh nyata"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Alasan \"tidak penting\" hanya berupa anggapan tanpa bukti."
+  },
+  {
+   "id": "idn-0074",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Kalimat berikut yang merupakan fakta adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Gunung Bromo adalah gunung terindah di dunia.",
+    "Gunung Bromo terletak di Provinsi Jawa Timur.",
+    "Mendaki Bromo sangat menyenangkan.",
+    "Semua wisatawan pasti terpukau oleh Bromo."
+   ],
+   "jawaban": "B",
+   "pembahasan": "Fakta dapat dibuktikan kebenarannya, sedangkan pilihan lain berupa penilaian subjektif."
+  },
+  {
+   "id": "idn-0075",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Kalimat berikut yang merupakan opini adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Air mendidih pada suhu 100 derajat Celsius pada tekanan standar.",
+    "Sungai Musi mengalir di Sumatera Selatan.",
+    "Soto adalah makanan terenak di dunia.",
+    "Bulan mengelilingi Bumi."
+   ],
+   "jawaban": "C",
+   "pembahasan": "\"Terenak\" adalah penilaian subjektif yang tidak dapat dibuktikan secara objektif."
+  },
+  {
+   "id": "idn-0076",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Iklan: \"Obat pelangsing X dijamin menurunkan berat badan 10 kilogram dalam seminggu tanpa efek samping!\"\n\nKelemahan iklan tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Klaimnya berlebihan dan tidak disertai bukti ilmiah",
+    "Menggunakan bahasa baku",
+    "Menyebutkan sumber penelitian",
+    "Memuat data yang akurat"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Janji hasil ekstrem tanpa bukti penelitian patut dicurigai."
+  },
+  {
+   "id": "idn-0077",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "benar_salah",
+   "soal": "Gagasan yang baik harus didukung alasan dan bukti yang relevan.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Alasan dan bukti yang relevan membuat gagasan dapat dipertanggungjawabkan."
+  },
+  {
+   "id": "idn-0078",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Gagasan: \"Bermain gim lebih dari 8 jam sehari membuat remaja kurang tidur.\"\n\nData yang paling kuat mendukung gagasan tersebut adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Gim daring sangat populer di kalangan remaja.",
+    "Survei terhadap 1.000 pelajar menunjukkan pemain gim lebih dari 8 jam per hari rata-rata tidur kurang dari 6 jam.",
+    "Harga konsol gim terus menurun setiap tahun.",
+    "Banyak remaja menyukai gim petualangan."
+   ],
+   "jawaban": "B",
+   "pembahasan": "Hanya data survei ini yang langsung menghubungkan lama bermain gim dengan kurang tidur."
+  },
+  {
+   "id": "idn-0079",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nBersepeda ke sekolah mengurangi emisi karbon, menghemat biaya transportasi, dan menyehatkan tubuh.\n\nJudul yang paling sesuai dengan isi teks adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Sejarah Sepeda di Indonesia",
+    "Manfaat Bersepeda ke Sekolah",
+    "Cara Merakit Sepeda",
+    "Harga Sepeda Terbaru"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Teks berisi tiga manfaat bersepeda ke sekolah."
+  },
+  {
+   "id": "idn-0080",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Bacalah teks berikut!\n\nMembaca buku fisik membantu konsentrasi, sedangkan membaca layar dalam waktu lama cenderung melelahkan mata.\n\nPernyataan yang sesuai dengan teks adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Membaca buku fisik mengganggu konsentrasi.",
+    "Membaca layar terlalu lama dapat melelahkan mata.",
+    "Membaca layar lebih menyehatkan daripada buku.",
+    "Buku fisik membuat mata cepat lelah."
+   ],
+   "jawaban": "B",
+   "pembahasan": "Sesuai dengan klausa kedua pada teks."
+  },
+  {
+   "id": "idn-0081",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda_kompleks",
+   "soal": "Pilihlah SEMUA ciri kalimat opini!",
+   "gambar": "",
+   "pilihan": [
+    "Mengandung kata penilaian (misalnya indah, terbaik)",
+    "Dapat dibuktikan dengan data",
+    "Bersifat subjektif",
+    "Berisi angka statistik hasil survei"
+   ],
+   "jawaban": [
+    "A",
+    "C"
+   ],
+   "pembahasan": "Opini berupa penilaian atau pendapat pribadi, bukan fakta yang terbukti."
+  },
+  {
+   "id": "idn-0082",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Pernyataan \"Semua remaja kecanduan gawai\" memiliki kelemahan karena ...",
+   "gambar": "",
+   "pilihan": [
+    "Menggeneralisasi tanpa data yang memadai",
+    "Menggunakan bahasa baku",
+    "Terlalu singkat",
+    "Memakai kata hubung"
+   ],
+   "jawaban": "A",
+   "pembahasan": "Kata \"semua\" menyiratkan generalisasi yang sulit dibuktikan."
+  },
+  {
+   "id": "idn-0083",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Tanggapan yang paling santun dan kritis terhadap pendapat teman adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Pendapatmu bodoh sekali.",
+    "Saya kurang setuju karena data survei terbaru menunjukkan hal sebaliknya. Bagaimana menurutmu?",
+    "Terserah kamu saja, aku tidak peduli.",
+    "Semua orang tahu kamu salah."
+   ],
+   "jawaban": "B",
+   "pembahasan": "Tanggapan yang baik menyertakan alasan dan tetap menghargai lawan bicara."
+  },
+  {
+   "id": "idn-0084",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Beredar pesan berantai bahwa minum air es menyebabkan kanker. Pesan itu tidak mencantumkan sumber ataupun nama ahli.\n\nSikap yang paling tepat adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Langsung menyebarkan pesan tersebut",
+    "Memeriksa kebenarannya melalui sumber tepercaya",
+    "Mempercayainya karena banyak yang membagikan",
+    "Mengabaikan tanpa mencari tahu apa pun"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Informasi tanpa sumber perlu diverifikasi sebelum dipercaya atau disebarkan."
+  },
+  {
+   "id": "idn-0085",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "benar_salah",
+   "soal": "Kritik yang baik terhadap sebuah tulisan sebaiknya menyerang pribadi penulis, bukan isi tulisannya.",
+   "gambar": "",
+   "pilihan": [
+    "Benar",
+    "Salah"
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kritik yang baik menilai isi gagasan dengan argumen, bukan menyerang pribadi penulis."
+  },
+  {
+   "id": "idn-0086",
+   "mapel": "bahasa-indonesia",
+   "tipe": "Evaluasi Gagasan atau Informasi",
+   "jenis": "pilihan_ganda",
+   "soal": "Alasan yang paling mendukung gagasan \"Kita harus menghemat air\" adalah ...",
+   "gambar": "",
+   "pilihan": [
+    "Air berwarna bening.",
+    "Air bersih semakin langka dan persediaan air tanah menurun setiap tahun.",
+    "Banyak orang suka berenang.",
+    "Air dijual di warung."
+   ],
+   "jawaban": "B",
+   "pembahasan": "Kelangkaan air adalah alasan logis dan relevan untuk berhemat."
+  }
+ ]
+}

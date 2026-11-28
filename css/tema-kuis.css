@@ -1,0 +1,7 @@
+/* ---- opsi jawaban ---- */
+#answer-options-container button,[role="radio"]:not(.gz-theme-opt){background:rgb(var(--s))!important;border:1.5px solid var(--line-strong)!important;border-radius:var(--r-sm)!important;
+  box-shadow:0 3px 0 rgba(27,42,74,.35)!important;transition:transform .14s var(--ease-out),box-shadow .14s var(--ease-out),background-color .2s!important}
+#answer-options-container button:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 5px 0 rgba(27,42,74,.35)!important;background:rgb(var(--g-50))!important}
+#answer-options-container button:not(:disabled):active{transform:translateY(3px);box-shadow:0 0 0 transparent!important}
+#answer-options-container button.border-blue-600,#answer-options-container button[aria-checked="true"]{background:rgb(var(--g-100))!important;border-color:rgb(var(--g-700))!important;box-shadow:0 3px 0 rgb(var(--g-700))!important}
+.bg-emerald-50{background-color:#e3f2e8!important}.bg-red-50{background-color:#fbe9e4!important}

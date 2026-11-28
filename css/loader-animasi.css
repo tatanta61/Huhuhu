@@ -1,0 +1,117 @@
+/* Animasi loading: lambang Gealdo (dipakai saat merangkum, menyusun soal, memeriksa masukan) */
+.gz-load {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.gz-load-logo {
+  position: relative;
+  width: 64px;
+  flex-shrink: 0;
+}
+
+.gz-load-logo::before {
+  content: '';
+  position: absolute;
+  inset: -18% -10% -12%;
+  background: radial-gradient(closest-side,rgba(48,140,255,.32),transparent 72%);
+  animation: gl-pulse 1.8s ease-in-out infinite alternate;
+}
+
+.gz-load-logo svg {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 4px 6px rgba(20,100,255,.30));
+  animation: gl-float 1.8s ease-in-out infinite alternate;
+}
+
+.gz-load-logo .tr {
+  fill: none;
+  stroke: #8be2ff;
+  stroke-width: 6;
+  stroke-linejoin: round;
+  stroke-dasharray: 3000;
+  opacity: .75;
+  animation: gl-trace 2.4s ease-in-out infinite;
+}
+
+.gz-load-logo .run {
+  fill: none;
+  stroke: #fff;
+  stroke-linecap: round;
+  stroke-dasharray: .12 2;
+  stroke-dashoffset: .12;
+  opacity: .9;
+  animation: gl-runner 1.6s ease-in-out infinite;
+}
+
+.gz-load-logo .r2 { animation-delay: .35s; }
+
+.gz-load-logo .shine {
+  transform: translateX(0) skewX(-20deg);
+  animation: gl-sweep 2.4s cubic-bezier(.4,0,.2,1) infinite;
+}
+
+.gz-load-logo .sp {
+  fill: #fff;
+  stroke: #7fdcff;
+  stroke-width: .06;
+  transform-box: fill-box;
+  transform-origin: center;
+  scale: .8;
+  animation: gl-twinkle 1.8s ease-in-out infinite both;
+}
+
+.gz-load-logo .s2 { animation-delay: .6s; }
+.gz-load-logo .s3 { animation-delay: 1.1s; }
+
+@keyframes gl-pulse {
+  from {
+    scale: .92;
+    opacity: .6;
+  }
+
+  to {
+    scale: 1.08;
+    opacity: 1;
+  }
+}
+
+@keyframes gl-float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-4px); }
+}
+
+@keyframes gl-trace {
+  0% { stroke-dashoffset: 3000; }
+  70%, 100% { stroke-dashoffset: 0; }
+}
+
+@keyframes gl-runner {
+  0% { stroke-dashoffset: .12; }
+  60%, 100% { stroke-dashoffset: -1; }
+}
+
+@keyframes gl-sweep {
+  0% { transform: translateX(0) skewX(-20deg); }
+  60%, 100% { transform: translateX(1750px) skewX(-20deg); }
+}
+
+@keyframes gl-twinkle {
+  0%, 100% {
+    scale: 0;
+    opacity: 0;
+    rotate: 0deg;
+  }
+
+  50% {
+    scale: 1;
+    opacity: 1;
+    rotate: 45deg;
+  }
+}
+    

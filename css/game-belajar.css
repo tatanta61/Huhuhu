@@ -1,0 +1,86 @@
+/* GEALDO · Game belajar (Flashcard, Susun Rumus) + diagram ringkasan */
+#gz-gm{position:fixed;inset:0;z-index:2147480000;background:rgba(26,28,31,.58);display:flex;align-items:center;justify-content:center;padding:14px;font-family:Inter,system-ui,sans-serif;animation:gmIn .18s ease-out}
+@keyframes gmIn{from{opacity:0}to{opacity:1}}
+#gz-gm *{box-sizing:border-box}
+#gz-gm .gm-box{width:min(100%,720px);max-height:94vh;overflow:auto;background:#fff;color:#1a1c1f;border-radius:20px;box-shadow:0 30px 80px rgba(26,28,31,.45);padding:16px 18px 20px;outline:0}
+#gz-gm .gm-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+#gz-gm .gm-title{font-weight:800;font-size:17px;flex:1;min-width:130px}
+#gz-gm .gm-sel{max-width:100%;border:1px solid #d2d5da;border-radius:10px;padding:7px 10px;font:600 12.5px Inter,system-ui,sans-serif;background:#fff;color:#1a1c1f}
+#gz-gm .gm-x{width:34px;height:34px;border-radius:10px;border:1px solid #fecaca;background:#fef2f2;color:#b91c1c;font:700 18px/1 Inter,sans-serif;cursor:pointer}
+#gz-gm .gm-meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#6c7483;font-weight:600;margin-bottom:6px;flex-wrap:wrap}
+#gz-gm .gm-bar{height:6px;border-radius:99px;background:#e7e8eb;overflow:hidden;margin-bottom:14px}
+#gz-gm .gm-bar b{display:block;height:100%;background:rgb(var(--g-700));border-radius:99px;transition:width .3s}
+#gz-gm .gm-opt{display:flex;align-items:center;gap:8px;font-size:12px;color:#4f5661;margin-bottom:10px;cursor:pointer}
+#gz-gm .gm-btn{border:0;border-radius:12px;padding:11px 16px;font:700 13.5px Inter,system-ui,sans-serif;cursor:pointer;transition:transform .12s,filter .15s}
+#gz-gm .gm-btn:hover{filter:brightness(.96)}#gz-gm .gm-btn:active{transform:scale(.97)}
+#gz-gm .gm-btn.pri{background:rgb(var(--g-700));color:#fff}
+#gz-gm .gm-btn.ok{background:#059669;color:#fff}
+#gz-gm .gm-btn.no{background:#fee2e2;color:#b91c1c}
+#gz-gm .gm-btn.gh{background:#f4f5f6;color:#3d424b}
+#gz-gm .gm-btn.mid{background:#fef3c7;color:#92400e}
+#gz-gm .gm-hint2{margin:8px 2px 0;font-size:11.5px;color:#6c7483;text-align:center}
+#gz-gm .gm-btn[disabled]{opacity:.5;cursor:not-allowed}
+#gz-gm .gm-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+/* flashcard */
+#gz-gm .fc-card{display:block;width:100%;height:230px;perspective:1100px;border:0;background:none;padding:0;cursor:pointer}
+#gz-gm .fc-in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+#gz-gm .fc-card.flip .fc-in{transform:rotateY(180deg)}
+#gz-gm .fc-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px 22px;gap:6px}
+#gz-gm .fc-front{background:rgb(var(--g-50));border:2px solid rgb(var(--g-100));color:rgb(var(--g-900))}
+#gz-gm .fc-back{background:#ecfdf5;border:2px solid #a7f3d0;color:#064e3b;transform:rotateY(180deg)}
+#gz-gm .fc-face small{font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;opacity:.7}
+#gz-gm .fc-face h3{font-size:22px;font-weight:800;line-height:1.3;margin:0}
+#gz-gm .fc-face .fm{font-size:24px;font-weight:800;line-height:1.35;word-break:break-word}
+#gz-gm .fc-face p{font-size:13px;margin:0;opacity:.85}
+#gz-gm .fc-face .hint{font-size:11.5px;opacity:.6;margin-top:6px}
+/* susun rumus */
+#gz-gm .sr-q{font-size:13px;color:#4f5661;font-weight:600}
+#gz-gm .sr-name{font-size:20px;font-weight:800;margin:2px 0 12px}
+#gz-gm .sr-tray{min-height:62px;border:2px dashed rgb(var(--g-500));background:rgb(var(--g-50));border-radius:14px;padding:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#gz-gm .sr-tray.good{border-color:#34d399;background:#ecfdf5}
+#gz-gm .sr-tray.bad{animation:srShake .4s}
+@keyframes srShake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+#gz-gm .sr-empty{color:#9da4af;font-size:12.5px}
+#gz-gm .sr-pool{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;min-height:46px}
+#gz-gm .tk{border:1.5px solid #d2d5da;background:#fff;color:#1a1c1f;border-radius:10px;padding:9px 13px;font:700 15px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 0 #d2d5da;transition:transform .12s}
+#gz-gm .tk:hover{transform:translateY(-2px)}
+#gz-gm .tk.in{background:rgb(var(--g-100));border-color:rgb(var(--g-600));box-shadow:0 2px 0 rgb(var(--g-600))}
+#gz-gm .tk.right{background:#d1fae5;border-color:#34d399;box-shadow:0 2px 0 #34d399}
+#gz-gm .tk.wrong{background:#fee2e2;border-color:#f87171;box-shadow:0 2px 0 #f87171}
+#gz-gm .tk.used{visibility:hidden}
+#gz-gm .sr-fb{min-height:22px;margin-top:10px;font-size:13px;font-weight:700;text-align:center}
+#gz-gm .sr-fb.ok{color:#047857}#gz-gm .sr-fb.no{color:#b91c1c}
+#gz-gm .gm-end{text-align:center;padding:14px 6px}
+#gz-gm .gm-end h3{font-size:22px;font-weight:800;margin:0 0 6px}
+#gz-gm .gm-end .big{font-size:44px;font-weight:800;color:rgb(var(--g-700));line-height:1.1}
+#gz-gm .gm-end p{color:#4f5661;font-size:13.5px;margin:6px 0}
+
+/* tombol game di Latihan dan Materi */
+.gz-gamebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:520px){.gz-gamebar{grid-template-columns:1fr}}
+.gz-gbtn{display:flex;align-items:center;gap:12px;text-align:left;padding:14px 16px;border-radius:16px;border:1.5px solid rgb(var(--g-100));background:rgb(var(--g-50));cursor:pointer;transition:transform .15s,box-shadow .15s}
+.gz-gbtn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgb(var(--g-700) / .18)}
+.gz-gbtn.rm{border-color:#fde68a;background:#fffbeb}
+.gz-gbtn .ic{flex:0 0 42px;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgb(var(--g-700));color:#fff}
+.gz-gbtn.rm .ic{background:#d97706}
+.gz-gbtn .ic svg{width:22px;height:22px}
+.gz-gbtn b{display:block;font-size:14.5px;color:#1a1c1f}
+.gz-gbtn span.d{display:block;font-size:12px;color:#6c7483;margin-top:2px}
+
+/* diagram ringkasan */
+.gz-dg-box[hidden]{display:none}
+.gz-dg-box{border:1px solid #e7e8eb;border-radius:14px;background:#fff;padding:10px}
+.gz-dg-scroll{overflow-x:auto}
+.gz-dg-scroll svg{display:block;width:100%;min-width:640px;height:auto}
+.gz-dg-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.gz-sum-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:10px;border:0;background:rgb(var(--g-700));color:#fff;font:700 12px Inter,system-ui,sans-serif;cursor:pointer}
+.gz-sum-btn.gh{background:#fff;color:#3d424b;border:1px solid #d2d5da}
+.gz-sum-btn[disabled]{opacity:.6}
+
+html[data-theme="sketsa"] #gz-gm .gm-box{background:#FFFBEA;color:#212429;border:2px dashed #4c535e}
+html[data-theme="sketsa"] #gz-gm .gm-btn.pri,html[data-theme="sketsa"] #gz-gm .gm-bar b{background:#272a2f}
+html[data-theme="sketsa"] #gz-gm .fc-front,html[data-theme="sketsa"] #gz-gm .fc-back{background:#FFFBEA;border:2px dashed #4c535e;color:#212429}
+html[data-theme="sketsa"] .gz-gbtn,html[data-theme="sketsa"] .gz-gbtn.rm{background:#FFFBEA;border:2px dashed #4c535e}
+html[data-theme="sketsa"] .gz-gbtn .ic,html[data-theme="sketsa"] .gz-gbtn.rm .ic,html[data-theme="sketsa"] .gz-sum-btn{background:#272a2f}
+html[data-theme="sketsa"] .gz-sum-btn.gh{background:#FFFBEA;color:#212429}
+@media (prefers-reduced-motion:reduce){#gz-gm .fc-in{transition:none}#gz-gm .sr-tray.bad{animation:none}}

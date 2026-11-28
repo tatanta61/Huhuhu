@@ -1,0 +1,23 @@
+/* ---- progress ---- */
+.h-full.rounded-full{transition:width .8s var(--ease-out)}
+body .bg-slate-200.rounded-full,body .bg-slate-100.rounded-full{background-color:rgb(var(--n-200))!important;box-shadow:inset 0 0 0 1px var(--line)}
+#scroll-progress{position:fixed;left:0;top:0;height:3px;width:100%;background:rgb(var(--hot));transform:scaleX(0);transform-origin:left;z-index:100002;pointer-events:none}
+.skip-link{position:fixed;left:16px;top:-60px;z-index:100003;background:var(--ink);color:#fff;padding:8px 14px;border-radius:4px;transition:top .2s}
+.skip-link:focus{top:12px}
+/* ---- animasi pindah halaman & reveal ---- */
+.view-in{animation:ggView .38s var(--ease-out) both}
+@keyframes ggView{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(14px) rotate(-.4deg);transition:opacity .5s var(--ease-out) var(--d,0ms),transform .55s var(--ease-out) var(--d,0ms)}
+.rv.rv-in{opacity:1;transform:none}
+/* ---- bagian fungsional ---- */
+#results-overlay summary{cursor:pointer;list-style:none}#results-overlay summary::-webkit-details-marker{display:none}
+#results-overlay details[open]>summary .chev{transform:rotate(180deg)}#results-overlay .chev{transition:transform .25s var(--ease-out)}
+.res-tab{padding:.45rem .9rem;border:1.5px solid var(--line-strong);border-radius:var(--r-sm);background:rgb(var(--s));font-weight:600;font-size:.85rem;transition:transform .15s,background .2s}
+.res-tab:hover{transform:translateY(-1px)}
+.res-tab[aria-pressed="true"]{background:rgb(var(--g-600));color:#fff;border-color:rgb(var(--g-900))}
+.gz-theme-grid{display:grid;gap:.6rem;grid-template-columns:1fr}@media(min-width:640px){.gz-theme-grid{grid-template-columns:1fr 1fr}}
+.gz-theme-opt{display:block;width:100%;text-align:left;padding:.9rem 1rem;border:1.5px solid var(--line-strong);border-radius:var(--r-md);background:rgb(var(--s));color:var(--ink);cursor:pointer;box-shadow:var(--raise);transition:transform .18s var(--ease-out),box-shadow .18s}
+.gz-theme-opt:hover{transform:translate(-1px,-2px);box-shadow:4px 5px 0 rgba(27,42,74,.2)}
+.gz-theme-opt b{display:block;font-family:var(--f-display);font-size:1rem}
+.gz-theme-opt span{display:block;font-size:.8rem;line-height:1.5;margin-top:.25rem;opacity:.85}
+.gz-theme-opt[aria-checked="true"]{background:rgb(var(--g-600));color:#fff;border-color:rgb(var(--g-900));box-shadow:0 4px 0 rgb(var(--g-900))}
