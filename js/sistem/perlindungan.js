@@ -7,8 +7,8 @@
    - Berlaku juga di localhost/192.168.x (dulu otomatis MATI di sana, itu sebabnya
      F12 terasa tidak diblokir saat uji lokal). Untuk bekerja di lokal tanpa terblokir:
      buka  gogo.html?proteksi=off   (hanya berlaku di localhost/file, tidak di domain asli).
-   - Deteksi DevTools berlapis: pintasan, getter konsol (console.log, bukan debug yang
-     disembunyikan Chrome), waktu `debugger`, dan selisih ukuran jendela (DevTools menempel).
+   - Deteksi DevTools berlapis: pintasan, waktu `debugger` dan selisih ukuran jendela (DevTools menempel).
+     (Deteksi lewat getter konsol DIHAPUS: terbukti memblokir pengunjung biasa.)
    - Pencetakan / simpan PDF disembunyikan.
 
    CATATAN JUJUR: browser tidak bisa benar-benar mencegah orang melihat kode yang
@@ -101,21 +101,13 @@
     if (C.devtools && !sentuh) {
         var skor = 0, ukuran = 0, dprAwal = W.devicePixelRatio;
 
-        /* 1) getter: DevTools membaca properti objek yang dicetak ke konsol (console.log, bukan .debug) */
-        function lewatKonsol() {
-            var kena = false, el = new Image(), re = /./;
-            Object.defineProperty(el, 'id', { get: function () { kena = true; return ''; } });
-            re.toString = function () { kena = true; return ''; };
-            try { console.log('%c', el); console.log(re); console.clear(); } catch (e) { }
-            return kena;
-        }
-        /* 2) waktu `debugger`: berhenti lama bila DevTools terbuka */
+        /* 1) waktu `debugger`: berhenti lama bila DevTools terbuka */
         function lewatDebugger() {
             var t = performance.now();
             (function () { debugger; })();
             return performance.now() - t > 250;
         }
-        /* 3) DevTools menempel: tepat SATU dimensi jauh lebih besar (zoom membuat keduanya besar, jadi diabaikan) */
+        /* 2) DevTools menempel: tepat SATU dimensi jauh lebih besar (zoom membuat keduanya besar, jadi diabaikan) */
         function lewatUkuran() {
             if (Math.abs(W.devicePixelRatio - dprAwal) > 0.01) { dprAwal = W.devicePixelRatio; return false; }
             var dw = W.outerWidth - W.innerWidth, dh = W.outerHeight - W.innerHeight;
@@ -123,13 +115,15 @@
             return (dw > 220 && dh < 170) || (dh > 330 && dw < 70);
         }
 
-        setInterval(function () {
-            if (D.hidden || done || bebas()) return;
-            var kuat = lewatKonsol(), debug = lewatDebugger();
-            if (kuat || debug) { if (++skor >= 2) tegakkan('devtools', kuat ? 'Konsol DevTools terbuka' : 'DevTools menghentikan eksekusi'); }
-            else skor = 0;
-            if (lewatUkuran()) { if (++ukuran >= 3) tegakkan('devtools', 'DevTools terbuka (menempel di jendela)'); }
-            else ukuran = 0;
-        }, 1200);
+        /* mulai memeriksa setelah halaman tenang (hindari salah deteksi saat memuat) */
+        setTimeout(function () {
+            setInterval(function () {
+                if (D.hidden || done || bebas()) return;
+                if (lewatDebugger()) { if (++skor >= 2) tegakkan('devtools', 'DevTools menghentikan eksekusi'); }
+                else skor = 0;
+                if (lewatUkuran()) { if (++ukuran >= 3) tegakkan('devtools', 'DevTools terbuka (menempel di jendela)'); }
+                else ukuran = 0;
+            }, 1200);
+        }, 5000);
     }
 })();
